@@ -1,0 +1,1391 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>एकाइ ५, पाठ ४ – नेपालका पर्यावरणीय क्षेत्रहरू (कक्षा ११)</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background: #f1f8e9;
+            color: #1a1a2e;
+            padding: 16px 12px 30px;
+            line-height: 2;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            background: #fefcf7;
+            color: #1a1a2e;
+            border-radius: 32px;
+            box-shadow: 0 16px 56px rgba(0, 0, 0, 0.08);
+            padding: 28px 22px 40px;
+            position: relative;
+        }
+
+        /* ----- HEADER ----- */
+        .main-header {
+            border-bottom: 4px solid #c5e1a5;
+            padding-bottom: 16px;
+            margin-bottom: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .main-header h1 {
+            font-size: 2rem;
+            font-weight: 900;
+            color: #2E7D32;
+            line-height: 1.2;
+        }
+
+        .main-header h1 i {
+            color: #66BB6A;
+            margin-right: 10px;
+        }
+
+        .main-header .subtitle {
+            font-size: 1.16rem;
+            color: #4d5f72;
+            font-weight: 600;
+            margin-top: 4px;
+        }
+
+        .badge-class {
+            background: #2E7D32;
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: 800;
+            padding: 4px 18px;
+            border-radius: 40px;
+            letter-spacing: 0.5px;
+            display: inline-block;
+            margin-left: 6px;
+        }
+
+        .credit-bar {
+            background: #e8f5e9;
+            border-radius: 60px;
+            padding: 14px 28px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px 20px;
+            margin: 6px 0 24px;
+            border: 2px solid #c5e1a5;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #1a1a2e;
+        }
+
+        .credit-bar .name {
+            color: #0b2b4a;
+            font-weight: 800;
+            font-size: 1.15rem;
+        }
+
+        .credit-bar .email {
+            color: #2E7D32;
+            font-weight: 700;
+        }
+
+        .credit-bar i {
+            color: #66BB6A;
+            margin-right: 6px;
+        }
+
+        /* ----- TABLE OF CONTENTS ----- */
+        .toc-section {
+            background: #2E7D32;
+            border-radius: 20px;
+            padding: 18px 24px;
+            margin: 6px 0 28px;
+            border: 2px solid #66BB6A;
+        }
+
+        .toc-section h3 {
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.36rem;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .toc-section h3 i {
+            color: #FFF176;
+            font-size: 1.3rem;
+        }
+
+        .toc-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 4px 16px;
+        }
+
+        .toc-grid a {
+            color: #dcedc8;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16.5px;
+            padding: 4px 0 4px 6px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .toc-grid a:hover {
+            color: #FFF176;
+            border-bottom-color: #FFF176;
+            transform: translateX(4px);
+        }
+
+        .toc-grid a i {
+            color: #FFF176;
+            font-size: 0.6rem;
+            min-width: 14px;
+        }
+
+        @media (max-width: 700px) {
+            .toc-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .toc-grid a {
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .toc-grid {
+                grid-template-columns: 1fr;
+            }
+            .toc-grid a {
+                font-size: 14px;
+            }
+        }
+
+        /* ----- SECTION HEADERS ----- */
+        .section-head {
+            font-size: 1.7rem;
+            font-weight: 900;
+            color: #ffffff;
+            background: #2E7D32;
+            margin: 42px 0 16px;
+            padding: 12px 22px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            scroll-margin-top: 80px;
+            box-shadow: 0 3px 12px rgba(46, 125, 50, 0.35);
+        }
+
+        .section-head i {
+            font-size: 1.5rem;
+            color: #FFF176;
+        }
+
+        .section-head .mark-badge {
+            color: #2E7D32;
+            font-size: 0.7rem;
+            font-weight: 800;
+            padding: 3px 14px;
+            border-radius: 40px;
+            margin-left: 4px;
+            background: #ffffff;
+        }
+
+        .section-head .mark-badge.gold { background: #FFF176; color: #1b5e20; }
+        .section-head .mark-badge.green { background: #7dcea0; color: #0b2b4a; }
+        .section-head .mark-badge.purple { background: #b39ddb; color: #0b2b4a; }
+        .section-head .mark-badge.blue { background: #81d4fa; color: #0b2b4a; }
+        .section-head .mark-badge.pink { background: #f48fb1; color: #0b2b4a; }
+
+        .sub-head {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #2E7D32;
+            margin: 28px 0 12px;
+            padding-left: 14px;
+            border-left: 6px solid #2E7D32;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            scroll-margin-top: 80px;
+        }
+
+        .sub-head i {
+            color: #66BB6A;
+            font-size: 1.1rem;
+        }
+
+        .sub-head-sm {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #2E7D32;
+            margin: 18px 0 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .sub-head-sm i {
+            color: #66BB6A;
+        }
+
+        /* ----- CONTENT BOXES ----- */
+        .content-box {
+            border-radius: 16px;
+            padding: 20px 26px;
+            margin: 14px 0 18px;
+            border-left: 6px solid #2E7D32;
+            font-weight: 500;
+            line-height: 2;
+        }
+
+        .content-box p,
+        .content-box ul,
+        .content-box ol,
+        .content-box li {
+            font-size: 1.19rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .content-box ul,
+        .content-box ol {
+            padding-left: 28px;
+            margin: 8px 0 8px;
+        }
+
+        .content-box li {
+            margin-bottom: 6px;
+        }
+
+        .content-box strong {
+            color: #0b2b4a;
+            font-weight: 900;
+        }
+
+        .content-box.green-light {
+            border-left-color: #2E7D32;
+            background: #eef7ea;
+        }
+
+        .content-box.blue-light {
+            border-left-color: #1a3a5c;
+            background: #e8f0f8;
+        }
+
+        .content-box.gold-light {
+            border-left-color: #b45309;
+            background: #fef8ee;
+        }
+
+        .content-box.purple-light {
+            border-left-color: #6A1B9A;
+            background: #f4eef8;
+        }
+
+        .content-box.teal-light {
+            border-left-color: #0f7a7a;
+            background: #eef8f8;
+        }
+
+        .content-box.pink-light {
+            border-left-color: #a03a5a;
+            background: #fcf0f4;
+        }
+
+        .content-box.orange-light {
+            border-left-color: #d97706;
+            background: #fef6ed;
+        }
+
+        /* ----- TABLES ----- */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 16px 0 14px;
+            border-radius: 14px;
+            border: 2px solid #c5e1a5;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 1.05rem;
+            min-width: 320px;
+        }
+
+        th,
+        td {
+            padding: 12px 16px;
+            border: 1px solid #c5e1a5;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background: #2E7D32;
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.08rem;
+        }
+
+        td {
+            font-weight: 500;
+            font-size: 1.05rem;
+        }
+
+        .table-caption {
+            background: #e8f5e9;
+            padding: 10px 18px;
+            font-weight: 700;
+            font-size: 1.08rem;
+            color: #0b2b4a;
+            border-bottom: 2px solid #c5e1a5;
+        }
+
+        /* ----- Q&A BLOCKS ----- */
+        .qa-block {
+            border-radius: 16px;
+            padding: 18px 24px;
+            margin: 14px 0 18px;
+            border-left: 6px solid #2E7D32;
+        }
+
+        .qa-block.color1 { border-left-color: #2E7D32; background: #eef7ea; }
+        .qa-block.color2 { border-left-color: #1a3a5c; background: #f0f5fa; }
+        .qa-block.color3 { border-left-color: #1f7a4a; background: #f2f8f5; }
+        .qa-block.color4 { border-left-color: #6b3fa0; background: #f6f2f8; }
+        .qa-block.color5 { border-left-color: #b45309; background: #fcf9f4; }
+        .qa-block.color6 { border-left-color: #0f7a7a; background: #eef8f8; }
+        .qa-block.color7 { border-left-color: #a03a5a; background: #fcf5f8; }
+        .qa-block.color8 { border-left-color: #d97706; background: #fef8ef; }
+
+        .qa-block .q {
+            font-weight: 900;
+            color: #2E7D32;
+            display: flex;
+            gap: 10px;
+            align-items: baseline;
+            font-size: 1.22rem;
+        }
+
+        .qa-block .q .qnum {
+            color: #66BB6A;
+            font-weight: 900;
+            min-width: 30px;
+        }
+
+        .qa-block .a {
+            margin-top: 6px;
+            padding-left: 46px;
+            color: #1e2a3a;
+            font-weight: 500;
+            font-size: 1.19rem;
+        }
+
+        .qa-block .a ul,
+        .qa-block .a ol {
+            padding-left: 24px;
+            margin: 6px 0 6px;
+        }
+
+        .qa-block .a li {
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .qa-block .a strong {
+            color: #0b2b4a;
+            font-weight: 900;
+        }
+
+        .qa-block .a .step-icon {
+            display: inline-block;
+            margin-right: 6px;
+            font-weight: 900;
+        }
+
+        .qa-block .a .step-title {
+            font-weight: 700;
+            color: #2E7D32;
+            font-size: 1.1rem;
+        }
+
+        /* ----- GLOSSARY GRID ----- */
+        .glossary-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin: 16px 0 8px;
+        }
+
+        .glossary-item {
+            background: #faf8f5;
+            border-radius: 12px;
+            padding: 14px 18px;
+            border-left: 5px solid #2E7D32;
+        }
+
+        .glossary-item strong {
+            color: #2E7D32;
+            font-size: 1.15rem;
+            font-weight: 900;
+        }
+
+        .glossary-item p {
+            margin-top: 3px;
+            font-size: 1.125rem;
+            color: #2d3a4a;
+            font-weight: 500;
+        }
+
+        /* ----- FLOW CHART (CSS) ----- */
+        .mermaid-flow {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            margin: 16px 0;
+            padding: 14px 10px;
+            background: #eef7ea;
+            border-radius: 20px;
+            border: 2px dashed #66BB6A;
+        }
+
+        .mermaid-step {
+            background: #ffffff;
+            padding: 8px 22px;
+            border-radius: 40px;
+            font-weight: 800;
+            font-size: 1rem;
+            color: #0b2b4a;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border: 2px solid #2E7D32;
+            text-align: center;
+            min-width: 160px;
+        }
+
+        .mermaid-arrow {
+            font-size: 1.6rem;
+            color: #7f8fa6;
+            line-height: 1;
+        }
+
+        @media (max-width: 600px) {
+            .mermaid-step {
+                font-size: 0.85rem;
+                padding: 6px 14px;
+                min-width: 120px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .mermaid-flow {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 4px 14px;
+            }
+            .mermaid-arrow {
+                transform: rotate(0deg);
+            }
+        }
+
+        /* ----- INTERDEPENDENCE FLOW (3 cards) ----- */
+        .interdependence-flow {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 12px;
+            margin: 16px 0;
+        }
+
+        .inter-card {
+            background: #ffffff;
+            border-radius: 14px;
+            padding: 14px 16px;
+            border: 2px solid #66BB6A;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+
+        .inter-card .inter-title {
+            font-weight: 900;
+            color: #2E7D32;
+            font-size: 1.02rem;
+            margin-bottom: 6px;
+        }
+
+        .inter-card .inter-sub {
+            font-weight: 500;
+            font-size: 0.98rem;
+            color: #2d3a4a;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 600px) {
+            .interdependence-flow {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ----- MNEMONIC CARD ----- */
+        .mnemonic-card {
+            background: #faf8f5;
+            border-radius: 14px;
+            padding: 16px 22px;
+            border: 2px solid #c5e1a5;
+            border-left: 6px solid #2E7D32;
+            margin: 12px 0;
+        }
+
+        .mnemonic-card .mn-title {
+            font-weight: 900;
+            color: #2E7D32;
+            font-size: 1.12rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+
+        .mnemonic-card .mn-title i {
+            color: #66BB6A;
+        }
+
+        .mnemonic-card .mn-code {
+            display: inline-block;
+            background: #2E7D32;
+            color: #ffffff;
+            font-weight: 900;
+            padding: 2px 14px;
+            border-radius: 30px;
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+
+        .mnemonic-card p,
+        .mnemonic-card li {
+            font-weight: 500;
+            font-size: 1.08rem;
+            margin-bottom: 4px;
+        }
+
+        .mnemonic-card ul {
+            padding-left: 24px;
+        }
+
+        .mnemonic-card strong {
+            color: #0b2b4a;
+            font-weight: 900;
+        }
+
+        /* ----- ACTIVITY BOX ----- */
+        .activity-box {
+            background: #f5f0e8;
+            border-radius: 16px;
+            padding: 18px 22px;
+            border: 2px solid #c5e1a5;
+            margin: 12px 0;
+        }
+
+        .activity-box .act-title {
+            font-weight: 900;
+            color: #2E7D32;
+            font-size: 1.1rem;
+        }
+
+        .activity-box p,
+        .activity-box li {
+            font-weight: 500;
+            font-size: 1.12rem;
+        }
+
+        .activity-box ul,
+        .activity-box ol {
+            padding-left: 24px;
+        }
+
+        /* ----- POSTER BOX ----- */
+        .poster-box {
+            background: #faf8f5;
+            border-radius: 16px;
+            padding: 18px 22px;
+            border: 2px solid #c5e1a5;
+            margin: 12px 0;
+        }
+
+        .poster-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .poster-item {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 14px 16px;
+            border: 2px solid #2E7D32;
+        }
+
+        .poster-item .poster-title {
+            font-weight: 900;
+            color: #2E7D32;
+            font-size: 1.05rem;
+            text-align: center;
+            margin-bottom: 6px;
+            border-bottom: 2px dashed #66BB6A;
+            padding-bottom: 6px;
+        }
+
+        .poster-item ul {
+            padding-left: 20px;
+            margin: 0;
+        }
+
+        .poster-item li {
+            font-size: 0.98rem;
+            font-weight: 500;
+            margin-bottom: 3px;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 600px) {
+            .poster-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ----- SCROLL UP BUTTON ----- */
+        #scrollUpBtn {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            background: #2E7D32;
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(46, 125, 50, 0.4);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+        }
+
+        #scrollUpBtn.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        #scrollUpBtn:hover {
+            background: #66BB6A;
+            transform: scale(1.08);
+            box-shadow: 0 6px 28px rgba(46, 125, 50, 0.5);
+        }
+
+        /* ----- FOOTER ----- */
+        .footer-copy {
+            margin-top: 40px;
+            padding-top: 18px;
+            border-top: 3px solid #c5e1a5;
+            text-align: center;
+            font-size: 0.95rem;
+            color: #5f6f80;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 28px;
+            font-weight: 600;
+        }
+
+        .footer-copy i {
+            color: #2E7D32;
+            margin-right: 6px;
+        }
+
+        .footer-copy .highlight {
+            font-weight: 800;
+            color: #0b2b4a;
+        }
+
+        hr {
+            border: none;
+            border-top: 3px dotted #c5e1a5;
+            margin: 28px 0 10px;
+        }
+
+        .tip-box {
+            background: #2E7D32;
+            color: #ffffff;
+            border-radius: 14px;
+            padding: 16px 22px;
+            margin: 12px 0;
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+
+        .tip-box i {
+            margin-right: 8px;
+        }
+
+        .tip-box strong {
+            color: #FFF176;
+        }
+
+        /* ----- RESPONSIVE ----- */
+        @media (max-width: 600px) {
+            .container {
+                padding: 16px 12px 24px;
+                border-radius: 20px;
+            }
+
+            .main-header h1 {
+                font-size: 1.5rem;
+            }
+
+            .section-head {
+                font-size: 1.35rem;
+                padding: 10px 16px;
+            }
+
+            .sub-head {
+                font-size: 1.15rem;
+            }
+
+            .qa-block .a {
+                padding-left: 12px;
+            }
+
+            .qa-block .q {
+                font-size: 1.05rem;
+                flex-wrap: wrap;
+            }
+
+            .credit-bar {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+                font-size: 0.9rem;
+                padding: 10px 16px;
+            }
+
+            .glossary-grid {
+                grid-template-columns: 1fr;
+            }
+
+            #scrollUpBtn {
+                width: 50px;
+                height: 50px;
+                font-size: 1.3rem;
+                bottom: 18px;
+                right: 18px;
+            }
+
+            .toc-section {
+                padding: 14px 16px;
+            }
+
+            .content-box {
+                padding: 14px 16px;
+            }
+            .content-box p,
+            .content-box ul,
+            .content-box ol,
+            .content-box li {
+                font-size: 1.02rem;
+            }
+            .qa-block .a {
+                font-size: 1.02rem;
+            }
+            table {
+                font-size: 0.9rem;
+            }
+            th,
+            td {
+                font-size: 0.9rem;
+                padding: 6px 8px;
+            }
+            .glossary-item strong {
+                font-size: 1.05rem;
+            }
+            .glossary-item p {
+                font-size: 0.98rem;
+            }
+            .activity-box p,
+            .activity-box li {
+                font-size: 1.02rem;
+            }
+            .mnemonic-card p,
+            .mnemonic-card li {
+                font-size: 1.0rem;
+            }
+            .mermaid-step {
+                font-size: 0.8rem;
+                padding: 4px 12px;
+                min-width: 100px;
+            }
+            .toc-grid a {
+                font-size: 15px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .container {
+                padding: 36px 46px 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===== HEADER ===== -->
+        <div class="main-header">
+            <div>
+                <h1>
+                    <i class="fas fa-mountain"></i>
+                    एकाइ ५, पाठ ४: नेपालका पर्यावरणीय क्षेत्रहरू
+                </h1>
+                <div class="subtitle">
+                    कक्षा ११ · सामाजिक अध्ययन तथा जीवनोपयोगी शिक्षा
+                    <span class="badge-class"><i class="fas fa-check-circle"></i> परीक्षा विशेष क्याप्सुल</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== CREDIT BAR ===== -->
+        <div class="credit-bar">
+            <span>
+                <i class="fas fa-user-edit"></i>
+                <span class="name">Prepared by: Narayan Sir</span>
+            </span>
+            <span>
+                <i class="fas fa-envelope"></i>
+                <span class="email">nregmi511@gmail.com</span>
+            </span>
+            <span>
+                <i class="fas fa-copyright"></i>
+                कक्षा ११ – एकाइ ५, पाठ ४
+            </span>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== TABLE OF CONTENTS ===== -->
+        <!-- ========================================================== -->
+
+        <div class="toc-section" id="toc">
+            <h3><i class="fas fa-list-ul"></i> विषयसूची</h3>
+            <div class="toc-grid">
+                <a href="#section1"><i class="fas fa-chevron-right"></i> पारिभाषिक शब्दावली</a>
+                <a href="#section2"><i class="fas fa-chevron-right"></i> विस्तृत प्राज्ञिक नोट</a>
+                <a href="#section3"><i class="fas fa-chevron-right"></i> क्रियाकलाप समाधान</a>
+                <a href="#section4"><i class="fas fa-chevron-right"></i> अभ्यास समाधान</a>
+                <a href="#section5"><i class="fas fa-chevron-right"></i> परीक्षा उपयोगी Q&amp;A</a>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== १. पारिभाषिक शब्दावली ===== -->
+        <!-- ========================================================== -->
+
+        <div class="section-head" id="section1">
+            <i class="fas fa-book-open"></i>
+            १. विषयगत पारिभाषिक शब्दहरू
+            <span class="mark-badge blue">Glossary</span>
+        </div>
+
+        <div class="glossary-grid">
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#66BB6A; margin-right:4px;"></i> पर्यावरणीय क्षेत्र (Ecological Region)</strong>
+                <p>भौगोलिक बनावट, उचाइ, हावापानी, वनस्पति, जीवजन्तु र मानवीय जीवनशैलीमा समानता भएको विशिष्ट प्राकृतिक भूभाग (नेपालमा हिमाल, पहाड र तराई)।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#66BB6A; margin-right:4px;"></i> हिमाली प्रदेश (Himalayan Region)</strong>
+                <p>समुद्र सतहबाट २,८०० मिटरभन्दा माथिको धरातलीय क्षेत्र, जहाँ ४,५०० मिटरभन्दा माथिको भूभाग प्रायः सधैँ हिउँले ढाकिन्छ र कठिन भौगोलिक परिवेश रहन्छ।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#66BB6A; margin-right:4px;"></i> पहाडी प्रदेश (Hilly Region)</strong>
+                <p>समुद्र सतहबाट ६०० मिटरदेखि २,८०० मिटरसम्मको उचाइमा फैलिएको मध्य भाग, जहाँ महाभारत र चुरे पर्वत शृङ्खला, टार, बेँसी र रमणीय उपत्यकाहरू रहेका छन्।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#66BB6A; margin-right:4px;"></i> तराई प्रदेश (Terai Region)</strong>
+                <p>समुद्र सतहबाट ५९ मिटरदेखि ६०० मिटरसम्मको उचाइमा रहेको नेपालको दक्षिणी समथर भूभाग, जुन नदीहरूले ल्याएको मलिलो पाँगो माटोले बनेको छ।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#66BB6A; margin-right:4px;"></i> पाँगो माटो (Alluvial Soil)</strong>
+                <p>हिमाली तथा पहाडी नदीहरूले बगाएर ल्याएको प्राङ्गारिक पदार्थ र खनिजयुक्त अत्यन्तै उपजाऊ माटो, जुन तराईको कृषिको मुख्य आधार हो।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#66BB6A; margin-right:4px;"></i> नेपालको अन्नको भण्डार</strong>
+                <p>तराई प्रदेशको समथर र उपजाऊ जमिनमा सघन रूपमा खाद्यान्न (धान, गहुँ, मकै, उखु) उत्पादन हुने भएकाले तराईलाई दिइएको उपनाम।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#66BB6A; margin-right:4px;"></i> जलविद्युत् सम्भाव्यता (Hydro-power Potential)</strong>
+                <p>हिमाली क्षेत्रका हिमनदीहरू पहाडी भूगोल हुँदै तीव्र गतिमा बग्दा जलविद्युत् उत्पादन गर्न सकिने प्राकृतिक क्षमता।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#66BB6A; margin-right:4px;"></i> आन्तरिक पर्यटन (Internal Tourism)</strong>
+                <p>देशका एक प्रदेशका नागरिकहरू (जस्तै: तराईका मानिस गर्मीमा पहाड/हिमाल र हिमाल/पहाडका मानिस जाडोमा तराई) घुम्न जाने वा दर्शन गर्न जाने आन्तरिक यात्रा।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#66BB6A; margin-right:4px;"></i> क्षेत्रीय अन्तरनिर्भरता (Regional Interdependence)</strong>
+                <p>हिमाल, पहाड र तराईबिच खाद्यान्न, जलस्रोत, बिजुली, औद्योगिक उत्पादन र श्रमको आदानप्रदानमार्फत एकअर्कामा आधारित रहने सम्बन्ध।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#66BB6A; margin-right:4px;"></i> राष्ट्रिय एकता र सद्भाव (National Unity and Harmony)</strong>
+                <p>भौगोलिक विविधताका बाबजुद तीनै पर्यावरणीय क्षेत्रका मानिसहरूबिच रहेको सांस्कृतिक, आर्थिक र सामाजिक सहयोग तथा भ्रातृत्वको भावना।</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- ========================================================== -->
+        <!-- ===== २. विस्तृत प्राज्ञिक नोट ===== -->
+        <!-- ========================================================== -->
+
+        <div class="section-head" id="section2">
+            <i class="fas fa-layer-group"></i>
+            २. विस्तृत प्राज्ञिक नोट
+            <span class="mark-badge gold">Core Notes</span>
+        </div>
+
+        <!-- १. भौगोलिक बनावट र ३ क्षेत्र -->
+        <div class="sub-head"><i class="fas fa-gem"></i> १. नेपालको भौगोलिक बनावट र ३ मुख्य पर्यावरणीय क्षेत्रहरूको परिचय</div>
+
+        <div class="content-box green-light">
+            <p>नेपाल पूर्व-पश्चिम आयताकार रूपमा फैलिएको भूपरिवेष्ठित देश हो। दक्षिणबाट उत्तरतर्फ जाँदा उचाइ क्रमशः बढ्दै जाने भएकाले नेपाललाई मुख्यतया ३ वटा पर्यावरणीय प्रदेशहरूमा विभाजन गरिएको छ:</p>
+            <ul>
+                <li><strong>हिमाली प्रदेश:</strong> नेपालको कुल भूभागको उच्च उत्तरी खण्ड (२,८०० मि. भन्दा माथि)। यहाँ उच्च हिमाली टाकुराहरू (सगरमाथा, कञ्चनजङ्घा आदि), कठोर ठण्डा हावापानी र पातलो बसोबास छ। शेर्पा, गुरुङ, थकाली, डोल्पो आदि जातिको मुख्य बसोबास छ।</li>
+                <li><strong>पहाडी प्रदेश:</strong> मध्य भागमा अवस्थित ६०० मि. देखि २,८०० मि. उचाइको क्षेत्र। काठमाडौँ, पोखरा, धनकुटा, सुर्खेत, दिपायल जस्ता प्रमुख सहर र उपत्यकाहरू यसै प्रदेशमा पर्दछन्। यहाँ राई, लिम्बू, तामाङ, नेवार, मगर, बाहुन, क्षेत्री आदिको बसोबास छ।</li>
+                <li><strong>तराई प्रदेश:</strong> दक्षिणी भागमा अवस्थित ५९ मि. देखि ६०० मि. सम्मको समथर उपजाऊ भूमि। कोसी, गण्डकी र कर्णालीका नदीहरूले ल्याएको पाँगो माटोले बनेको यस क्षेत्रमा नेपालको ५०% भन्दा बढी जनसङ्ख्या बसोबास गर्दछ। यहाँ थारू, यादव, मुसलमान, मधेशी बाहुन/क्षेत्री, राजवंशी लगायतका जातिको बाहुल्य छ।</li>
+            </ul>
+        </div>
+
+        <!-- २. अन्तरसम्बन्ध र अन्तरनिर्भरता -->
+        <div class="sub-head"><i class="fas fa-arrows-spin"></i> २. तीन पर्यावरणीय क्षेत्रबिचको अन्तरसम्बन्ध र अन्तरनिर्भरता</div>
+
+        <div class="content-box blue-light">
+            <div class="interdependence-flow">
+                <div class="inter-card">
+                    <div class="inter-title"><i class="fas fa-snowflake"></i> हिमाली प्रदेश</div>
+                    <div class="inter-sub">जलस्रोत र जडीबुटीको स्रोत</div>
+                </div>
+                <div class="inter-card">
+                    <div class="inter-title"><i class="fas fa-mountain"></i> पहाडी प्रदेश</div>
+                    <div class="inter-sub">जलविद्युत् र फलफूल/तरकारी</div>
+                </div>
+                <div class="inter-card">
+                    <div class="inter-title"><i class="fas fa-wheat-awn"></i> तराई प्रदेश</div>
+                    <div class="inter-sub">अन्नको भण्डार र उद्योगहरू</div>
+                </div>
+            </div>
+
+            <div class="mermaid-flow">
+                <div class="mermaid-step">हिउँ पग्लिएर<br>नदीहरू बग्ने</div>
+                <div class="mermaid-arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="mermaid-step">जलविद्युत्<br>उत्पादन र वितरण</div>
+                <div class="mermaid-arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="mermaid-step">खाद्यान्न र<br>औद्योगिक वस्तु आपूर्ति</div>
+            </div>
+
+            <ul>
+                <li><strong>जलस्रोत र सिँचाइ:</strong> हिमाली हिउँ पग्लिएर बगेका नदीहरूले तराईको भूमिमा सिँचाइ सुविधा पुर्‍याउँछन्।</li>
+                <li><strong>ऊर्जा र जलविद्युत्:</strong> पहाडी क्षेत्रका नदीहरूबाट जलविद्युत् उत्पादन गरी तराईका उद्योग र हिमाली क्षेत्रमा विद्युत् वितरण गरिन्छ।</li>
+                <li><strong>खाद्यान्न र औद्योगिक वस्तु:</strong> तराईका खेतमा उब्जिएको खाद्यान्न र कारखानाबाट बनेका वस्तु हिमाल र पहाडमा आपूर्ति गरिन्छ।</li>
+                <li><strong>मौसमी अनुकूलन र आन्तरिक पर्यटन:</strong> तराईका मानिस गर्मी छल्न पहाड/हिमालतर्फ जान्छन् भने हिमाल/पहाडका मानिस जाडो छल्न तराईतर्फ जान्छन्।</li>
+                <li><strong>सांस्कृतिक सामाजीकरण:</strong> विभिन्न प्रदेशका मानिसहरूको आउजाउ र बसाइँसराइले राष्ट्रिय एकता र सामाजिक सद्भाव बलियो बनाएको छ।</li>
+            </ul>
+        </div>
+
+        <!-- ३. तुलनात्मक तालिका -->
+        <div class="sub-head"><i class="fas fa-table-columns"></i> ३. तीनै पर्यावरणीय क्षेत्रहरूको तुलनात्मक तालिका</div>
+
+        <div class="content-box gold-light">
+            <div class="table-wrap">
+                <div class="table-caption">तालिका: हिमाली, पहाडी र तराई प्रदेशको तुलना</div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width:16%;">तुलनाको आधार</th>
+                            <th style="width:28%;">हिमाली प्रदेश</th>
+                            <th style="width:28%;">पहाडी प्रदेश</th>
+                            <th style="width:28%;">तराई प्रदेश</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>उचाइगत विस्तार</strong></td>
+                            <td>२,८०० मिटरभन्दा माथि (४,५०० मि. माथि स्थायी हिउँ)</td>
+                            <td>६०० मिटरदेखि २,८०० मिटरसम्म</td>
+                            <td>५९ मिटरदेखि ६०० मिटरसम्म (समथर मैदान)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>धरातल र माटो</strong></td>
+                            <td>ज्यादै भिरालो, ढुङ्गे र पत्थरिलो माटो</td>
+                            <td>पहाड, डाँडा, उपत्यका र बेँसी</td>
+                            <td>समथर मैदान, उपजाऊ पाँगो माटो</td>
+                        </tr>
+                        <tr>
+                            <td><strong>मुख्य जातजाति</strong></td>
+                            <td>शेर्पा, थकाली, डोल्पो, मुगाली, गुरुङ, ठकुरी</td>
+                            <td>राई, लिम्बू, तामाङ, नेवार, मगर, बाहुन, क्षेत्री</td>
+                            <td>थारू, यादव, मुसलमान, राजवंशी, मधेशी बाहुन</td>
+                        </tr>
+                        <tr>
+                            <td><strong>मुख्य चाडपर्व</strong></td>
+                            <td>ल्होसार, मणिरिम्ढु, बुद्ध जयन्ती, दसैँ, तिहार</td>
+                            <td>दसैँ, तिहार, उधौली, उभौली, ल्होसार, जात्रा, गौरा</td>
+                            <td>होली, छठ, माघी, इद, दसैँ, तिहार</td>
+                        </tr>
+                        <tr>
+                            <td><strong>धार्मिक/तीर्थस्थल</strong></td>
+                            <td>मुक्तिनाथ, गोसाइँकुण्ड, पाथीभरा, चन्दननाथ</td>
+                            <td>पशुपतिनाथ, बौद्धनाथ, हलेसी, विन्ध्यवासिनी</td>
+                            <td>जानकी मन्दिर, लुम्बिनी, वराहक्षेत्र, गढीमाई</td>
+                        </tr>
+                        <tr>
+                            <td><strong>आर्थिक क्रियाकलाप</strong></td>
+                            <td>पर्वतारोहण, पदयात्रा पर्यटन, जडीबुटी, पशुपालन</td>
+                            <td>कृषि (चिया/फलफूल), जलविद्युत्, व्यापार, सेवा</td>
+                            <td>खाद्यान्न खेती (धान/गहुँ), उद्योग, व्यापार</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- ========================================================== -->
+        <!-- ===== ३. क्रियाकलाप समाधान ===== -->
+        <!-- ========================================================== -->
+
+        <div class="section-head" id="section3">
+            <i class="fas fa-hands"></i>
+            ३. क्रियाकलापको पूर्ण समाधान
+            <span class="mark-badge green">Activities</span>
+        </div>
+
+        <!-- क्रियाकलाप १ -->
+        <div class="sub-head"><i class="fas fa-map"></i> क्रियाकलाप १: खाली नक्सामा तीन प्रदेश देखाई फरक रङ भर्ने</div>
+
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-question-circle" style="color:#2E7D32; margin-right:8px;"></i> प्रश्न (पृष्ठ ९०):</p>
+            <p>नेपालको खाली नक्सामा हिमाली, पहाडी र तराई प्रदेश देखाई फरक फरक रङ भर्ने निर्देशिका तयार पार्नुहोस्।</p>
+        </div>
+
+        <div class="content-box green-light">
+            <p><strong>उत्तर (कक्षामा प्रस्तुत गर्ने ढाँचा):</strong></p>
+            <ol>
+                <li><strong>हिमाली प्रदेश (उत्तर खण्ड):</strong> नीलो वा सेतो रङ प्रयोग गरी २,८०० मिटरमाथिको भाग अङ्कित गर्ने।</li>
+                <li><strong>पहाडी प्रदेश (मध्य खण्ड):</strong> हरियो वा खैरो रङ प्रयोग गरी महाभारत र चुरे पर्वत क्षेत्र सङ्केत गर्ने।</li>
+                <li><strong>तराई प्रदेश (दक्षिण खण्ड):</strong> पहेँलो रङ प्रयोग गरी दक्षिणी समथर मैदान र दोभानहरू देखाउने।</li>
+            </ol>
+        </div>
+
+        <!-- क्रियाकलाप २ -->
+        <div class="sub-head"><i class="fas fa-image"></i> क्रियाकलाप २: तीन भौगोलिक प्रदेशका विशेषता देखाउने पोस्टर</div>
+
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-question-circle" style="color:#2E7D32; margin-right:8px;"></i> प्रश्न (पृष्ठ ९०):</p>
+            <p>नेपालका तीन भौगोलिक प्रदेशका विशेषताहरू देखाउने पोस्टर/प्रस्तुति ढाँचा तयार पार्नुहोस्।</p>
+        </div>
+
+        <div class="poster-box">
+            <p style="font-weight:900; color:#2E7D32; text-align:center; font-size:1.15rem; margin-bottom:8px;">
+                <i class="fas fa-leaf" style="color:#66BB6A;"></i>
+                नेपालका ३ पर्यावरणीय क्षेत्रहरू र तिनका शान
+            </p>
+            <div class="poster-grid">
+                <div class="poster-item">
+                    <div class="poster-title"><i class="fas fa-snowflake"></i> हिमाली प्रदेश</div>
+                    <ul>
+                        <li>विश्वको शिखर सगरमाथा</li>
+                        <li>पदयात्रा र पर्वतारोहण</li>
+                        <li>शेर्पा र थकाली संस्कृति</li>
+                    </ul>
+                </div>
+                <div class="poster-item">
+                    <div class="poster-title"><i class="fas fa-mountain"></i> पहाडी प्रदेश</div>
+                    <ul>
+                        <li>काठमाडौँ/पोखरा सहर</li>
+                        <li>जलविद्युत् र फलफूल</li>
+                        <li>बहुसांस्कृतिक उपत्यका</li>
+                    </ul>
+                </div>
+                <div class="poster-item">
+                    <div class="poster-title"><i class="fas fa-wheat-awn"></i> तराई प्रदेश</div>
+                    <ul>
+                        <li>नेपालको अन्न भण्डार</li>
+                        <li>औद्योगिकीकरण र कृषि</li>
+                        <li>जानकी मन्दिर र लुम्बिनी</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- ========================================================== -->
+        <!-- ===== ४. अभ्यास समाधान ===== -->
+        <!-- ========================================================== -->
+
+        <div class="section-head" id="section4">
+            <i class="fas fa-check-double"></i>
+            ४. अभ्यास तथा परियोजना कार्यको समाधान
+            <span class="mark-badge purple">Exercise</span>
+        </div>
+
+        <!-- अभ्यास १ -->
+        <div class="sub-head"><i class="fas fa-table-list"></i> अभ्यास प्रश्न १: भौगोलिक प्रदेशअनुसारका विशेषताहरूको तालिका</div>
+
+        <div class="content-box blue-light">
+            <div class="table-wrap">
+                <div class="table-caption">तालिका: प्रदेशगत भौगोलिक, जनसाङ्ख्यिक, आर्थिक र सांस्कृतिक विशेषता</div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width:12%;">प्रदेश</th>
+                            <th style="width:22%;">भौगोलिक विशेषता</th>
+                            <th style="width:22%;">जनसाङ्ख्यिक विशेषता</th>
+                            <th style="width:22%;">आर्थिक विशेषता</th>
+                            <th style="width:22%;">सामाजिक तथा सांस्कृतिक विशेषता</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>हिमाली</strong></td>
+                            <td>२८०० मि. माथिको उचाइ, भिरालो र पत्थरिलो जमिन, नदीहरूको उद्गमस्थल।</td>
+                            <td>जनघनत्व निकै पातलो, शेर्पा, थकाली, डोल्पो जातिको बसोबास।</td>
+                            <td>पर्वतारोहण पर्यटन, जडीबुटी सङ्कलन, याक/चौँरी पालन।</td>
+                            <td>ल्होसार, मणिरिम्ढु, गुम्बा र बौद्ध तथा हिन्दु संस्कृति।</td>
+                        </tr>
+                        <tr>
+                            <td><strong>पहाडी</strong></td>
+                            <td>६०० मि. देखि २८०० मि. उचाइ, पहाड, उपत्यका र बेँसीहरू।</td>
+                            <td>मध्यम जनघनत्व, काठमाडौँ/पोखरामा सघन, राई, लिम्बू, तामाङ, नेवार, मगर, बाहुन/क्षेत्री।</td>
+                            <td>जलविद्युत् उत्पादन, चिया/तरकारी/फलफूल खेती, व्यापार र सेवा।</td>
+                            <td>दसैँ, तिहार, उधौली, उभौली, जात्रा, पशुपति/बौद्धनाथ दर्शन।</td>
+                        </tr>
+                        <tr>
+                            <td><strong>तराई</strong></td>
+                            <td>५९ मि. देखि ६०० मि. उचाइ, समथर पाँगो माटोको मैदान।</td>
+                            <td>तीव्र जनसङ्ख्या वृद्धि, सघन जनघनत्व, थारू, यादव, मुसलमान, मधेशी समुदाय।</td>
+                            <td>औद्योगिक कलकारखाना, धान/गहुँ खाद्यान्न उत्पादन, व्यापार।</td>
+                            <td>छठ, होली, माघी, इद, जानकी मन्दिर, लुम्बिनी।</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- अभ्यास २ -->
+        <div class="sub-head"><i class="fas fa-quote-left"></i> अभ्यास प्रश्न २: "नेपालको भौगोलिक अवस्थाको उपयोग गर्न सके नेपाल विश्वकै सम्पन्न देश बन्न सक्छ" भनाइको पुष्टि</div>
+
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">प्रश्न:</span> "नेपालको भौगोलिक अवस्थाको उपयोग गर्न सके नेपाल विश्वकै सम्पन्न देश बन्न सक्छ।" यस भनाइलाई उदाहरण दिएर पुष्टि गर्नुहोस्।</div>
+            <div class="a">
+                <p><strong>उत्तर:</strong> नेपाल भौगोलिक रूपमा सानो भए तापनि यहाँको धरातलीय र पर्यावरणीय विविधता अद्वितीय छ। यस भौगोलिक अवस्थाको वैज्ञानिक र समुचित उपयोग गर्न सके नेपाल विश्वकै सम्पन्न देश बन्न सक्छ भन्ने भनाइलाई देहायका उदाहरणहरूद्वारा पुष्टि गर्न सकिन्छ:</p>
+                <ol>
+                    <li><strong>जलस्रोत र जलविद्युत्को अगाध सम्भावना:</strong> हिमाली क्षेत्रका उच्च हिमनदीहरू पहाडी भूगोल हुँदै बग्ने भएकाले नेपालमा करिब ४२,००० मेगावाट जलविद्युत् व्यावसायिक रूपमा उत्पादन गर्न सकिन्छ। यसबाट उत्पादित बिजुली स्वदेशमा खपत गरी छिमेकी मुलुकहरूमा बिक्री गरेर खर्बौँ विदेशी मुद्रा आर्जन गर्न सकिन्छ।</li>
+                    <li><strong>साहसिक तथा सांस्कृतिक पर्यटनको केन्द्र:</strong> विश्वका १४ वटा ८,००० मिटरभन्दा अग्ला हिमालमध्ये सगरमाथासहित ८ वटा हिमाल नेपालमा छन्। हिमाली पदयात्रा, पहाडी क्षेत्रका पर्यटकीय सहरहरू (पोखरा, नगरकोट) र धार्मिक स्थलहरू (लुम्बिनी, पशुपतिनाथ, जानकी मन्दिर) को विकास गरी विश्वभरका पर्यटक आकर्षित गर्न सकिन्छ।</li>
+                    <li><strong>कृषि तथा जैविक विविधताको उपयोग:</strong> तराईको उपजाऊ पाँगो माटोमा आधुनिक कृषि प्रणाली अपनाएर खाद्यान्नमा आत्मनिर्भर बनी निर्यात गर्न सकिन्छ। पहाडी क्षेत्रमा अलैँची, चिया, ओखर, फलफूल र हिमाली क्षेत्रमा यार्सागुम्बा जस्ता बहुमूल्य जडीबुटीको प्रशोधन गरी विश्व बजारमा पठाउन सकिन्छ।</li>
+                    <li><strong>सन्तुलित क्षेत्रीय विकास:</strong> तराईको कृषि र उद्योग, पहाडको जलविद्युत् र हिमाली क्षेत्रको पर्यटनलाई एकापसमा जोडेर आत्मनिर्भर अर्थतन्त्र निर्माण गर्न सकिन्छ।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- परियोजना कार्य -->
+        <div class="sub-head"><i class="fas fa-diagram-project"></i> परियोजना कार्य: आफू बसेको भौगोलिक क्षेत्रका विशेषतामा लेख</div>
+
+        <div class="qa-block color4">
+            <div class="q"><span class="qnum">प्रश्न:</span> आफू बसेको भौगोलिक क्षेत्रका विशेषताहरू उल्लेख गर्दै एक लेख तयार पार्नुहोस्।</div>
+            <div class="a">
+                <p style="font-weight:900; color:#2E7D32; text-align:center; font-size:1.15rem;">
+                    <i class="fas fa-pen-nib"></i> मेरो भौगोलिक क्षेत्र: पहाडी प्रदेश (काठमाडौँ उपत्यका) को विशेषता
+                </p>
+
+                <p><span class="step-icon">📌</span> <span class="step-title">परिचय:</span> म नेपालको मध्य भागमा अवस्थित पहाडी प्रदेशअन्तर्गतको काठमाडौँ उपत्यकामा बसोबास गर्दछु। यो समुद्र सतहबाट करिब १,३५० मिटरको उचाइमा रहेको छ।</p>
+
+                <p><span class="step-icon">📊</span> <span class="step-title">विशेषताहरू:</span> यहाँ समशीतोष्ण र सुहाउँदो हावापानी पाइन्छ। यहाँ नेवार, बाहुन, क्षेत्री, तामाङ, मगर, राई, लिम्बू लगायत नेपालका सम्पूर्ण जातजातिको बसोबास रहेको छ। यहाँ पशुपतिनाथ, बौद्धनाथ, स्वयम्भुनाथ जस्ता ऐतिहासिक र धार्मिक सम्पदाहरू रहेका छन्। यहाँ कृषि, उद्योग, व्यापार, शिक्षा र सेवा क्षेत्रको उच्च विकास भएको छ।</p>
+
+                <p><span class="step-icon">🎯</span> <span class="step-title">निष्कर्ष:</span> भौगोलिक सुगमता र सांस्कृतिक विविधताका कारण मेरो बसोबास रहेको क्षेत्र नेपालको प्रशासनिक र आर्थिक केन्द्रको रूपमा स्थापित छ।</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- ========================================================== -->
+        <!-- ===== ५. परीक्षा उपयोगी Q&A ===== -->
+        <!-- ========================================================== -->
+
+        <div class="section-head" id="section5">
+            <i class="fas fa-bullseye"></i>
+            ५. परीक्षा विशेष सम्भावित प्रश्नोत्तर
+            <span class="mark-badge pink">High-Yield</span>
+        </div>
+
+        <!-- अति संक्षिप्त -->
+        <div class="sub-head"><i class="fas fa-star"></i> अति संक्षिप्त प्रश्नोत्तरहरू (१ अङ्क)</div>
+
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">प्र.न. १:</span> नेपालको अन्नको भण्डार भन्नाले कुन प्रदेशलाई बुझाउँछ?</div>
+            <div class="a"><strong>उत्तर:</strong> नेपालको अन्नको भण्डार भन्नाले <strong>तराई प्रदेश</strong>लाई बुझाउँछ।</div>
+        </div>
+
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">प्र.न. २:</span> हिमाली प्रदेश कति उचाइमा अवस्थित छ?</div>
+            <div class="a"><strong>उत्तर:</strong> हिमाली प्रदेश समुद्र सतहबाट <strong>२,८०० मिटरभन्दा माथिको</strong> उचाइमा अवस्थित छ।</div>
+        </div>
+
+        <div class="qa-block color5">
+            <div class="q"><span class="qnum">प्र.न. ३:</span> तराई प्रदेशको माटो कसरी बनेको हो?</div>
+            <div class="a"><strong>उत्तर:</strong> तराई प्रदेशको माटो हिमाली र पहाडी नदीहरूले बगाएर ल्याएको मलिलो <strong>पाँगो माटो</strong>ले बनेको हो।</div>
+        </div>
+
+        <div class="qa-block color6">
+            <div class="q"><span class="qnum">प्र.न. ४:</span> पहाडी प्रदेशमा पाइने प्रमुख २ धार्मिक स्थलहरूको नाम लेख्नुहोस्।</div>
+            <div class="a"><strong>उत्तर:</strong> पहाडी प्रदेशमा पाइने प्रमुख दुई धार्मिक स्थलहरू <strong>पशुपतिनाथ</strong> र <strong>बौद्धनाथ</strong> हुन्।</div>
+        </div>
+
+        <div class="qa-block color7">
+            <div class="q"><span class="qnum">प्र.न. ५:</span> हिमाली र तराई प्रदेशबिचको कुनै एक मुख्य अन्तरसम्बन्ध लेख्नुहोस्।</div>
+            <div class="a"><strong>उत्तर:</strong> हिमाली नदीहरूले तराईमा सिँचाइ र जलविद्युत् उपलब्ध गराउँछन् भने तराईले हिमाली क्षेत्रलाई खाद्यान्न आपूर्ति गर्दछ।</div>
+        </div>
+
+        <!-- संक्षिप्त -->
+        <div class="sub-head"><i class="fas fa-star"></i> संक्षिप्त प्रश्नोत्तर (५ अङ्क)</div>
+
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">प्रश्न:</span> नेपालका तीनै पर्यावरणीय क्षेत्रहरू (हिमाल, पहाड र तराई) बिच कसरी अन्तरसम्बन्ध र अन्तरनिर्भरता कायम भएको छ? बुँदागत रूपमा स्पष्ट पार्नुहोस्।</div>
+            <div class="a">
+                <p><strong>उत्तर:</strong> नेपालका तीनवटा पर्यावरणीय क्षेत्रहरू भौगोलिक रूपमा फरक भए तापनि एकअर्कामा अन्योन्याश्रित र अन्तरसम्बन्धित छन्:</p>
+                <ol>
+                    <li><strong>जलस्रोत र सिँचाइको सम्बन्ध:</strong> हिमाली हिउँ पग्लिएर बगेका नदीहरूले तराईको भूमिमा सिँचाइ सुविधा पुर्‍याउँछन् र तराईमा खाद्यान्न उत्पादन बढाउँछन्।</li>
+                    <li><strong>ऊर्जा र जलविद्युत्को सम्बन्ध:</strong> पहाडी क्षेत्रका नदीहरूबाट जलविद्युत् उत्पादन गरी तराईका उद्योगहरू र हिमाली क्षेत्रमा विद्युत् वितरण गरिन्छ।</li>
+                    <li><strong>खाद्यान्न र औद्योगिक वस्तुको आपूर्ति:</strong> तराईका खेतहरूमा उब्जिएको खाद्यान्न र तराईका कारखानाबाट बनेका वस्तुहरू हिमाल र पहाडमा आपूर्ति गरिन्छ।</li>
+                    <li><strong>मौसमी अनुकूलन र आन्तरिक पर्यटन:</strong> तराईका मानिसहरू गर्मी छल्न पहाड र हिमालतर्फ जान्छन् भने हिमाल र पहाडका मानिसहरू जाडो छल्न तराईतर्फ जान्छन्।</li>
+                    <li><strong>सांस्कृतिक सामाजीकरण र राष्ट्रिय एकता:</strong> विभिन्न प्रदेशका मानिसहरूको आउजाउ, विवाह सम्बन्ध र बसाइँसराइले राष्ट्रिय एकता र सामाजिक सद्भाव बलियो बनाएको छ।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- विस्तृत -->
+        <div class="sub-head"><i class="fas fa-gem"></i> विस्तृत प्रश्नोत्तर (८ अङ्क)</div>
+
+        <div class="qa-block color4">
+            <div class="q"><span class="qnum">प्रश्न:</span> "नेपालको हिमाली, पहाडी र तराई प्रदेशबिच धरातलीय र सांस्कृतिक भिन्नता भए तापनि यिनीहरू एकापसमा परिपूरक भई सिङ्गो नेपालको पहिचान निर्माण गरेका छन्।" यस भनाइको विश्लेषणात्मक विवेचना गर्नुहोस्।</div>
+            <div class="a">
+                <p><span class="step-icon">📌</span> <span class="step-title">१. परिचय:</span> नेपाल भौगोलिक र पर्यावरणीय दृष्टिकोणले तीन मुख्य भागहरू—हिमाली प्रदेश, पहाडी प्रदेश र तराई प्रदेशमा विभाजित छ। दक्षिणको समथर तराईदेखि मध्य भागको पहाडी उपत्यका र उत्तरको सर्वोच्च शिखर सगरमाथासम्म फैलिएको यो भूगोलले नेपाललाई विश्व मानचित्रमा एक अनुपम र विविधतायुक्त राष्ट्रका रूपमा चिनाएको छ। धरातल, हावापानी, जातजाति र जीवनशैलीमा भिन्नता भए तापनि यी तीनै प्रदेशहरू एकअर्काका परिपूरक हुन्।</p>
+
+                <p><span class="step-icon">📊</span> <span class="step-title">२. मुख्य विश्लेषण तथा तर्क:</span> तीनै प्रदेशबिचको भिन्नता र परिपूरकतालाई देहायका बुँदाहरूमा विश्लेषण गर्न सकिन्छ:</p>
+
+                <p><strong>(क) धरातलीय र प्राकृतिक परिपूरकता:</strong></p>
+                <ul>
+                    <li>हिमाली प्रदेशले पानी र हिउँको भण्डार (जलस्रोत) प्रदान गर्दछ।</li>
+                    <li>पहाडी प्रदेशले जलविद्युत् उत्पादन, फलफूल, जडीबुटी र पर्यटकीय गन्तव्य प्रदान गर्दछ।</li>
+                    <li>तराई प्रदेशले समथर मैदान र पाँगो माटोका माध्यमबाट देशलाई आवश्यक पर्ने अन्न, तरकारी र औद्योगिक कच्चा पदार्थ उत्पादन गर्दछ।</li>
+                </ul>
+
+                <p><strong>(ख) आर्थिक र व्यापारिक अन्तरनिर्भरता:</strong></p>
+                <ul>
+                    <li>तराईमा बनेका उद्योगहरूका लागि पहाड र हिमालबाट कच्चा पदार्थ र जलविद्युत् प्राप्त हुन्छ।</li>
+                    <li>हिमाल र पहाडका बासिन्दाका लागि आवश्यक खाद्यान्न (धान, उखु, तेल) तराईबाट आपूर्ति हुन्छ।</li>
+                </ul>
+
+                <p><strong>(ग) सामाजिक र सांस्कृतिक सामाजीकरण:</strong></p>
+                <ul>
+                    <li>पूर्वी हिमालका शेर्पा, पहाडका राई/लिम्बू/नेवार/तामाङ र तराईका थारू/यादव/मुसलमान संस्कृतिले नेपाललाई बहुसांस्कृतिक सङ्गम बनाएको छ।</li>
+                    <li>मुक्तिनाथ, पशुपतिनाथ र जानकी मन्दिर जस्ता धार्मिक स्थलहरूले तीनै प्रदेशका नागरिकलाई एउटै आस्थाको सूत्रमा बाँधेका छन्।</li>
+                </ul>
+
+                <p><span class="step-icon">💡</span> <span class="step-title">३. व्यावहारिक र ऐतिहासिक उदाहरण:</span> उदाहरणका लागि, तातोपानी र त्रिशूली नदीबाट उत्पादित जलविद्युत्ले तराईका भैरहवा र विराटनगरका उद्योगहरू सञ्चालन भइरहेका छन्। उता तराईको झापा र मोरङमा फलेको धान हिमाली जिल्ला मनाङ र मुस्ताङसम्म पुग्दछ। हिउँदमा जाडो छल्न हिमालका मानिसहरू तराई झर्छन् भने गर्मी याममा तराईका मानिसहरू पोखरा वा काठमाडौँ घुम्न आउँछन्। यसले आन्तरिक पर्यटन र भ्रातृत्व बढाएको छ।</p>
+
+                <p><span class="step-icon">🎯</span> <span class="step-title">४. निष्कर्ष:</span> निष्कर्षमा, नेपालको हिमाली, पहाडी र तराई प्रदेश केवल भौगोलिक विभाजन मात्र होइनन्, यी त सिङ्गो नेपाल रूपी सुन्दर फूलबारीका तीन मुख्य थुङ्गाहरू हुन्। एउटा प्रदेशबिना अर्को प्रदेशको अस्तित्व अधुरो रहन्छ। त्यसैले, एकीकृत क्षेत्रीय विकास नीति, सडक पूर्वाधारको विस्तार र आपसी भ्रातृत्वलाई प्रवर्द्धन गर्दै तीनै प्रदेशको सन्तुलित विकास गर्नु नै समृद्ध र अखण्ड नेपालको मूल आधार हो।</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- ===== FINAL TIP ===== -->
+        <div class="tip-box" style="background:#2E7D32; margin-top:20px;">
+            <i class="fas fa-lightbulb" style="color:#FFF176;"></i>
+            <strong>अन्तिम सल्लाह:</strong> हिमाल, पहाड र तराई — यी तीनै पर्यावरणीय क्षेत्र नेपालको पहिचान हुन्। तिनको पारस्परिक अन्तरनिर्भरता बुझेर दिगो र सन्तुलित विकास गर्नु नै समृद्ध नेपाल निर्माणको आधार हो।
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <div class="footer-copy">
+            <span><i class="fas fa-user-graduate"></i> Prepared by: <span class="highlight">Narayan Sir</span></span>
+            <span><i class="fas fa-envelope"></i> nregmi511@gmail.com</span>
+            <span><i class="fas fa-copyright"></i> कक्षा ११ – एकाइ ५, पाठ ४</span>
+            <span><i class="fas fa-mobile-alt"></i> Mobile &amp; Smartboard Friendly</span>
+        </div>
+
+    </div>
+    <!-- /container -->
+
+    <!-- ===== SCROLL UP BUTTON ===== -->
+    <button id="scrollUpBtn" aria-label="माथि जानुहोस्">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script>
+        (function() {
+            const btn = document.getElementById('scrollUpBtn');
+
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 400) {
+                    btn.classList.add('visible');
+                } else {
+                    btn.classList.remove('visible');
+                }
+            });
+
+            btn.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        })();
+    </script>
+
+</body>
+</html>
