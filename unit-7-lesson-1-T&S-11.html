@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>एकाइ ७, पाठ १ – नेपालमा जातप्रथा (कक्षा ११)</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --rose: #EC4899;
+            --rose-deep: #BE185D;
+            --rose-light: #FDF2F8;
+            --magenta: #D946EF;
+            --magenta-deep: #A21CAF;
+            --magenta-light: #FAF5FF;
+            --coral: #F43F5E;
+            --coral-deep: #BE123C;
+            --coral-light: #FFF1F2;
+            --orange: #F97316;
+            --orange-deep: #C2410C;
+            --orange-light: #FFF7ED;
+            --amber: #F59E0B;
+            --amber-deep: #B45309;
+            --amber-light: #FFFBEB;
+            --lime: #84CC16;
+            --lime-deep: #4D7C0F;
+            --lime-light: #F7FEE7;
+            --emerald: #10B981;
+            --emerald-deep: #047857;
+            --emerald-light: #ECFDF5;
+            --ink: #1F1B2E;
+            --soft: #57534E;
+            --paper: #ffffff;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background:
+                radial-gradient(1200px 600px at 5% 0%, #FBCFE8 0%, transparent 55%),
+                radial-gradient(1100px 550px at 95% 3%, #FED7AA 0%, transparent 55%),
+                radial-gradient(1200px 700px at 50% 100%, #BBF7D0 0%, transparent 55%),
+                linear-gradient(180deg, #FCE7F3 0%, #FEF3C7 45%, #D9F99D 100%);
+            color: var(--ink);
+            padding: 16px 12px 30px;
+            line-height: 2;
+            scroll-behavior: smooth;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 32px;
+            box-shadow: 0 20px 60px rgba(236, 72, 153, 0.18);
+            padding: 28px 22px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        .container::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #EC4899 0%, #D946EF 20%, #F97316 40%, #F59E0B 60%, #84CC16 80%, #10B981 100%);
+        }
+
+        /* ----- HEADER ----- */
+        .main-header {
+            border-bottom: 4px solid #FBCFE8;
+            padding-bottom: 16px;
+            margin-bottom: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .main-header h1 {
+            font-size: 2rem;
+            font-weight: 900;
+            line-height: 1.25;
+            background: linear-gradient(90deg, #BE185D 0%, #D946EF 40%, #F97316 80%, #F59E0B 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: #EC4899;
+        }
+        .main-header h1 i {
+            -webkit-text-fill-color: #F97316;
+            color: #F97316;
+            margin-right: 10px;
+        }
+        .main-header .subtitle {
+            font-size: 1.16rem;
+            color: var(--soft);
+            font-weight: 600;
+            margin-top: 4px;
+        }
+        .badge-class {
+            background: linear-gradient(90deg, #EC4899, #F97316);
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: 800;
+            padding: 4px 18px;
+            border-radius: 40px;
+            letter-spacing: 0.5px;
+            display: inline-block;
+            margin-left: 6px;
+            box-shadow: 0 3px 12px rgba(249, 115, 22, 0.4);
+        }
+
+        .credit-bar {
+            background: linear-gradient(90deg, #FDF2F8, #FFFBEB, #F7FEE7);
+            border-radius: 60px;
+            padding: 14px 28px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px 20px;
+            margin: 6px 0 24px;
+            border: 2px solid #FBCFE8;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .credit-bar .name { color: var(--rose-deep); font-weight: 800; font-size: 1.15rem; }
+        .credit-bar .email { color: var(--orange-deep); font-weight: 700; }
+        .credit-bar i { color: var(--rose); margin-right: 6px; }
+
+        /* ----- TABLE OF CONTENTS ----- */
+        .toc-section {
+            background: linear-gradient(135deg, #BE185D 0%, #D946EF 50%, #F97316 100%);
+            border-radius: 20px;
+            padding: 18px 24px;
+            margin: 6px 0 28px;
+            box-shadow: 0 8px 24px rgba(236, 72, 153, 0.30);
+        }
+        .toc-section h3 {
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.36rem;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .toc-section h3 i { color: #FEF08A; font-size: 1.3rem; }
+        .toc-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 4px 16px;
+        }
+        .toc-grid a {
+            color: #FCE7F3;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16.5px;
+            padding: 4px 0 4px 6px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .toc-grid a:hover {
+            color: #FEF08A;
+            border-bottom-color: #FEF08A;
+            transform: translateX(4px);
+        }
+        .toc-grid a i { color: #FEF08A; font-size: 0.6rem; min-width: 14px; }
+
+        @media (max-width: 700px) {
+            .toc-grid { grid-template-columns: 1fr 1fr; }
+            .toc-grid a { font-size: 15px; }
+        }
+        @media (max-width: 480px) {
+            .toc-grid { grid-template-columns: 1fr; }
+            .toc-grid a { font-size: 14px; }
+        }
+
+        /* ----- SECTION HEADERS (rotating vibrant gradients) ----- */
+        .section-head {
+            font-size: 1.7rem;
+            font-weight: 900;
+            color: #ffffff;
+            background: linear-gradient(135deg, #BE185D 0%, #EC4899 50%, #D946EF 100%);
+            margin: 42px 0 16px;
+            padding: 12px 22px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            scroll-margin-top: 80px;
+            box-shadow: 0 6px 20px rgba(236, 72, 153, 0.32);
+        }
+        .section-head:nth-of-type(2n) {
+            background: linear-gradient(135deg, #F97316 0%, #F59E0B 100%);
+            box-shadow: 0 6px 20px rgba(249, 115, 22, 0.32);
+        }
+        .section-head:nth-of-type(3n) {
+            background: linear-gradient(135deg, #84CC16 0%, #10B981 100%);
+            box-shadow: 0 6px 20px rgba(132, 204, 22, 0.32);
+        }
+        .section-head:nth-of-type(5n) {
+            background: linear-gradient(135deg, #F43F5E 0%, #D946EF 100%);
+            box-shadow: 0 6px 20px rgba(244, 63, 94, 0.32);
+        }
+        .section-head i { font-size: 1.5rem; color: #FEF08A; }
+        .section-head .mark-badge {
+            color: var(--rose-deep);
+            font-size: 0.7rem;
+            font-weight: 800;
+            padding: 3px 14px;
+            border-radius: 40px;
+            margin-left: 4px;
+            background: #ffffff;
+        }
+        .section-head .mark-badge.gold { background: #FEF08A; color: #713F12; }
+        .section-head .mark-badge.green { background: #BEF264; color: #365314; }
+        .section-head .mark-badge.purple { background: #F5D0FE; color: #701A75; }
+        .section-head .mark-badge.blue { background: #BAE6FD; color: #0C4A6E; }
+        .section-head .mark-badge.pink { background: #FBCFE8; color: #831843; }
+
+        .sub-head {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--rose-deep);
+            margin: 28px 0 12px;
+            padding-left: 14px;
+            border-left: 6px solid var(--orange);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            scroll-margin-top: 80px;
+        }
+        .sub-head i { color: var(--orange); font-size: 1.1rem; }
+
+        .sub-head-sm {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--rose-deep);
+            margin: 18px 0 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sub-head-sm i { color: var(--orange); }
+
+        /* ----- CONTENT BOXES ----- */
+        .content-box {
+            border-radius: 16px;
+            padding: 20px 26px;
+            margin: 14px 0 18px;
+            border-left: 6px solid var(--rose);
+            font-weight: 500;
+            line-height: 2;
+        }
+        .content-box p,
+        .content-box ul,
+        .content-box ol,
+        .content-box li {
+            font-size: 1.19rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .content-box ul,
+        .content-box ol { padding-left: 28px; margin: 8px 0 8px; }
+        .content-box li { margin-bottom: 6px; }
+        .content-box strong { color: var(--rose-deep); font-weight: 900; }
+
+        .content-box.brown-light   { border-left-color: var(--rose);    background: #FDF2F8; }
+        .content-box.amber-light   { border-left-color: var(--orange);  background: #FFF7ED; }
+        .content-box.blue-light    { border-left-color: var(--magenta); background: #FAF5FF; }
+        .content-box.green-light   { border-left-color: var(--emerald); background: #ECFDF5; }
+        .content-box.purple-light  { border-left-color: var(--magenta); background: #FAF5FF; }
+        .content-box.teal-light    { border-left-color: var(--amber);   background: #FFFBEB; }
+        .content-box.pink-light    { border-left-color: var(--coral);   background: #FFF1F2; }
+        .content-box.gold-light    { border-left-color: var(--lime);    background: #F7FEE7; }
+
+        /* ----- TABLES ----- */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 16px 0 14px;
+            border-radius: 14px;
+            border: 2px solid #FBCFE8;
+            box-shadow: 0 4px 16px rgba(236, 72, 153, 0.08);
+        }
+        table { width: 100%; border-collapse: collapse; font-size: 1.05rem; min-width: 320px; }
+        th, td {
+            padding: 12px 16px;
+            border: 1px solid #FBCFE8;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background: linear-gradient(135deg, #BE185D 0%, #D946EF 100%);
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.08rem;
+        }
+        td { font-weight: 500; font-size: 1.05rem; }
+        tbody tr:nth-child(even) { background: #FDF2F8; }
+        tbody tr:hover { background: #FCE7F3; }
+        .table-caption {
+            background: linear-gradient(90deg, #FDF2F8, #FFF7ED);
+            padding: 10px 18px;
+            font-weight: 700;
+            font-size: 1.08rem;
+            color: var(--rose-deep);
+            border-bottom: 2px solid #FBCFE8;
+        }
+
+        /* ----- Q&A BLOCKS ----- */
+        .qa-block {
+            border-radius: 16px;
+            padding: 18px 24px;
+            margin: 14px 0 18px;
+            border-left: 6px solid var(--rose);
+        }
+        .qa-block.color1 { border-left-color: var(--rose);    background: #FDF2F8; }
+        .qa-block.color2 { border-left-color: var(--magenta); background: #FAF5FF; }
+        .qa-block.color3 { border-left-color: var(--emerald); background: #ECFDF5; }
+        .qa-block.color4 { border-left-color: var(--amber);   background: #FFFBEB; }
+        .qa-block.color5 { border-left-color: var(--orange);  background: #FFF7ED; }
+        .qa-block.color6 { border-left-color: var(--lime);    background: #F7FEE7; }
+        .qa-block.color7 { border-left-color: var(--coral);   background: #FFF1F2; }
+        .qa-block.color8 { border-left-color: #A855F7;        background: #FAF5FF; }
+
+        .qa-block .q {
+            font-weight: 900;
+            color: var(--rose-deep);
+            display: flex;
+            gap: 10px;
+            align-items: baseline;
+            font-size: 1.22rem;
+        }
+        .qa-block .q .qnum {
+            color: var(--orange);
+            font-weight: 900;
+            min-width: 30px;
+        }
+        .qa-block .a {
+            margin-top: 6px;
+            padding-left: 46px;
+            color: #2d2537;
+            font-weight: 500;
+            font-size: 1.19rem;
+        }
+        .qa-block .a ul,
+        .qa-block .a ol { padding-left: 24px; margin: 6px 0 6px; }
+        .qa-block .a li { margin-bottom: 5px; font-weight: 500; }
+        .qa-block .a strong { color: var(--rose-deep); font-weight: 900; }
+        .qa-block .a .step-title {
+            font-weight: 700;
+            color: var(--magenta-deep);
+            font-size: 1.1rem;
+        }
+
+        /* ----- GLOSSARY GRID ----- */
+        .glossary-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin: 16px 0 8px;
+        }
+        .glossary-item {
+            background: #FFFBEB;
+            border-radius: 12px;
+            padding: 14px 18px;
+            border-left: 5px solid var(--rose);
+            transition: transform .2s;
+        }
+        .glossary-item:nth-child(5n+1) { border-left-color: var(--rose);    background: #FDF2F8; }
+        .glossary-item:nth-child(5n+2) { border-left-color: var(--magenta); background: #FAF5FF; }
+        .glossary-item:nth-child(5n+3) { border-left-color: var(--orange);  background: #FFF7ED; }
+        .glossary-item:nth-child(5n+4) { border-left-color: var(--amber);   background: #FFFBEB; }
+        .glossary-item:nth-child(5n)   { border-left-color: var(--lime);    background: #F7FEE7; }
+        .glossary-item:hover { transform: translateY(-2px); }
+        .glossary-item strong {
+            color: var(--rose-deep);
+            font-size: 1.15rem;
+            font-weight: 900;
+        }
+        .glossary-item p {
+            margin-top: 3px;
+            font-size: 1.125rem;
+            color: #2d2537;
+            font-weight: 500;
+        }
+
+        /* ----- FLOW CHART (CSS) ----- */
+        .mermaid-flow {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            margin: 16px 0;
+            padding: 18px 12px;
+            background: linear-gradient(135deg, #FDF2F8, #FFF7ED, #F7FEE7);
+            border-radius: 20px;
+            border: 2px dashed var(--orange);
+        }
+        .mermaid-step {
+            background: #ffffff;
+            padding: 8px 22px;
+            border-radius: 40px;
+            font-weight: 800;
+            font-size: 1rem;
+            color: var(--rose-deep);
+            box-shadow: 0 3px 10px rgba(236, 72, 153, 0.18);
+            border: 2px solid var(--rose);
+            text-align: center;
+            min-width: 160px;
+        }
+        .mermaid-step.root {
+            background: linear-gradient(135deg, #BE185D, #D946EF);
+            color: #ffffff;
+            border-color: transparent;
+            box-shadow: 0 6px 18px rgba(236, 72, 153, 0.40);
+        }
+        .mermaid-step.rise   { border-color: var(--emerald); color: var(--emerald-deep); }
+        .mermaid-step.decline{ border-color: var(--coral);   color: var(--coral-deep); }
+        .mermaid-arrow {
+            font-size: 1.6rem;
+            color: var(--orange);
+            line-height: 1;
+            font-weight: 800;
+        }
+        @media (max-width: 600px) {
+            .mermaid-step { font-size: 0.85rem; padding: 6px 14px; min-width: 120px; }
+        }
+        @media (min-width: 768px) {
+            .mermaid-flow {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 4px 14px;
+            }
+        }
+
+        /* ----- MNEMONIC CARD ----- */
+        .mnemonic-card {
+            background: linear-gradient(135deg, #FEF08A, #FED7AA);
+            border-radius: 14px;
+            padding: 16px 22px;
+            border: 2px solid #FDE047;
+            border-left: 6px solid var(--orange);
+            margin: 12px 0;
+            box-shadow: 0 4px 14px rgba(249, 115, 22, 0.12);
+        }
+        .mnemonic-card .mn-title {
+            font-weight: 900;
+            color: var(--orange-deep);
+            font-size: 1.12rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+        .mnemonic-card .mn-title i { color: var(--orange); }
+        .mnemonic-card .mn-code {
+            display: inline-block;
+            background: linear-gradient(90deg, #EC4899, #F97316);
+            color: #ffffff;
+            font-weight: 900;
+            padding: 2px 14px;
+            border-radius: 30px;
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+        .mnemonic-card p,
+        .mnemonic-card li {
+            font-weight: 500;
+            font-size: 1.08rem;
+            margin-bottom: 4px;
+        }
+        .mnemonic-card ul { padding-left: 24px; }
+        .mnemonic-card strong { color: var(--rose-deep); font-weight: 900; }
+
+        /* ----- ACTIVITY BOX ----- */
+        .activity-box {
+            background: linear-gradient(135deg, #F7FEE7, #ECFDF5);
+            border-radius: 16px;
+            padding: 18px 22px;
+            border: 2px solid #BEF264;
+            margin: 12px 0;
+            border-left: 6px solid var(--lime);
+        }
+        .activity-box .act-title {
+            font-weight: 900;
+            color: var(--lime-deep);
+            font-size: 1.1rem;
+        }
+        .activity-box p,
+        .activity-box li {
+            font-weight: 500;
+            font-size: 1.12rem;
+        }
+        .activity-box ul,
+        .activity-box ol { padding-left: 24px; }
+
+        /* ----- SPEECH BOX (वक्तव्य) ----- */
+        .speech-box {
+            background: linear-gradient(135deg, #FFFBEB, #FFF7ED);
+            border-radius: 18px;
+            padding: 24px 28px;
+            margin: 18px 0;
+            border: 3px solid #FCD34D;
+            border-left: 8px solid var(--amber);
+            position: relative;
+            box-shadow: 0 8px 24px rgba(245, 158, 11, 0.15);
+        }
+        .speech-box::before {
+            content: "❝";
+            position: absolute;
+            top: -8px;
+            left: 18px;
+            font-size: 4rem;
+            color: var(--amber);
+            font-family: Georgia, serif;
+            line-height: 1;
+            opacity: 0.5;
+        }
+        .speech-box .speech-head {
+            display: inline-block;
+            background: linear-gradient(90deg, #F59E0B, #F97316);
+            color: #fff;
+            font-weight: 800;
+            font-size: 0.9rem;
+            padding: 3px 16px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+        .speech-box p {
+            font-size: 1.15rem;
+            font-weight: 500;
+            line-height: 2;
+            color: #3d2b09;
+            margin-bottom: 12px;
+            padding-left: 12px;
+        }
+        .speech-box p:last-child { margin-bottom: 0; }
+        .speech-box em { color: var(--orange-deep); font-weight: 700; }
+
+        /* ----- POEM BOX (कविता) ----- */
+        .poem-box {
+            background: linear-gradient(135deg, #FDF2F8, #FFF1F2);
+            border-radius: 18px;
+            padding: 26px 24px;
+            margin: 18px 0;
+            border: 3px solid #F9A8D4;
+            border-left: 8px solid var(--rose);
+            position: relative;
+            text-align: center;
+            box-shadow: 0 8px 24px rgba(236, 72, 153, 0.15);
+        }
+        .poem-box::before {
+            content: "❦";
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--rose);
+            color: #fff;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+        .poem-box .poem-title {
+            display: inline-block;
+            background: linear-gradient(90deg, #EC4899, #D946EF);
+            color: #fff;
+            font-weight: 800;
+            font-size: 1rem;
+            padding: 4px 22px;
+            border-radius: 20px;
+            margin-bottom: 18px;
+            margin-top: 8px;
+            letter-spacing: 0.5px;
+        }
+        .poem-box .poem-line {
+            font-size: 1.2rem;
+            font-weight: 600;
+            line-height: 2.1;
+            color: #5b1e3a;
+            font-style: italic;
+            margin: 0;
+            padding: 2px 0;
+        }
+        .poem-box .stanza-break {
+            height: 14px;
+        }
+
+        /* ----- EDITORIAL BOX (सम्पादकीय) ----- */
+        .editorial-box {
+            background: #FFFBF5;
+            border-radius: 18px;
+            padding: 26px 30px;
+            margin: 20px 0;
+            border: 2px solid #FDE68A;
+            box-shadow: 0 8px 24px rgba(180, 83, 9, 0.10);
+            position: relative;
+            font-family: 'Noto Sans Devanagari', serif;
+        }
+        .editorial-box::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #F59E0B, #EC4899, #D946EF);
+            border-radius: 18px 18px 0 0;
+        }
+        .editorial-box .editorial-head {
+            text-align: center;
+            border-bottom: 3px double #FDE68A;
+            padding-bottom: 14px;
+            margin-bottom: 18px;
+        }
+        .editorial-box .editorial-head .paper-name {
+            font-size: 0.9rem;
+            font-weight: 800;
+            color: var(--amber-deep);
+            letter-spacing: 2px;
+            margin-bottom: 4px;
+            text-transform: uppercase;
+        }
+        .editorial-box .editorial-head .editorial-title {
+            font-size: 1.45rem;
+            font-weight: 900;
+            color: var(--orange-deep);
+            line-height: 1.4;
+            background: linear-gradient(90deg, #C2410C, #BE185D);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .editorial-box p {
+            font-size: 1.15rem;
+            font-weight: 500;
+            line-height: 2;
+            color: #3d2b09;
+            margin-bottom: 14px;
+            text-align: justify;
+        }
+        .editorial-box p:last-child { margin-bottom: 0; }
+        .editorial-box p::first-letter {
+            font-weight: 900;
+            color: var(--orange-deep);
+        }
+
+        /* ----- SCROLL UP BUTTON ----- */
+        #scrollUpBtn {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            background: linear-gradient(135deg, #EC4899, #F97316);
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            box-shadow: 0 6px 24px rgba(236, 72, 153, 0.5);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            font-weight: 800;
+        }
+        #scrollUpBtn.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        #scrollUpBtn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 8px 30px rgba(249, 115, 22, 0.6);
+        }
+
+        /* ----- FOOTER ----- */
+        .footer-copy {
+            margin-top: 40px;
+            padding: 22px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #BE185D 0%, #D946EF 40%, #F97316 70%, #F59E0B 100%);
+            color: #ffffff;
+            text-align: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 28px;
+            font-weight: 700;
+            font-size: 0.98rem;
+        }
+        .footer-copy i { color: #FEF08A; margin-right: 6px; }
+        .footer-copy .highlight { font-weight: 800; color: #FEF08A; }
+
+        hr {
+            border: none;
+            border-top: 3px dotted #FBCFE8;
+            margin: 28px 0 10px;
+        }
+
+        .tip-box {
+            background: linear-gradient(135deg, #BE185D 0%, #F97316 100%);
+            color: #ffffff;
+            border-radius: 14px;
+            padding: 16px 22px;
+            margin: 12px 0;
+            font-weight: 500;
+            font-size: 1.1rem;
+            box-shadow: 0 6px 20px rgba(190, 24, 93, 0.30);
+        }
+        .tip-box i { margin-right: 8px; color: #FEF08A; }
+        .tip-box strong { color: #FEF08A; }
+
+        /* ----- RESPONSIVE ----- */
+        @media (max-width: 600px) {
+            .container { padding: 16px 12px 24px; border-radius: 20px; }
+            .main-header h1 { font-size: 1.5rem; }
+            .section-head { font-size: 1.35rem; padding: 10px 16px; }
+            .sub-head { font-size: 1.15rem; }
+            .qa-block .a { padding-left: 12px; }
+            .qa-block .q { font-size: 1.05rem; flex-wrap: wrap; }
+            .credit-bar {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+                font-size: 0.9rem;
+                padding: 10px 16px;
+            }
+            .glossary-grid { grid-template-columns: 1fr; }
+            #scrollUpBtn {
+                width: 50px; height: 50px; font-size: 1.3rem;
+                bottom: 18px; right: 18px;
+            }
+            .toc-section { padding: 14px 16px; }
+            .content-box { padding: 14px 16px; }
+            .content-box p,
+            .content-box ul,
+            .content-box ol,
+            .content-box li { font-size: 1.02rem; }
+            .qa-block .a { font-size: 1.02rem; }
+            table { font-size: 0.9rem; }
+            th, td { font-size: 0.9rem; padding: 6px 8px; }
+            .glossary-item strong { font-size: 1.05rem; }
+            .glossary-item p { font-size: 0.98rem; }
+            .activity-box p,
+            .activity-box li { font-size: 1.02rem; }
+            .mnemonic-card p,
+            .mnemonic-card li { font-size: 1.0rem; }
+            .mermaid-step { font-size: 0.8rem; padding: 4px 12px; min-width: 100px; }
+            .toc-grid a { font-size: 15px; }
+            .speech-box { padding: 20px 18px; }
+            .speech-box p { font-size: 1.02rem; padding-left: 4px; }
+            .poem-box { padding: 24px 16px; }
+            .poem-box .poem-line { font-size: 1.05rem; }
+            .editorial-box { padding: 20px 18px; }
+            .editorial-box .editorial-head .editorial-title { font-size: 1.15rem; }
+            .editorial-box p { font-size: 1.02rem; }
+        }
+        @media (min-width: 768px) {
+            .container { padding: 36px 46px 50px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===== HEADER ===== -->
+        <div class="main-header">
+            <div>
+                <h1>
+                    <i class="fas fa-people-group"></i>
+                    एकाइ ७, पाठ १: नेपालमा जातप्रथा
+                </h1>
+                <div class="subtitle">
+                    कक्षा ११ · सामाजिक अध्ययन तथा जीवनोपयोगी शिक्षा
+                    <span class="badge-class"><i class="fas fa-check-circle"></i> परीक्षा विशेष क्याप्सुल</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== CREDIT BAR ===== -->
+        <div class="credit-bar">
+            <span>
+                <i class="fas fa-user-edit"></i>
+                <span class="name">Prepared by: Narayan Sir</span>
+            </span>
+            <span>
+                <i class="fas fa-envelope"></i>
+                <span class="email">nregmi511@gmail.com</span>
+            </span>
+            <span>
+                <i class="fas fa-copyright"></i>
+                कक्षा ११ – एकाइ ७, पाठ १
+            </span>
+        </div>
+
+        <!-- ===== TABLE OF CONTENTS ===== -->
+        <div class="toc-section" id="toc">
+            <h3><i class="fas fa-list-ul"></i> विषयसूची</h3>
+            <div class="toc-grid">
+                <a href="#section1"><i class="fas fa-chevron-right"></i> पारिभाषिक शब्दावली</a>
+                <a href="#section2"><i class="fas fa-chevron-right"></i> विस्तृत प्राज्ञिक नोट</a>
+                <a href="#section3"><i class="fas fa-chevron-right"></i> क्रियाकलाप समाधान</a>
+                <a href="#section4"><i class="fas fa-chevron-right"></i> अभ्यास समाधान</a>
+                <a href="#section5"><i class="fas fa-chevron-right"></i> परीक्षा उपयोगी Q&amp;A</a>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== १. पारिभाषिक शब्दावली ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section1">
+            <i class="fas fa-book-open"></i>
+            १. विषयगत पारिभाषिक शब्दावली
+            <span class="mark-badge blue">Glossary</span>
+        </div>
+
+        <div class="glossary-grid">
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> जात (Caste)</strong>
+                <p>वंशपरम्परा, धर्म, गुण, आकृति, बासस्थान आदिका आधारमा विभाजित मानिसहरूको सामाजिक वर्ग वा समूहलाई जात भनिन्छ।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> जातप्रथा (Caste System)</strong>
+                <p>जन्मका आधारमा समाजलाई विभिन्न उच्च र निच वर्गमा विभाजन गरी छुवाछुत, विभेद र सामाजिक असमानतालाई निरन्तरता दिने परम्परागत कुप्रथालाई जातप्रथा भनिन्छ।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> छुवाछुत (Untouchability)</strong>
+                <p>जात वा जन्मका आधारमा कुनै व्यक्ति वा समुदायलाई अछूत ठानी सार्वजनिक वा निजी स्थानमा प्रवेश, खानपान वा अन्तरक्रियामा प्रतिबन्ध लगाउने अमानवीय सामाजिक अपराधलाई छुवाछुत भनिन्छ।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> वर्ण व्यवस्था (Varna System)</strong>
+                <p>प्राचीन वैदिक कालमा समाजलाई श्रम, रुचि र कार्य विशिष्टीकरणका आधारमा चार वर्गहरू (ब्राह्मण, क्षत्री, वैश्य र शूद्र) मा विभाजन गरिएको सामाजिक व्यवस्था।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> दैवी अवधारणा (Divine Theory)</strong>
+                <p>ईश्वर वा धर्मको इच्छा अनुसार समाजलाई कार्य विभाजन गर्न चार वर्ण (ब्राह्मण, क्षत्री, वैश्य, शूद्र) को सिर्जना भएको र पछि सोही व्यवस्था जातप्रथामा रूपान्तरित भएको भन्ने धार्मिक-पौराणिक दृष्टिकोण।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> शास्त्रीय अवधारणा (Classical Theory)</strong>
+                <p>इसापूर्व ३०० देखि २०० सम्मको मनुस्मृति काल र ऋग्वेद पछिका धार्मिक ग्रन्थहरूमा शोषित वर्गमाथि नियन्त्रण कायम गर्न र श्रम शोषण गर्न बनाइएका कडा कानुनी र धार्मिक नियमहरूबाट जातप्रथाको विकास भएको भन्ने अवधारणा।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> व्यवहारजन्य अवधारणा (Behavioral Theory)</strong>
+                <p>रुचि, क्षमता र पेसागत विशिष्टीकरणका आधारमा सुरु भएको पेसा कालान्तरमा पुर्खाउली र जन्ममा आधारित बन्दै जाँदा जातप्रथा सिर्जना भएको भन्ने व्यावहारिक-समाजशास्त्रीय दृष्टिकोण।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> मुलुकी ऐन, २०२०</strong>
+                <p>विक्रम संवत् २०२० मा राजा महेन्द्रको पालामा जारी भएको ऐतिहासिक कानुन, जसले नेपालमा पहिलोपटक कानुनी रूपमा जातप्रथा, छुवाछुत र जातीय भेदभावलाई पूर्ण रूपमा बन्देज लगाएको थियो।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> धारा २४ (नेपालको संविधान)</strong>
+                <p>नेपालको संविधान (२०७२) मा व्यवस्था गरिएको 'छुवाछुत तथा भेदभावविरुद्धको हक', जसले कुनै पनि व्यक्तिलाई उत्पत्ति, जात, जाति वा शारीरिक अवस्थाका आधारमा भेदभाव गर्न पूर्ण रूपमा प्रतिबन्ध लगाएको छ।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> मानव अधिकार (Human Rights)</strong>
+                <p>जन्मजात रूपमा प्रत्येक व्यक्तिले पाउने स्वतन्त्रता, समानता, सम्मानजनक जीवन र विभेदरहित वातावरणमा बाँच्न पाउने मौलिक अधिकार।</p>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== २. विस्तृत प्राज्ञिक नोट ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section2">
+            <i class="fas fa-book"></i>
+            २. विस्तृत प्राज्ञिक नोट
+            <span class="mark-badge gold">Detailed Notes</span>
+        </div>
+
+        <!-- २.१ Background -->
+        <div class="sub-head">
+            <i class="fas fa-clock-rotate-left"></i>
+            २.१ नेपालमा जातप्रथाको ऐतिहासिक पृष्ठभूमि
+        </div>
+
+        <div class="content-box amber-light">
+            <ul>
+                <li><strong>नेपालको संवैधानिक घोषणा:</strong> नेपालको संविधानको धारा २४ मा स्पष्ट उल्लेख छ — <em>"उत्पत्ति, जात, जाति वा शारीरिक अवस्थाको आधारमा कुनै व्यक्ति वा समुदायलाई उच्च वा निच दर्शाउने, जात, जाति वा छुवाछुतका आधारमा सामाजिक धार्मिक भेदभावलाई न्यायोचित मान्ने वा छुवाछुत तथा जातीय उच्चता वा घृणामा आधारित विचारको प्रचारप्रसार गर्न वा जातीय विभेदलाई कुनै पनि किसिमले प्रोत्साहन गर्न पाइने छैन।"</em></li>
+                <li><strong>ऐतिहासिक प्रयासहरू:</strong> वि.सं. २००७ मा प्रजातन्त्र प्राप्त भएपछि जातप्रथा र छुवाछुत अन्त्यका लागि विभिन्न प्रयासहरू भए।</li>
+                <li><strong>वि.सं. २०२० को मुलुकी ऐन:</strong> विक्रम संवत् २०२० मा बनेको नयाँ मुलुकी ऐनले जातीय भेदभाव र छुवाछुतलाई कानुनी रूपमा पूर्ण रूपमा बन्देज गर्‍यो।</li>
+                <li><strong>वर्तमान अवस्था:</strong> कानुनी रूपमा अन्त्य गरिए तापनि सामाजिक, व्यावहारिक र ग्रामीण चेतनाको स्तरमा अझै पनि छुवाछुत र जातीय विभेदका अवशेषहरू पूर्ण रूपमा हट्न सकेका छैनन्।</li>
+            </ul>
+        </div>
+
+        <!-- २.२ Three Theories -->
+        <div class="sub-head">
+            <i class="fas fa-diagram-project"></i>
+            २.२ जातप्रथाको उत्पत्तिका तीन मुख्य अवधारणाहरू
+        </div>
+
+        <div class="content-box pink-light">
+            <p><strong>(क) जातको दैवी अवधारणा (Divine Theory):</strong></p>
+            <ul>
+                <li>आजभन्दा करिब ३००० वर्ष पहिले यस अवधारणाको विकास भएको मानिन्छ।</li>
+                <li>यस अवधारणाले जातलाई मानवको वर्गसँग जोड्दछ।</li>
+                <li>मानव शरीरका अङ्गहरू जस्तै समाज पनि एक शरीर हो र सबै अङ्गहरूको संयुक्त सहकार्यबाट समाज चल्दछ भन्ने मानिन्छ।</li>
+                <li>पौराणिक कालमा समाजलाई व्यवस्थित गर्न चार पद/वर्ण सिर्जना गरियो:</li>
+            </ul>
+            <div class="table-wrap" style="margin:10px 0 0;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width:30%;">वर्ण</th>
+                            <th>मुख्य कार्य</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>ब्राह्मण</strong></td><td>बौद्धिक काम गर्ने, सल्लाह-परामर्श दिने, र शिक्षा दिने व्यक्तिहरू।</td></tr>
+                        <tr><td><strong>क्षत्री</strong></td><td>सुरक्षा सेवा, शासन गर्ने र वीरता प्रदर्शन गर्ने व्यक्तिहरू।</td></tr>
+                        <tr><td><strong>वैश्य</strong></td><td>उत्पादनमूलक कृषि, व्यापार र व्यावसायिक काम गर्ने व्यक्तिहरू।</td></tr>
+                        <tr><td><strong>शूद्र</strong></td><td>श्रम, सीप र सेवामूलक कार्यमा रुचि राख्ने व्यक्तिहरू।</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="margin-top:10px;"><em>प्रारम्भमा यी पदहरू रुचि र योग्यताका आधारमा परिवर्तनशील थिए (ब्राह्मणको छोरो शूद्र वा शूद्रको छोरो ब्राह्मण हुन सक्दथ्यो)।</em></p>
+        </div>
+
+        <div class="content-box blue-light">
+            <p><strong>(ख) जातको शास्त्रीय अवधारणा (Classical Theory):</strong></p>
+            <ul>
+                <li>इसापूर्व ३०० देखि २०० सम्मको समयलाई मनुस्मृतिकाल मानिन्छ।</li>
+                <li>यस अवधारणा अनुसार जात मानिस स्वयंले बनाएको सामाजिक र कानुनी व्यवस्था हो।</li>
+                <li>ऋग्वेदमा कामका आधारमा वर्ण व्यवस्था गरिए तापनि पछि मनुस्मृतिका धार्मिक नियमहरूले यसलाई जन्ममा आधारित कडा जातप्रथामा परिणत गरिदिए।</li>
+                <li>समाजका टाढाबाठा र सत्ताधारी वर्गले श्रमजीवी (शूद्र) हरूको श्रम शोषण गरे र उनीहरूलाई तल्लो दर्जामा राखी अमानवीय व्यवहार गरे।</li>
+                <li>युद्धमा हारेका, अपराध गरेका वा बहिष्कृत मानिसहरूलाई पनि शूद्र वर्गमा समावेश गरियो।</li>
+                <li>जातीय भेदभावलाई धर्म र संस्कृतिसँग जोडेर व्याख्या गरिएकाले यो प्रथा समाजमा जरा गाडेर बस्यो।</li>
+            </ul>
+        </div>
+
+        <div class="content-box green-light">
+            <p><strong>(ग) जातको व्यवहारजन्य अवधारणा (Behavioral Theory):</strong></p>
+            <ul>
+                <li>मानिसले आफ्नो रुचि, प्रतिभा र आवश्यकता अनुसार काममा विशिष्टीकरण (Specialization) गर्दै लगे।</li>
+                <li>सुरुमा काम र सीपका आधारमा वर्गीकरण गरिएको पेसा कालान्तरमा पुर्खाउली (Hereditary) र जन्मका आधारमा निश्चित हुने परम्परा बन्यो।</li>
+                <li>यसले गर्दा शूद्र वर्गका मानिसहरू राजनीतिक, प्रशासनिक र आर्थिक अधिकारहरूबाट वञ्चित हुँदै गए।</li>
+                <li>परिणामस्वरूप समाजमा जातीय विभेदले मौलाउने मौका पायो।</li>
+            </ul>
+        </div>
+
+        <!-- २.३ Flowchart -->
+        <div class="sub-head">
+            <i class="fas fa-sitemap"></i>
+            २.३ जातप्रथाको विकासक्रम र उत्पत्ति सम्बन्धी प्रवाहचित्र
+        </div>
+
+        <div class="mermaid-flow">
+            <div class="mermaid-step root">प्राचीन श्रम र कार्य विशिष्टीकरण</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step">चार वर्ण व्यवस्था</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step rise">दैवी अवधारणा</div>
+            <div class="mermaid-arrow">+</div>
+            <div class="mermaid-step rise">शास्त्रीय अवधारणा</div>
+            <div class="mermaid-arrow">+</div>
+            <div class="mermaid-step rise">व्यवहारजन्य अवधारणा</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step decline">जन्मका आधारमा भेदभाव</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step">मुलुकी ऐन २०२०</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step rise">संविधान धारा २४</div>
+        </div>
+
+        <!-- २.४ Comparison Table -->
+        <div class="sub-head">
+            <i class="fas fa-scale-balanced"></i>
+            २.४ जातप्रथाका तीन अवधारणाहरूको तुलनात्मक तालिका
+        </div>
+
+        <div class="table-wrap">
+            <div class="table-caption"><i class="fas fa-table"></i> तीन अवधारणाहरूको तुलना</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width:20%;">तुलनाको आधार</th>
+                        <th style="width:26%;">दैवी अवधारणा</th>
+                        <th style="width:27%;">शास्त्रीय अवधारणा</th>
+                        <th style="width:27%;">व्यवहारजन्य अवधारणा</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>मूल मान्यता</strong></td>
+                        <td>ईश्वर वा धार्मिक मान्यता अनुसार शरीरका अङ्ग जस्तै समाजका कार्य विभाजन।</td>
+                        <td>मनुस्मृति र धर्मशास्त्रका कडा नियमद्वारा सिर्जित सामाजिक व्यवस्था।</td>
+                        <td>कामको विशिष्टीकरण र पुर्खाउली पेसाका आधारमा विकास भएको व्यवस्था।</td>
+                    </tr>
+                    <tr>
+                        <td><strong>मुख्य आधार</strong></td>
+                        <td>गुण, रुचि, क्षमता र सामाजिक सहकार्य।</td>
+                        <td>धर्मशास्त्र, सत्ताधारीको प्रभाव र श्रम शोषण।</td>
+                        <td>पेसागत विशिष्टीकरण र जन्मजात परम्परा।</td>
+                    </tr>
+                    <tr>
+                        <td><strong>लचिलपन</strong></td>
+                        <td>सुरुमा रुचि अनुसार पेसा र वर्ग परिवर्तन सम्भव थियो।</td>
+                        <td>कठोर, जन्मजात र विभेदकारी नियमहरूमा आधारित।</td>
+                        <td>पेसा पुर्खाउली बन्दा अधिकार सङ्कुचित र कठोर बनेको।</td>
+                    </tr>
+                    <tr>
+                        <td><strong>अवस्था</strong></td>
+                        <td>दार्शनिक/पौराणिक आदर्श व्यवस्था।</td>
+                        <td>धार्मिक-कानुनी रूपमा छुवाछुत स्थापित गर्ने कारक।</td>
+                        <td>सामाजिक-आर्थिक अधिकार खोसिने मुख्य कारक।</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="mnemonic-card">
+            <div class="mn-title"><i class="fas fa-lightbulb"></i> घोक्ने सुत्र — तीन अवधारणाहरू</div>
+            <div class="mn-code">दै – शा – व्य</div>
+            <ul>
+                <li><strong>दै (दैवी):</strong> ईश्वर/धर्म अनुसार — रुचि र क्षमतामा आधारित</li>
+                <li><strong>शा (शास्त्रीय):</strong> मनुस्मृति र धर्मशास्त्र — कडा जन्मजात नियम</li>
+                <li><strong>व्य (व्यवहारजन्य):</strong> पेसागत विशिष्टीकरण — पुर्खाउली बन्दा कठोर</li>
+            </ul>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ३. क्रियाकलाप समाधान ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section3">
+            <i class="fas fa-pen-to-square"></i>
+            ३. क्रियाकलापको पूर्ण समाधान
+            <span class="mark-badge green">Activities</span>
+        </div>
+
+        <!-- Activity 1 -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-microphone-lines"></i> क्रियाकलाप १ (पृष्ठ १०७): "जातीय भेदभाव र छुवाछुत अमानवीय व्यवहार हो" शीर्षकमा वक्तव्य/भाषणको नमुना</p>
+            <p style="margin-top:8px;"><strong>वक्तव्यको शीर्षक:</strong> <span style="color:var(--orange-deep); font-weight:800;">जातीय भेदभाव र छुवाछुत: सभ्य समाजको कलङ्क</span></p>
+        </div>
+
+        <div class="speech-box">
+            <span class="speech-head">🎤 वक्तव्य नमुना</span>
+            <p>आदरणीय सभाध्यक्ष महोदय, निर्णायक मण्डल, गुरुवर्ग तथा मेरा प्यारा साथीहरू!</p>
+            <p>आज यस वक्तृत्वकला प्रतियोगितामा मलाई दिइएको विषय <strong>'जातीय भेदभाव र छुवाछुत अमानवीय व्यवहार हो'</strong> मा आफ्ना क्रान्तिकारी विचारहरू व्यक्त गर्न पाउँदा म गौरवान्वित महसुस गर्दछु।</p>
+            <p>महोदय! २१औँ शताब्दीको आधुनिक र प्रविधियुक्त युगमा उभिएर पनि यदि हामी मानिसलाई उसको जन्म, जात वा वंशका आधारमा विभेद गर्छौँ भने त्यो भन्दा ठुलो अमानवीय र चेतनाहीन कार्य अर्को हुन सक्दैन। महान् कवि लक्ष्मीप्रसाद देवकोटाले भन्नुभएको छ— <em>"मानिस ठुलो दिलले हुन्छ, जातले हुँदैन।"</em> मानव अधिकारको विश्वव्यापी घोषणापत्र र नेपालको संविधानले प्रत्येक नागरिकलाई समान र सम्मानजनक जीवनको ग्यारेन्टी गरेको छ।</p>
+            <p>जातप्रथा कुनै प्राकृतिक वा जैविक सत्य होइन, यो त इतिहासको कुनै कालखण्डमा टाढाबाठाहरूले आफ्नो स्वार्थका लागि सिर्जना गरेको कुप्रथा मात्र हो। एउटै घामको राप, एउटै माटोको सुगन्ध र एउटै रगतको रङ बोकेका मानिसहरूका बिचमा छुवाछुतको पर्खाल उभ्याउनु मानवतामाथिको गम्भीर अपराध हो। वि.सं. २०२० को मुलुकी ऐन र २०७२ को संविधानले जातीय छुवाछुतलाई कानुनी रूपमा दण्डनीय बनाए पनि हाम्रो सोच र व्यवहारमा अझै परिवर्तन आउन सकेको छैन।</p>
+            <p>तसर्थ, अब हामी युवाहरूले जातीय विभेदविरुद्ध सामाजिक चेतनाको आगो बाल्नुपर्छ। जात होइन, गुण र मानवता हेर्ने संस्कार बसाल्नुपर्छ। छुवाछुतमुक्त, समतामूलक र न्यायपूर्ण समाज निर्माणका लागि ऐक्यबद्ध हौँ भन्दै मेरो वक्तव्य यही अन्त्य गर्दछु। धन्यवाद!</p>
+        </div>
+
+        <!-- Activity 2 -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-feather-pointed"></i> क्रियाकलाप २ (पृष्ठ १०७): जातीय भेदभावविरुद्ध चेतनामूलक कविता</p>
+            <p style="margin-top:8px;"><strong>कविताको शीर्षक:</strong> <span style="color:var(--rose-deep); font-weight:800;">मानवताको आह्वान</span></p>
+        </div>
+
+        <div class="poem-box">
+            <div class="poem-title">🌺 कविता नमुना</div>
+            <p class="poem-line">एउटै रगत, एउटै सास, एउटै हाम्रो धर्ती,</p>
+            <p class="poem-line">जातका नाममा विभेद गर्ने, कस्तो हाम्रो मती?</p>
+            <p class="poem-line">न त हिमाल, न त तराई, न त जातले छुट्याउँछ,</p>
+            <p class="poem-line">सच्चा मानिस त्यो हो जसले, मानवता बुझाउँछ।</p>
+            <div class="stanza-break"></div>
+            <p class="poem-line">छोरी-छोरा सबै समान, छैन कोही सानो,</p>
+            <p class="poem-line">श्रम र सीपको सम्मान गरौँ, खाऔँ एउटै मानो।</p>
+            <p class="poem-line">छुवाछुतको पर्खाल भत्काइ, हाथमा हाथ मिलाऔँ,</p>
+            <p class="poem-line">समतामूलक नेपाल बनाउन, चेतनाको ज्योति जगाऔँ!</p>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ४. अभ्यास समाधान ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section4">
+            <i class="fas fa-list-check"></i>
+            ४. अभ्यास तथा परियोजना कार्यको पूर्ण समाधान
+            <span class="mark-badge purple">Exercises</span>
+        </div>
+
+        <!-- Exercise 1 -->
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">(१)</span><span>नेपालमा जाति व्यवस्थाको पृष्ठभूमि उल्लेख गर्दै यसले समाजमा पारेका प्रभावहरूको सूची तयार पारियोस्।</span></div>
+            <div class="a">
+                <p><strong>नेपालमा जाति/जात व्यवस्थाको पृष्ठभूमि:</strong></p>
+                <p>नेपालमा जातप्रथाको इतिहास निकै पुरानो छ। वैदिक कालमा काम, रुचि र क्षमताका आधारमा सुरु भएको चार वर्ण (ब्राह्मण, क्षत्री, वैश्य, शूद्र) व्यवस्था कालान्तरमा मनुस्मृति जस्ता धार्मिक-कानुनी ग्रन्थहरूका कडा नियमका कारण जन्मका आधारमा कठोर जातप्रथामा रूपान्तरित भयो। वि.सं. १९१० को मुलुकी ऐनले जातप्रथालाई कानुनी रूपमा संस्थागत गरी सामाजिक विभाजन ल्याएको थियो। यद्यपि वि.सं. २०२० को मुलुकी ऐन र २०७२ को संविधानले यसलाई पूर्ण रूपमा अवैध घोषणा गरेका छन्।</p>
+                <p><strong>जातप्रथाले समाजमा पारेका नकारात्मक प्रभावहरू:</strong></p>
+                <ol>
+                    <li><strong>सामाजिक असमानता र छुवाछुत:</strong> समाजलाई उच्च र निच जातमा विभाजन गरी दलित र उत्पीडित समुदायमाथि अमानवीय छुवाछुत र शोषण कायम गर्‍यो।</li>
+                    <li><strong>मानव अधिकारको हनन:</strong> शूद्र वा दलित भनिएका वर्गलाई सार्वजनिक स्थल, मन्दिर, र शैक्षिक/सामाजिक गतिविधिहरूबाट वञ्चित गरी मौलिक अधिकार खोसियो।</li>
+                    <li><strong>आर्थिक तथा राजनीतिक अधिकारबाट वञ्चितीकरण:</strong> पेसालाई पुर्खाउली र जन्मजात बनाउँदा तल्लो वर्गका मानिसहरू भूमि, सम्पत्ति, राज्यको प्रशासन र राजनीतिबाट पछाडि परे।</li>
+                    <li><strong>श्रमको अवमूल्यन:</strong> सीप, प्रविधि र कडा श्रम गर्ने वर्गलाई हेपेर समाजमा विकास र सिर्जनशीलताको बाटो अवरुद्ध गरियो।</li>
+                    <li><strong>सामाजिक सद्भावमा खलल:</strong> जातका आधारमा मानिसहरूमा हीनग्रन्थी वा घमण्ड पैदा भई राष्ट्रिय एकता र सामाजिक सद्भावमा आँच पुग्यो।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Exercise 2 -->
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">(२)</span><span>जात प्रथाका अवधारणाहरू प्रस्तुत गर्दै यसबाट सिर्जित विभेद हटाउन वर्तमानमा कस्ता उपायहरू अवलम्बन गर्न सकिन्छ, चर्चा गर्नुहोस्।</span></div>
+            <div class="a">
+                <p><strong>जात प्रथाका तीन मुख्य अवधारणाहरू:</strong></p>
+                <ol>
+                    <li><strong>दैवी अवधारणा:</strong> ईश्वरद्वारा समाज सञ्चालनका लागि शरीरका अङ्ग जस्तै कार्य विभाजन गर्न चार वर्ण सिर्जना गरिएको भन्ने पौराणिक धारणा।</li>
+                    <li><strong>शास्त्रीय अवधारणा:</strong> मनुस्मृति र धर्मशास्त्रका आधारमा कडा कानुनी र धार्मिक नियम बनाई जन्मका आधारमा छुवाछुत र विभेद संस्थागत गरिएको धारणा।</li>
+                    <li><strong>व्यवहारजन्य अवधारणा:</strong> पेसागत विशिष्टीकरण कालान्तरमा पुर्खाउली र जन्ममा आधारित बन्दा समाजमा विभेद सिर्जना भएको धारणा।</li>
+                </ol>
+                <p><strong>जातीय विभेद हटाउन वर्तमानमा अवलम्बन गर्नुपर्ने उपायहरू:</strong></p>
+                <ol>
+                    <li><strong>कानुनको कडा कार्यान्वयन:</strong> नेपालको संविधानको धारा २४ र जातीय भेदभाव तथा छुवाछुत (कसुर र सजाय) ऐन, २०६८ को पूर्ण र कडा कार्यान्वयन गरी दोषीलाई कडा कारबाही गर्ने।</li>
+                    <li><strong>व्यापक जनचेतना र शिक्षा:</strong> विद्यालय पाठ्यक्रम, सञ्चार माध्यम र सामाजिक सञ्जालमार्फत जातीय विभेदविरुद्ध चेतनामूलक अभियान सञ्चालन गर्ने।</li>
+                    <li><strong>समानुपातिक समावेशीकरण र आरक्षण:</strong> पछाडि पारिएका दलित तथा उत्पीडित वर्गलाई शिक्षा, स्वास्थ्य, रोजगारी र राजनीतिमा विशेष अवसर (सकारात्मक विभेद) प्रदान गर्ने।</li>
+                    <li><strong>अन्तरजातीय विवाह र सामाजिक घुलमिललाई प्रोत्साहन:</strong> अन्तरजातीय विवाह गर्ने जोडीलाई सुरक्षा र सम्मान दिने तथा सामाजिक भोजभतेर र सार्वजनिक कार्यक्रमहरूमा विभेदरहित सहभागिता सुनिश्चित गर्ने।</li>
+                    <li><strong>पेसागत स्वतन्त्रता र श्रमको सम्मान:</strong> कुनै पनि पेसालाई सानो वा ठुलो नभनी सबै प्रकारका श्रम र सीपको उच्च सम्मान गर्ने वातावरण निर्माण गर्ने।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Exercise 3 -->
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">(३)</span><span>जातीय भेदभाव हटाउन नेपालमा हालसम्म बनेका ऐननियमहरू र त्यसमा भएका व्यवस्थाहरूको सूची तयार पार्नुहोस्।</span></div>
+            <div class="a">
+                <p>नेपालमा जातीय भेदभाव र छुवाछुत उन्मूलनका लागि बनेका मुख्य ऐननियमहरू र तिनका व्यवस्थाहरू देहाय बमोजिम छन्:</p>
+                <ol>
+                    <li><strong>नयाँ मुलुकी ऐन, २०२०:</strong> नेपालको इतिहासमा पहिलोपटक कानुनी रूपमा जातीय आधारमा गरिने छुवाछुत, भेदभाव र अमानवीय व्यवहारलाई पूर्ण रूपमा बन्देज लगायो।</li>
+                    <li><strong>नेपालको अन्तरिम संविधान, २०६३:</strong> छुवाछुत तथा जातीय भेदभावविरुद्धको हकलाई मौलिक हकका रूपमा स्थापित गरी राज्यका सबै निकायमा समावेशी सिद्धान्त अङ्गीकार गर्‍यो।</li>
+                    <li><strong>जातीय भेदभाव तथा छुवाछुत (कसुर र सजाय) ऐन, २०६८:</strong> छुवाछुत र जातीय भेदभावलाई गम्भीर सामाजिक अपराध घोषणा गर्‍यो। दोषीलाई १ महिनादेखि ३ वर्षसम्म कैद र ५० हजारदेखि २ लाख रुपैयाँसम्म जरिवाना वा दुवै सजाय हुने कडा कानुनी व्यवस्था गर्‍यो।</li>
+                    <li><strong>नेपालको संविधान (२०७२):</strong>
+                        <ul>
+                            <li><strong>धारा २४ (छुवाछुत तथा भेदभावविरुद्धको हक):</strong> कुनै पनि व्यक्तिलाई उत्पत्ति, जात, जाति वा शारीरिक अवस्थाका आधारमा सार्वजनिक वा निजी स्थानमा छुवाछुत वा भेदभाव गर्न नपाइने मौलिक हकको ग्यारेन्टी।</li>
+                            <li><strong>धारा ४० (दलितको हक):</strong> दलित समुदायका लागि शिक्षा, स्वास्थ्य, भूमि, आवास र रोजगारमा विशेष कानुनी संरक्षण र प्राथमिकताको व्यवस्था।</li>
+                        </ul>
+                    </li>
+                    <li><strong>मुलुकी अपराध संहिता, २०७४:</strong> जातीय छुवाछुत र विभेद गर्ने व्यक्तिलाई फौजदारी अपराध मानी सजायको दायरा फराकिलो बनाएको।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Project -->
+        <div class="sub-head">
+            <i class="fas fa-newspaper"></i>
+            परियोजना कार्य (पृष्ठ १०७): सम्पादकीयको नमुना
+        </div>
+
+        <div class="editorial-box">
+            <div class="editorial-head">
+                <div class="paper-name">✦ सम्पादकीय ✦</div>
+                <div class="editorial-title">छुवाछुतमुक्त समाज: कानुनी घोषणाबाट व्यावहारिक अभ्याससम्म</div>
+            </div>
+            <p>नेपालको संविधानले जातीय छुवाछुत र भेदभावलाई गम्भीर सामाजिक अपराध मान्दै प्रत्येक नागरिकलाई समानताको मौलिक हक प्रदान गरेको छ। वि.सं. २०२० को मुलुकी ऐनदेखि २०६८ को जातीय भेदभाव तथा छुवाछुत ऐन र २०७२ को संविधानसम्म आइपुग्दा नेपाल कानुनी रूपमा छुवाछुतमुक्त राष्ट्र बनिसकेको छ। राज्यका दस्तावेजहरूमा दलित तथा उत्पीडित वर्गका लागि आरक्षण र सकारात्मक विभेदका व्यवस्थाहरू अङ्कित छन्। तर, आधुनिक नेपालको दुःखद यथार्थ के हो भने आज पनि देशका विभिन्न भागहरूमा जातका आधारमा पानी नचल्ने, मन्दिर प्रवेशमा रोक लगाइने, र अन्तरजातीय प्रेम वा विवाहका कारण ज्यानसम्म गुमाउनुपर्ने अमानवीय घटनाहरू घटिरहेका छन्।</p>
+            <p>ऐन-कानुन कागजमा जतिसुकै उत्कृष्ट भए तापनि तिनको निष्पक्ष र प्रभावकारी कार्यान्वयन हुन सकेको छैन। गाउँघरमा अझै पनि सामन्ती सोच र परम्परागत कुसंस्कारले जरा गाडेको छ। छुवाछुतका घटना घट्दा राजनीतिक दबाब वा सामाजिक मिलापत्रका नाममा पीडितलाई न्यायबाट वञ्चित गराउने प्रवृत्ति झनै घातक बनेको छ। केवल कानुनी घोषणाले मात्र समाज रूपान्तरण हुँदैन; त्यसका लागि नागरिकको सोच, व्यवहार र चेतनामा परिवर्तन आउनु अपरिहार्य छ।</p>
+            <p>तसर्थ, अब राज्यले कानुनी कारबाहीलाई कडाइका साथ लागू गर्नुका साथै स्थानीय तहसम्म व्यापक जनचेतना र सामाजिक जागरणका कार्यक्रमहरू सञ्चालन गर्नुपर्छ। विद्यालय स्तरबाटै बालबालिकालाई मानवता, समानता र श्रमको सम्मान गर्ने संस्कार सिकाउनु पर्छ। दलित समुदायको आर्थिक, शैक्षिक र राजनीतिक सशक्तिकरणका लागि ठोस कदम चालिनुपर्छ। जबसम्म जातका आधारमा मानिसलाई हेर्ने दृष्टिकोण बदलिँदैन, तबसम्म सभ्य र लोकतान्त्रिक नेपालको परिकल्पना अधूरा नै रहनेछ। छुवाछुतविरुद्धको लडाइँ केवल एउटा वर्गको मात्र होइन, सम्पूर्ण मानव जातिको साझा अभियान हो।</p>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ५. परीक्षा उपयोगी Q&A ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section5">
+            <i class="fas fa-graduation-cap"></i>
+            ५. परीक्षा विशेष सम्भावित प्रश्नोत्तर
+            <span class="mark-badge pink">Practice Q&amp;A</span>
+        </div>
+
+        <!-- 1-mark -->
+        <div class="sub-head">
+            <i class="fas fa-circle-check"></i>
+            अति संक्षिप्त प्रश्नोत्तरहरू (१ अङ्क)
+        </div>
+
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">प्रश्न १:</span><span>नेपालको संविधानको कुन धारामा छुवाछुत तथा भेदभावविरुद्धको हक व्यवस्था गरिएको छ?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> नेपालको संविधानको धारा २४ मा छुवाछुत तथा भेदभावविरुद्धको मौलिक हक व्यवस्था गरिएको छ।</p></div>
+        </div>
+
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">प्रश्न २:</span><span>नेपालमा पहिलोपटक जातप्रथा र छुवाछुतलाई कानुनी रूपमा कहिले अन्त्य गरिएको थियो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> विक्रम संवत् २०२० मा जारी भएको नयाँ मुलुकी ऐनमार्फत पहिलोपटक जातप्रथा र छुवाछुतलाई कानुनी रूपमा अन्त्य गरिएको थियो।</p></div>
+        </div>
+
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">प्रश्न ३:</span><span>जातप्रथा उत्पत्तिको दैवी अवधारणा अनुसार शूद्र वर्णको मुख्य कार्य के थियो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> दैवी अवधारणा अनुसार शूद्र वर्णको मुख्य कार्य समाजमा श्रम, सीप, कला र सेवामूलक कार्यहरू गर्नु थियो।</p></div>
+        </div>
+
+        <div class="qa-block color4">
+            <div class="q"><span class="qnum">प्रश्न ४:</span><span>जातीय भेदभाव तथा छुवाछुत (कसुर र सजाय) ऐन, २०६८ अनुसार दोषीलाई कस्तो सजायको व्यवस्था छ?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> उक्त ऐन अनुसार दोषीलाई ३ महिनादेखि ३ वर्षसम्म कैद र ५० हजारदेखि २ लाख रुपैयाँसम्म जरिवाना वा दुवै सजाय हुने व्यवस्था छ।</p></div>
+        </div>
+
+        <div class="qa-block color5">
+            <div class="q"><span class="qnum">प्रश्न ५:</span><span>"मानिस ठुलो दिलले हुन्छ, जातले हुँदैन" भन्ने प्रसिद्ध भनाइ कसको हो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> यो प्रसिद्ध भनाइ महाकवि लक्ष्मीप्रसाद देवकोटाको हो।</p></div>
+        </div>
+
+        <!-- 5-mark -->
+        <div class="sub-head">
+            <i class="fas fa-pen-nib"></i>
+            संक्षिप्त प्रश्नोत्तर (५ अङ्क)
+        </div>
+
+        <div class="qa-block color6">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>जातप्रथा उत्पत्तिको 'व्यवहारजन्य अवधारणा' (Behavioral Theory) को सङ्क्षेपमा व्याख्या गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>जातप्रथा उत्पत्तिको <strong>व्यवहारजन्य अवधारणा (Behavioral Theory)</strong> अनुसार जातप्रथा कुनै ईश्वर वा धर्मले बनाएको नभई मानिसको पेसागत विशिष्टीकरण र सामाजिक व्यवहारका क्रममा विकसित भएको हो। यस अवधारणाका मुख्य पक्षहरू निम्न बमोजिम छन्:</p>
+                <ol>
+                    <li><strong>कार्य विशिष्टीकरण (Work Specialization):</strong> प्रारम्भिक मानव समाजमा मानिसहरूले आफ्नो रुचि, क्षमता र प्रतिभाका आधारमा फरक-फरक कामहरू (जस्तै: शिक्षा दिने, सुरक्षा गर्ने, व्यापार गर्ने, कृषि वा सीपमूलक काम गर्ने) अपनाउन थाले।</li>
+                    <li><strong>पुर्खाउली पेसामा रूपान्तरण:</strong> समयक्रमसँगै एउटै परिवारले गर्ने पेसा उसका सन्ततिहरूले पनि निरन्तर अपनाउँदै जाँदा सीपगत वर्गीकरण पुर्खाउली र जन्मजात पेसामा परिणत भयो।</li>
+                    <li><strong>अधिकारबाट वञ्चितीकरण:</strong> शूद्र वा श्रमजीवी वर्गका रूपमा वर्गीकृत मानिसहरूलाई कालान्तरमा राज्यको राजनीति, प्रशासन र आर्थिक अधिकारहरूबाट वञ्चित गरियो।</li>
+                    <li><strong>विकृत रूप:</strong> सुरुमा कामको विभाजनका रूपमा रहेको व्यवस्था पछि जन्मका आधारमा कठोर जातप्रथा र छुवाछुतमा रूपान्तरित भयो।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- 8-mark -->
+        <div class="sub-head">
+            <i class="fas fa-trophy"></i>
+            लामो उत्तरात्मक प्रश्न (८ अङ्क — NEB ४-चरण ढाँचा)
+        </div>
+
+        <div class="qa-block color8">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>"जातप्रथा र छुवाछुत कानुनी रूपमा अन्त्य भए तापनि व्यावहारिक रूपमा अझै कायमै हुनु समाज विकासको ठुलो बाधक हो।" — यस भनाइलाई पाठ्यपुस्तकका आधारमा विश्लेषणात्मक विवेचना गर्नुहोस्।</span></div>
+            <div class="a">
+
+                <p><span class="step-title">१. परिचय (Introduction):</span></p>
+                <p>मानव इतिहासमा जातप्रथा र छुवाछुत सामाजिक विभेद र शोषणको सबैभन्दा कडा स्वरूप हो। नेपालमा वि.सं. २०२० को मुलुकी ऐन, २०६८ को छुवाछुतविरुद्धको ऐन र २०७२ को संविधानको धारा २४ ले जातीय छुवाछुतलाई पूर्ण रूपमा गैरकानुनी र दण्डनीय अपराध घोषणा गरिसकेका छन्। यद्यपि, कानुनी रूपमा अन्त्य भइसके तापनि व्यावहारिक र सामाजिक जीवनमा छुवाछुतका अवशेषहरू कायमै रहनु २१औँ शताब्दीको आधुनिक र लोकतान्त्रिक नेपालका लागि गम्भीर चुनौती र समाज विकासको मुख्य बाधक बनेको छ।</p>
+
+                <p><span class="step-title">२. मुख्य विश्लेषण तथा तर्क (Core Analysis & Arguments):</span></p>
+                <p>जातप्रथा र छुवाछुत व्यावहारिक रूपमा कायमै रहनुका कारण र यसले समाज विकासमा पारेका बाधाहरूलाई देहाय बमोजिम विश्लेषण गर्न सकिन्छ:</p>
+
+                <div class="content-box pink-light" style="margin:10px 0;">
+                    <p><strong>व्यावहारिक रूपमा कायम रहनुका कारणहरू:</strong></p>
+                    <ul>
+                        <li><strong>मानवीय साधनको उपेक्षा र श्रमको अवमूल्यन:</strong> समाजको ठुलो जनसङ्ख्या (दलित तथा उत्पीडित वर्ग) सँग रहेको परम्परागत सीप, प्रविधि र श्रमलाई छुवाछुतका नाममा हेपिँदा राष्ट्रिय उत्पादन र विकासमा उनीहरूको पूर्ण क्षमता उपयोग हुन सकेको छैन।</li>
+                        <li><strong>सामाजिक चेतनाको धीमा गति:</strong> कानुन बने पनि मानिसहरूको चेतना, धार्मिक अन्धविश्वास र सामन्ती सोचमा परिवर्तन आउन सकेको छैन। गाउँघरमा अझै पनि भोजभतेर, मन्दिर प्रवेश र खानपानमा विभेद कायम छ।</li>
+                        <li><strong>राजनीतिक र कानुनी उदासीनता:</strong> छुवाछुतका घटनाहरू घट्दा पीडकलाई कानुनी कारबाही गर्नुको सट्टा सामाजिक मिलापत्रका नाममा ढाकछोप गर्ने प्रवृत्तिले गर्दा कानुनी शासनको उपहास भएको छ।</li>
+                        <li><strong>आर्थिक तथा सामाजिक खाडल:</strong> जातका आधारमा शिक्षा, सम्पत्ति र अवसरहरूबाट वञ्चित गराइँदा दलित समुदाय अझै पनि गरिबी र अशिक्षाको दुष्चक्रबाट बाहिर निस्कन सकेको छैन।</li>
+                    </ul>
+                </div>
+
+                <div class="content-box amber-light" style="margin:10px 0;">
+                    <p><strong>समाज विकासमा पारेका बाधाहरू:</strong></p>
+                    <ul>
+                        <li><strong>राष्ट्रिय एकतामा खलल:</strong> जातीय विभेदले समाजलाई खण्डित गरी राष्ट्रिय एकतालाई कमजोर बनाउँछ।</li>
+                        <li><strong>मानव पुँजीको अपव्यय:</strong> दलित समुदायका प्रतिभाशाली व्यक्तिहरूले शिक्षा र अवसर नपाउँदा राष्ट्रले मानव पुँजी गुमाउँछ।</li>
+                        <li><strong>आर्थिक असमानता:</strong> जातीय विभेदले आर्थिक असमानतालाई थप गहिरो बनाई गरिबीको दुष्चक्र कायम राख्छ।</li>
+                        <li><strong>लोकतन्त्रको कमजोरी:</strong> समानतामा आधारित लोकतन्त्रको मर्ममाथि प्रहार हुन्छ।</li>
+                    </ul>
+                </div>
+
+                <p><span class="step-title">३. व्यावहारिक र ऐतिहासिक उदाहरण (Practical Example):</span></p>
+                <p>नेपालको इतिहासमा वि.सं. १९१० को मुलुकी ऐनले जातप्रथालाई कानुनी रूपमै कडा बनाएको थियो। विक्रम संवत् २०२० मा राजा महेन्द्रले नयाँ मुलुकी ऐन ल्याएर यसलाई हटाए पनि र २०७२ को संविधानले मौलिक हकमै छुवाछुतविरुद्धको हक राखे पनि रुकुम पश्चिमको सोती घटना जस्ता अमानवीय घटनाहरू घट्नुले समाजमा कानुनी साक्षरता र व्यावहारिक चेतनाको ठुलो खाडल रहेको पुष्टि गर्दछ।</p>
+
+                <p><span class="step-title">४. निष्कर्ष (Conclusion):</span></p>
+                <p>निष्कर्षमा, जातप्रथा र छुवाछुत केवल एउटा वर्ग वा समुदायको समस्या नभई सिङ्गो राष्ट्रको विकास, लोकतन्त्र र समतामूलक समाज निर्माणको मुख्य तगारो हो। कानुनी घोषणा मात्र पर्याप्त हुँदैन; यसका लागि कडा कानुनी कारबाही, व्यापक सामाजिक-सांस्कृतिक जागरण, शिक्षामा सुधार र दलित समुदायको आर्थिक-राजनीतिक सशक्तिकरण हुनु अपरिहार्य छ। जबसम्म प्रत्येक नागरिकले जातभन्दा माथि उठेर मानवतालाई अँगाल्दैनन्, तबसम्म समृद्ध र न्यायपूर्ण नेपालको सपना साकार हुन सक्दैन।</p>
+
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <i class="fas fa-lightbulb"></i>
+            <strong>परीक्षा सुझाव:</strong> १ अङ्कमा सिधा १–२ वाक्य (धारा/ऐन/नाम सहित), ५ अङ्कमा परिचय + ४ बुँदा + निष्कर्ष, र ८ अङ्कमा ४-चरण ढाँचा (परिचय → कारणहरू → बाधाहरू → ऐतिहासिक उदाहरण → निष्कर्ष) अनिवार्य पालना गर्नुहोस्। धारा २४ (संविधान), मुलुकी ऐन २०२०, जातीय भेदभाव तथा छुवाछुत ऐन २०६८, र तीन अवधारणाहरू (दैवी/शास्त्रीय/व्यवहारजन्य) को सही उल्लेखले अङ्क बढाउँछ।
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <div class="footer-copy">
+            <span><i class="fas fa-book"></i> कक्षा ११ · एकाइ ७ · पाठ १ — नेपालमा जातप्रथा</span>
+            <span class="highlight"><i class="fas fa-user-edit"></i> Prepared by: Narayan Sir</span>
+            <span><i class="fas fa-envelope"></i> nregmi511@gmail.com</span>
+        </div>
+
+    </div>
+
+    <button id="scrollUpBtn" aria-label="माथि जानुहोस्">↑</button>
+
+    <script>
+        const scrollUpBtn = document.getElementById('scrollUpBtn');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 420) scrollUpBtn.classList.add('visible');
+            else scrollUpBtn.classList.remove('visible');
+        });
+        scrollUpBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>
