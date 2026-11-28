@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>एकाइ ६, पाठ ३ – औद्योगिक क्रान्ति, औपनिवेशिकता र लोकतन्त्र (कक्षा ११)</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --violet: #7C3AED;
+            --violet-deep: #4C1D95;
+            --violet-light: #F5F3FF;
+            --pink: #EC4899;
+            --pink-deep: #BE185D;
+            --pink-light: #FDF2F8;
+            --cyan: #06B6D4;
+            --cyan-deep: #0E7490;
+            --cyan-light: #ECFEFF;
+            --orange: #F97316;
+            --orange-deep: #C2410C;
+            --orange-light: #FFF7ED;
+            --emerald: #10B981;
+            --emerald-deep: #047857;
+            --emerald-light: #ECFDF5;
+            --blue: #3B82F6;
+            --blue-deep: #1E40AF;
+            --blue-light: #EFF6FF;
+            --amber: #F59E0B;
+            --amber-deep: #B45309;
+            --amber-light: #FFFBEB;
+            --ink: #0F172A;
+            --soft: #475569;
+            --paper: #ffffff;
+            --line: #E2E8F0;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background:
+                radial-gradient(1200px 600px at 8% 0%, #F3E8FF 0%, transparent 55%),
+                radial-gradient(1000px 500px at 92% 5%, #FCE7F3 0%, transparent 55%),
+                radial-gradient(1100px 600px at 50% 100%, #CFFAFE 0%, transparent 55%),
+                linear-gradient(180deg, #FAF5FF 0%, #FFF7ED 50%, #ECFEFF 100%);
+            color: var(--ink);
+            padding: 16px 12px 30px;
+            line-height: 2;
+            scroll-behavior: smooth;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 32px;
+            box-shadow: 0 20px 60px rgba(124, 58, 237, 0.12);
+            padding: 28px 22px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        .container::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #7C3AED 0%, #EC4899 25%, #F97316 50%, #10B981 75%, #06B6D4 100%);
+        }
+
+        /* ----- HEADER ----- */
+        .main-header {
+            border-bottom: 4px solid #EDE9FE;
+            padding-bottom: 16px;
+            margin-bottom: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .main-header h1 {
+            font-size: 2rem;
+            font-weight: 900;
+            line-height: 1.25;
+            background: linear-gradient(90deg, #7C3AED 0%, #EC4899 50%, #F97316 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: #7C3AED;
+        }
+        .main-header h1 i {
+            -webkit-text-fill-color: #F97316;
+            color: #F97316;
+            margin-right: 10px;
+        }
+        .main-header .subtitle {
+            font-size: 1.16rem;
+            color: var(--soft);
+            font-weight: 600;
+            margin-top: 4px;
+        }
+        .badge-class {
+            background: linear-gradient(90deg, #7C3AED, #EC4899);
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: 800;
+            padding: 4px 18px;
+            border-radius: 40px;
+            letter-spacing: 0.5px;
+            display: inline-block;
+            margin-left: 6px;
+            box-shadow: 0 3px 12px rgba(236, 72, 153, 0.35);
+        }
+
+        .credit-bar {
+            background: linear-gradient(90deg, #F5F3FF, #FDF2F8, #ECFEFF);
+            border-radius: 60px;
+            padding: 14px 28px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px 20px;
+            margin: 6px 0 24px;
+            border: 2px solid #E9D5FF;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .credit-bar .name {
+            color: var(--violet-deep);
+            font-weight: 800;
+            font-size: 1.15rem;
+        }
+        .credit-bar .email { color: var(--pink-deep); font-weight: 700; }
+        .credit-bar i { color: var(--pink); margin-right: 6px; }
+
+        /* ----- TABLE OF CONTENTS ----- */
+        .toc-section {
+            background: linear-gradient(135deg, #7C3AED 0%, #A855F7 40%, #EC4899 100%);
+            border-radius: 20px;
+            padding: 18px 24px;
+            margin: 6px 0 28px;
+            box-shadow: 0 8px 24px rgba(124, 58, 237, 0.25);
+        }
+        .toc-section h3 {
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.36rem;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .toc-section h3 i { color: #FDE68A; font-size: 1.3rem; }
+        .toc-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 4px 16px;
+        }
+        .toc-grid a {
+            color: #F5F3FF;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16.5px;
+            padding: 4px 0 4px 6px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .toc-grid a:hover {
+            color: #FDE68A;
+            border-bottom-color: #FDE68A;
+            transform: translateX(4px);
+        }
+        .toc-grid a i { color: #FDE68A; font-size: 0.6rem; min-width: 14px; }
+
+        @media (max-width: 700px) {
+            .toc-grid { grid-template-columns: 1fr 1fr; }
+            .toc-grid a { font-size: 15px; }
+        }
+        @media (max-width: 480px) {
+            .toc-grid { grid-template-columns: 1fr; }
+            .toc-grid a { font-size: 14px; }
+        }
+
+        /* ----- SECTION HEADERS ----- */
+        .section-head {
+            font-size: 1.7rem;
+            font-weight: 900;
+            color: #ffffff;
+            background: linear-gradient(135deg, #7C3AED 0%, #A855F7 50%, #EC4899 100%);
+            margin: 42px 0 16px;
+            padding: 12px 22px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            scroll-margin-top: 80px;
+            box-shadow: 0 6px 20px rgba(124, 58, 237, 0.30);
+        }
+        .section-head:nth-of-type(2n) {
+            background: linear-gradient(135deg, #EC4899 0%, #F97316 100%);
+            box-shadow: 0 6px 20px rgba(236, 72, 153, 0.30);
+        }
+        .section-head:nth-of-type(3n) {
+            background: linear-gradient(135deg, #10B981 0%, #06B6D4 100%);
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.30);
+        }
+        .section-head:nth-of-type(5n) {
+            background: linear-gradient(135deg, #3B82F6 0%, #7C3AED 100%);
+            box-shadow: 0 6px 20px rgba(59, 130, 246, 0.30);
+        }
+        .section-head i { font-size: 1.5rem; color: #FDE68A; }
+        .section-head .mark-badge {
+            color: var(--violet-deep);
+            font-size: 0.7rem;
+            font-weight: 800;
+            padding: 3px 14px;
+            border-radius: 40px;
+            margin-left: 4px;
+            background: #ffffff;
+        }
+        .section-head .mark-badge.gold { background: #FDE68A; color: #78350F; }
+        .section-head .mark-badge.green { background: #A7F3D0; color: #064E3B; }
+        .section-head .mark-badge.purple { background: #DDD6FE; color: #3B0764; }
+        .section-head .mark-badge.blue { background: #BFDBFE; color: #1E3A8A; }
+        .section-head .mark-badge.pink { background: #FBCFE8; color: #831843; }
+
+        .sub-head {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--violet-deep);
+            margin: 28px 0 12px;
+            padding-left: 14px;
+            border-left: 6px solid var(--pink);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            scroll-margin-top: 80px;
+        }
+        .sub-head i { color: var(--pink); font-size: 1.1rem; }
+
+        .sub-head-sm {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--violet-deep);
+            margin: 18px 0 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sub-head-sm i { color: var(--pink); }
+
+        /* ----- CONTENT BOXES ----- */
+        .content-box {
+            border-radius: 16px;
+            padding: 20px 26px;
+            margin: 14px 0 18px;
+            border-left: 6px solid var(--violet);
+            font-weight: 500;
+            line-height: 2;
+        }
+        .content-box p,
+        .content-box ul,
+        .content-box ol,
+        .content-box li {
+            font-size: 1.19rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .content-box ul,
+        .content-box ol { padding-left: 28px; margin: 8px 0 8px; }
+        .content-box li { margin-bottom: 6px; }
+        .content-box strong { color: var(--violet-deep); font-weight: 900; }
+
+        .content-box.brown-light   { border-left-color: var(--violet);  background: #F5F3FF; }
+        .content-box.amber-light   { border-left-color: var(--orange);  background: #FFF7ED; }
+        .content-box.blue-light    { border-left-color: var(--blue);    background: #EFF6FF; }
+        .content-box.green-light   { border-left-color: var(--emerald); background: #ECFDF5; }
+        .content-box.purple-light  { border-left-color: #A855F7;        background: #FAF5FF; }
+        .content-box.teal-light    { border-left-color: var(--cyan);    background: #ECFEFF; }
+        .content-box.pink-light    { border-left-color: var(--pink);    background: #FDF2F8; }
+        .content-box.gold-light    { border-left-color: var(--amber);   background: #FFFBEB; }
+
+        /* ----- TABLES ----- */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 16px 0 14px;
+            border-radius: 14px;
+            border: 2px solid #E9D5FF;
+            box-shadow: 0 4px 16px rgba(124, 58, 237, 0.08);
+        }
+        table { width: 100%; border-collapse: collapse; font-size: 1.05rem; min-width: 320px; }
+        th, td {
+            padding: 12px 16px;
+            border: 1px solid #E9D5FF;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background: linear-gradient(135deg, #7C3AED 0%, #A855F7 100%);
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.08rem;
+        }
+        td { font-weight: 500; font-size: 1.05rem; }
+        tbody tr:nth-child(even) { background: #FAF5FF; }
+        tbody tr:hover { background: #F5F3FF; }
+        .table-caption {
+            background: linear-gradient(90deg, #F5F3FF, #FDF2F8);
+            padding: 10px 18px;
+            font-weight: 700;
+            font-size: 1.08rem;
+            color: var(--violet-deep);
+            border-bottom: 2px solid #E9D5FF;
+        }
+
+        /* ----- Q&A BLOCKS ----- */
+        .qa-block {
+            border-radius: 16px;
+            padding: 18px 24px;
+            margin: 14px 0 18px;
+            border-left: 6px solid var(--violet);
+        }
+        .qa-block.color1 { border-left-color: var(--violet);  background: #F5F3FF; }
+        .qa-block.color2 { border-left-color: var(--blue);    background: #EFF6FF; }
+        .qa-block.color3 { border-left-color: var(--emerald); background: #ECFDF5; }
+        .qa-block.color4 { border-left-color: #A855F7;        background: #FAF5FF; }
+        .qa-block.color5 { border-left-color: var(--amber);   background: #FFFBEB; }
+        .qa-block.color6 { border-left-color: var(--cyan);    background: #ECFEFF; }
+        .qa-block.color7 { border-left-color: var(--pink);    background: #FDF2F8; }
+        .qa-block.color8 { border-left-color: var(--orange);  background: #FFF7ED; }
+
+        .qa-block .q {
+            font-weight: 900;
+            color: var(--violet-deep);
+            display: flex;
+            gap: 10px;
+            align-items: baseline;
+            font-size: 1.22rem;
+        }
+        .qa-block .q .qnum {
+            color: var(--pink);
+            font-weight: 900;
+            min-width: 30px;
+        }
+        .qa-block .a {
+            margin-top: 6px;
+            padding-left: 46px;
+            color: #1e2a3a;
+            font-weight: 500;
+            font-size: 1.19rem;
+        }
+        .qa-block .a ul,
+        .qa-block .a ol { padding-left: 24px; margin: 6px 0 6px; }
+        .qa-block .a li { margin-bottom: 5px; font-weight: 500; }
+        .qa-block .a strong { color: var(--violet-deep); font-weight: 900; }
+        .qa-block .a .step-title {
+            font-weight: 700;
+            color: var(--pink-deep);
+            font-size: 1.1rem;
+        }
+
+        /* ----- GLOSSARY GRID ----- */
+        .glossary-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin: 16px 0 8px;
+        }
+        .glossary-item {
+            background: #FAF5FF;
+            border-radius: 12px;
+            padding: 14px 18px;
+            border-left: 5px solid var(--violet);
+            transition: transform .2s;
+        }
+        .glossary-item:nth-child(4n+1) { border-left-color: var(--violet); }
+        .glossary-item:nth-child(4n+2) { border-left-color: var(--pink); }
+        .glossary-item:nth-child(4n+3) { border-left-color: var(--cyan); }
+        .glossary-item:nth-child(4n)   { border-left-color: var(--orange); }
+        .glossary-item:hover { transform: translateY(-2px); }
+        .glossary-item strong {
+            color: var(--violet-deep);
+            font-size: 1.15rem;
+            font-weight: 900;
+        }
+        .glossary-item p {
+            margin-top: 3px;
+            font-size: 1.125rem;
+            color: #2d3a4a;
+            font-weight: 500;
+        }
+
+        /* ----- FLOW CHART (CSS) ----- */
+        .mermaid-flow {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            margin: 16px 0;
+            padding: 18px 12px;
+            background: linear-gradient(135deg, #F5F3FF, #FDF2F8, #ECFEFF);
+            border-radius: 20px;
+            border: 2px dashed var(--pink);
+        }
+        .mermaid-step {
+            background: #ffffff;
+            padding: 8px 22px;
+            border-radius: 40px;
+            font-weight: 800;
+            font-size: 1rem;
+            color: var(--violet-deep);
+            box-shadow: 0 3px 10px rgba(124, 58, 237, 0.15);
+            border: 2px solid var(--violet);
+            text-align: center;
+            min-width: 160px;
+        }
+        .mermaid-step.root {
+            background: linear-gradient(135deg, #7C3AED, #EC4899);
+            color: #ffffff;
+            border-color: transparent;
+            box-shadow: 0 6px 18px rgba(124, 58, 237, 0.35);
+        }
+        .mermaid-step.rise { border-color: var(--emerald); color: var(--emerald-deep); }
+        .mermaid-step.decline { border-color: var(--pink); color: var(--pink-deep); }
+        .mermaid-arrow {
+            font-size: 1.6rem;
+            color: var(--pink);
+            line-height: 1;
+            font-weight: 800;
+        }
+        @media (max-width: 600px) {
+            .mermaid-step { font-size: 0.85rem; padding: 6px 14px; min-width: 120px; }
+        }
+        @media (min-width: 768px) {
+            .mermaid-flow {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 4px 14px;
+            }
+        }
+
+        /* ----- MNEMONIC CARD ----- */
+        .mnemonic-card {
+            background: linear-gradient(135deg, #FFFBEB, #FFF7ED);
+            border-radius: 14px;
+            padding: 16px 22px;
+            border: 2px solid #FDE68A;
+            border-left: 6px solid var(--orange);
+            margin: 12px 0;
+            box-shadow: 0 4px 14px rgba(249, 115, 22, 0.10);
+        }
+        .mnemonic-card .mn-title {
+            font-weight: 900;
+            color: var(--orange-deep);
+            font-size: 1.12rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+        .mnemonic-card .mn-title i { color: var(--orange); }
+        .mnemonic-card .mn-code {
+            display: inline-block;
+            background: linear-gradient(90deg, #F97316, #EC4899);
+            color: #ffffff;
+            font-weight: 900;
+            padding: 2px 14px;
+            border-radius: 30px;
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+        .mnemonic-card p,
+        .mnemonic-card li {
+            font-weight: 500;
+            font-size: 1.08rem;
+            margin-bottom: 4px;
+        }
+        .mnemonic-card ul { padding-left: 24px; }
+        .mnemonic-card strong { color: var(--violet-deep); font-weight: 900; }
+
+        /* ----- ACTIVITY BOX ----- */
+        .activity-box {
+            background: linear-gradient(135deg, #ECFDF5, #ECFEFF);
+            border-radius: 16px;
+            padding: 18px 22px;
+            border: 2px solid #A7F3D0;
+            margin: 12px 0;
+            border-left: 6px solid var(--emerald);
+        }
+        .activity-box .act-title {
+            font-weight: 900;
+            color: var(--emerald-deep);
+            font-size: 1.1rem;
+        }
+        .activity-box p,
+        .activity-box li {
+            font-weight: 500;
+            font-size: 1.12rem;
+        }
+        .activity-box ul,
+        .activity-box ol { padding-left: 24px; }
+
+        /* ----- SCROLL UP BUTTON ----- */
+        #scrollUpBtn {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            background: linear-gradient(135deg, #7C3AED, #EC4899);
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            box-shadow: 0 6px 24px rgba(124, 58, 237, 0.45);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            font-weight: 800;
+        }
+        #scrollUpBtn.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        #scrollUpBtn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 8px 30px rgba(236, 72, 153, 0.55);
+        }
+
+        /* ----- FOOTER ----- */
+        .footer-copy {
+            margin-top: 40px;
+            padding: 22px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #7C3AED 0%, #EC4899 50%, #F97316 100%);
+            color: #ffffff;
+            text-align: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 28px;
+            font-weight: 700;
+            font-size: 0.98rem;
+        }
+        .footer-copy i { color: #FDE68A; margin-right: 6px; }
+        .footer-copy .highlight { font-weight: 800; color: #FDE68A; }
+
+        hr {
+            border: none;
+            border-top: 3px dotted #E9D5FF;
+            margin: 28px 0 10px;
+        }
+
+        .tip-box {
+            background: linear-gradient(135deg, #4C1D95 0%, #BE185D 100%);
+            color: #ffffff;
+            border-radius: 14px;
+            padding: 16px 22px;
+            margin: 12px 0;
+            font-weight: 500;
+            font-size: 1.1rem;
+            box-shadow: 0 6px 20px rgba(76, 29, 149, 0.30);
+        }
+        .tip-box i { margin-right: 8px; color: #FDE68A; }
+        .tip-box strong { color: #FDE68A; }
+
+        /* ----- IMPACTS LIST ----- */
+        .impacts-list {
+            list-style: none;
+            padding: 0;
+            margin: 16px 0;
+            counter-reset: impact-no;
+        }
+        .impacts-list li {
+            counter-increment: impact-no;
+            position: relative;
+            background: #FAF5FF;
+            border: 1px solid #E9D5FF;
+            border-radius: 12px;
+            padding: 12px 16px 12px 56px;
+            margin: 8px 0;
+            font-size: 1.1rem;
+            font-weight: 500;
+            line-height: 1.75;
+            color: #2d3a4a;
+            transition: all .2s;
+        }
+        .impacts-list li:hover {
+            background: #F5F3FF;
+            border-color: #C4B5FD;
+            transform: translateX(3px);
+        }
+        .impacts-list li::before {
+            content: counter(impact-no);
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #7C3AED, #EC4899);
+            color: #fff;
+            border-radius: 9px;
+            font-weight: 900;
+            font-size: 0.92rem;
+            box-shadow: 0 3px 8px rgba(124, 58, 237, 0.25);
+        }
+        .impacts-list li strong { color: var(--violet-deep); font-weight: 800; }
+
+        /* ----- RESPONSIVE ----- */
+        @media (max-width: 600px) {
+            .container { padding: 16px 12px 24px; border-radius: 20px; }
+            .main-header h1 { font-size: 1.5rem; }
+            .section-head { font-size: 1.35rem; padding: 10px 16px; }
+            .sub-head { font-size: 1.15rem; }
+            .qa-block .a { padding-left: 12px; }
+            .qa-block .q { font-size: 1.05rem; flex-wrap: wrap; }
+            .credit-bar {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+                font-size: 0.9rem;
+                padding: 10px 16px;
+            }
+            .glossary-grid { grid-template-columns: 1fr; }
+            #scrollUpBtn {
+                width: 50px; height: 50px; font-size: 1.3rem;
+                bottom: 18px; right: 18px;
+            }
+            .toc-section { padding: 14px 16px; }
+            .content-box { padding: 14px 16px; }
+            .content-box p,
+            .content-box ul,
+            .content-box ol,
+            .content-box li { font-size: 1.02rem; }
+            .qa-block .a { font-size: 1.02rem; }
+            table { font-size: 0.9rem; }
+            th, td { font-size: 0.9rem; padding: 6px 8px; }
+            .glossary-item strong { font-size: 1.05rem; }
+            .glossary-item p { font-size: 0.98rem; }
+            .activity-box p,
+            .activity-box li { font-size: 1.02rem; }
+            .mnemonic-card p,
+            .mnemonic-card li { font-size: 1.0rem; }
+            .mermaid-step { font-size: 0.8rem; padding: 4px 12px; min-width: 100px; }
+            .toc-grid a { font-size: 15px; }
+            .impacts-list li { font-size: 1.02rem; padding-left: 50px; }
+        }
+        @media (min-width: 768px) {
+            .container { padding: 36px 46px 50px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===== HEADER ===== -->
+        <div class="main-header">
+            <div>
+                <h1>
+                    <i class="fas fa-industry"></i>
+                    एकाइ ६, पाठ ३: औद्योगिक क्रान्ति, औपनिवेशिकता र लोकतन्त्रको उदय र विकास
+                </h1>
+                <div class="subtitle">
+                    कक्षा ११ · सामाजिक अध्ययन तथा जीवनोपयोगी शिक्षा
+                    <span class="badge-class"><i class="fas fa-check-circle"></i> परीक्षा विशेष क्याप्सुल</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== CREDIT BAR ===== -->
+        <div class="credit-bar">
+            <span>
+                <i class="fas fa-user-edit"></i>
+                <span class="name">Prepared by: Narayan Sir</span>
+            </span>
+            <span>
+                <i class="fas fa-envelope"></i>
+                <span class="email">nregmi511@gmail.com</span>
+            </span>
+            <span>
+                <i class="fas fa-copyright"></i>
+                कक्षा ११ – एकाइ ६, पाठ ३
+            </span>
+        </div>
+
+        <!-- ===== TABLE OF CONTENTS ===== -->
+        <div class="toc-section" id="toc">
+            <h3><i class="fas fa-list-ul"></i> विषयसूची</h3>
+            <div class="toc-grid">
+                <a href="#section1"><i class="fas fa-chevron-right"></i> पारिभाषिक शब्दावली</a>
+                <a href="#section2"><i class="fas fa-chevron-right"></i> विस्तृत प्राज्ञिक नोट</a>
+                <a href="#section3"><i class="fas fa-chevron-right"></i> क्रियाकलाप समाधान</a>
+                <a href="#section4"><i class="fas fa-chevron-right"></i> अभ्यास समाधान</a>
+                <a href="#section5"><i class="fas fa-chevron-right"></i> परीक्षा उपयोगी Q&amp;A</a>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== १. पारिभाषिक शब्दावली ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section1">
+            <i class="fas fa-book-open"></i>
+            १. विषयगत पारिभाषिक शब्दावली
+            <span class="mark-badge blue">Glossary</span>
+        </div>
+
+        <div class="glossary-grid">
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> औद्योगिक क्रान्ति (Industrial Revolution)</strong>
+                <p>१८औँ शताब्दीको मध्य (सन् १७६०) तिर बेलायतबाट सुरु भई मानवीय तथा पशु श्रमलाई मेसिन र प्रविधिको प्रयोगद्वारा प्रतिस्थापन गरी उत्पादन प्रणालीमा ल्याइएको युगान्तकारी परिवर्तन।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> औपनिवेशिकता (Colonialism)</strong>
+                <p>शक्तिशाली राष्ट्रले आफ्नो आर्थिक, व्यापारिक र राजनीतिक स्वार्थपूर्तिका लागि कमजोर वा विकासोन्मुख राष्ट्रका भूमि, स्रोतसाधन र जनतामाथि नियन्त्रण कायम गर्ने व्यवस्था।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> पुँजीवाद (Capitalism)</strong>
+                <p>उत्पादनका साधनहरूमा निजी स्वामित्व रहने, खुल्ला बजार प्रतिस्पर्धा हुने र अधिकतम नाफा आर्जन गर्ने मुख्य उद्देश्य भएको आधुनिक आर्थिक-सामाजिक व्यवस्था।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> कच्चा पदार्थ (Raw Materials)</strong>
+                <p>उद्योग कलकारखानामा तयारी वस्तु उत्पादन गर्नका लागि आवश्यक पर्ने प्राकृतिक वा प्राथमिक सामग्री (जस्तै: कपास, फलाम, उखु, खनिज आदि)।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> श्रम शोषण (Exploitation of Labor)</strong>
+                <p>उद्योग वा व्यवसायमा मजदुरहरूलाई न्युनतम ज्याला र बढी कामको घण्टा तोकी उनीहरूको क्षमता र अधिकारको अनुचित फाइदा उठाउने कार्य।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> लोकतन्त्र (Democracy)</strong>
+                <p>ग्रीक शब्द 'डेमोस' (जनता) र 'क्रेटिया' (शासन) बाट बनेको, जनताद्वारा जनताका लागि जनताले नै सञ्चालन गर्ने शासन व्यवस्था।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> प्रतिनिधिमूलक लोकतन्त्र (Representative Democracy)</strong>
+                <p>नागरिकहरूले आवधिक निर्वाचनमार्फत आफ्ना प्रतिनिधिहरू चुनेर पठाउने र तिनै प्रतिनिधिहरूमार्फत राज्यको शासन सञ्चालन गरिने आधुनिक प्रजातान्त्रिक प्रणाली।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> सुगौली सन्धि (Sugauli Treaty)</strong>
+                <p>नेपाल-अंग्रेज युद्ध (सन् १८१४-१८१६) को अन्त्यपछि सन् १८१६ मा नेपाल र इस्ट इन्डिया कम्पनी सरकारबिच भएको ऐतिहासिक सन्धि, जसका कारण नेपालले आफ्नो एक-तिहाइ भूभाग गुमाउनुपरेको थियो।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> प्रजातन्त्र/लोकतन्त्र आन्दोलन (Democratic Movements)</strong>
+                <p>तानाशाही, निरङ्कुश वा औपनिवेशिक शासनको अन्त्य गरी नागरिक अधिकार र लोकतान्त्रिक व्यवस्था स्थापनाका लागि गरिने जनक्रान्ति वा आन्दोलन।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#EC4899; margin-right:4px;"></i> इस्ट इन्डिया कम्पनी (East India Company)</strong>
+                <p>बेलायत सरकारले एसिया तथा भारतवर्षमा व्यापार तथा औपनिवेशिक विस्तारका लागि स्थापना गरेको व्यापारिक संस्था।</p>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== २. विस्तृत प्राज्ञिक नोट ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section2">
+            <i class="fas fa-book"></i>
+            २. विस्तृत प्राज्ञिक नोट
+            <span class="mark-badge gold">Detailed Notes</span>
+        </div>
+
+        <!-- २.१ Industrial Revolution -->
+        <div class="sub-head">
+            <i class="fas fa-gears"></i>
+            २.१ औद्योगिक क्रान्ति: अवधारणा र पृष्ठभूमि
+        </div>
+
+        <div class="content-box amber-light">
+            <ul>
+                <li><strong>थालनी:</strong> १८औँ शताब्दीको मध्य (सन् १७६० तिर) बेलायत (Great Britain) बाट औद्योगिक क्रान्तिको सुरुवात भएको मानिन्छ।</li>
+                <li><strong>मुख्य विशेषता:</strong> घरेलु र मानवीय श्रममा आधारित हस्तकला र घरेलु उद्योगलाई ठुला मेसिन, वाष्प इन्जिन (Steam Engine) र कारखाना प्रणालीले प्रतिस्थापन गर्‍यो।</li>
+                <li><strong>विस्तार:</strong> बेलायतबाट सुरु भएको यो क्रान्ति क्रमशः फ्रान्स, जर्मनी, स्पेन, पोर्चुगल र सम्पूर्ण युरोप हुँदै अमेरिका र विश्वभर फैलियो।</li>
+            </ul>
+        </div>
+
+        <!-- २.२ Inventions -->
+        <div class="sub-head">
+            <i class="fas fa-lightbulb"></i>
+            २.२ औद्योगिक क्रान्तिका १० मुख्य आविष्कारहरू
+        </div>
+
+        <div class="table-wrap">
+            <div class="table-caption"><i class="fas fa-flask"></i> औद्योगिक क्रान्तिका प्रमुख आविष्कारहरू</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width:10%;">क्र.सं.</th>
+                        <th style="width:20%;">वर्ष</th>
+                        <th style="width:35%;">आविष्कारक</th>
+                        <th style="width:35%;">आविष्कार</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>१.</td><td>१७३३</td><td>जोन के (John Kay)</td><td>फ्लाइङ सटल (Flying Shuttle)</td></tr>
+                    <tr><td>२.</td><td>१७६४</td><td>जेम्स हारग्रिभ्स (James Hargreaves)</td><td>स्पिनिङ जेनी (Spinning Jenny)</td></tr>
+                    <tr><td>३.</td><td>१७६५</td><td>जेम्स वाट (James Watt)</td><td>स्टिम इन्जिन (Steam Engine)</td></tr>
+                    <tr><td>४.</td><td>१७७९</td><td>रिचार्ड आर्कराइट (Richard Arkwright)</td><td>पावर लुम (Power Loom)</td></tr>
+                    <tr><td>५.</td><td>१८०६</td><td>हम्फ्री डेभी (Humphrey Davy)</td><td>इलेक्ट्रिक ल्याम्प (Electric Lamp)</td></tr>
+                    <tr><td>६.</td><td>१८३२</td><td>वाल्टर हन्ट (Walter Hunt)</td><td>सिलाई मेसिन (Sewing Machine)</td></tr>
+                    <tr><td>७.</td><td>१८४४</td><td>सेमुअल मोर्स (Samuel Mors)</td><td>टेलिग्राफ (Telegraph)</td></tr>
+                    <tr><td>८.</td><td>१८६७</td><td>अल्फ्रेड नोबेल (Alfred Nobel)</td><td>डायानामाइट (Dynamite)</td></tr>
+                    <tr><td>९.</td><td>१८७६</td><td>अलेक्जेन्डर ग्राहम बेल (Alexander Graham Bell)</td><td>टेलिफोन (Telephone)</td></tr>
+                    <tr><td>१०.</td><td>१८७९</td><td>थोमस एडिसन (Thomas Edison)</td><td>इलेक्ट्रिसिटी/बिजुली (Electricity)</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="mnemonic-card">
+            <div class="mn-title"><i class="fas fa-lightbulb"></i> घोक्ने सुत्र — आविष्कारको क्रम</div>
+            <div class="mn-code">सटल → जेनी → स्टिम → लुम → ल्याम्प → सिलाई → टेलिग्राफ → डायना → फोन → बिजुली</div>
+            <ul>
+                <li><strong>सटल (१७३३):</strong> जोन के — फ्लाइङ सटल</li>
+                <li><strong>जेनी (१७६४):</strong> हारग्रिभ्स — स्पिनिङ जेनी</li>
+                <li><strong>स्टिम (१७६५):</strong> जेम्स वाट — स्टिम इन्जिन</li>
+                <li><strong>बिजुली (१८७९):</strong> एडिसन — इलेक्ट्रिसिटी</li>
+            </ul>
+        </div>
+
+        <!-- २.३ Impacts -->
+        <div class="sub-head">
+            <i class="fas fa-chart-line"></i>
+            २.३ औद्योगिक क्रान्तिका १० मुख्य प्रभावहरू
+        </div>
+
+        <ol class="impacts-list">
+            <li><strong>उद्योगको स्थापना:</strong> साना घरेलु उद्योगको ठाउँमा विशाल कलकारखानाहरूको स्थापना।</li>
+            <li><strong>पुँजीवादको उदय:</strong> उद्योगपति र व्यापारी वर्गको हातमा सम्पत्तिको केन्द्रीकरण।</li>
+            <li><strong>तीव्र सहरीकरण:</strong> गाउँबाट सहरतर्फ रोजगारीको खोजीमा जनसङ्ख्याको व्यापक स्थानान्तरण।</li>
+            <li><strong>महिला तथा बाल श्रमिकको शोषण:</strong> सस्तो श्रमका नाममा महिला र बालबालिकालाई लामो समयसम्म काममा लगाउने प्रवृत्ति।</li>
+            <li><strong>जीवनशैलीको स्तरमा वृद्धि:</strong> प्रविधि र वस्तुको सुलभताले गर्दा मानव जीवनमा सहजता।</li>
+            <li><strong>भौतिकवाद र उपभोगवाद:</strong> उपभोग्य वस्तुहरूको होडबाजी र भौतिक सुखसुविधामा जोड।</li>
+            <li><strong>प्रविधिको विकास:</strong> यातायात, सञ्चार र उत्पादनका प्रविधिमा क्रान्तिकारी फड्को।</li>
+            <li><strong>समाजवाद र मार्क्सवादको उदय:</strong> कार्ल मार्क्सद्वारा पुँजीवादी शोषणविरुद्ध साम्यवाद र समाजवादको सिद्धान्त प्रतिपादन।</li>
+            <li><strong>धन र शक्तिको पलायन:</strong> उपनिवेशहरूबाट कच्चा पदार्थ र सम्पत्ति युरोपतर्फ स्थानान्तरण।</li>
+            <li><strong>प्रदूषण र वातावरणीय विनाश:</strong> कोइला, खनिज र औद्योगिक फोहोरका कारण वातावरणीय सङ्कट।</li>
+        </ol>
+
+        <!-- २.४ Colonialism -->
+        <div class="sub-head">
+            <i class="fas fa-ship"></i>
+            २.४ युरोपेली औपनिवेशिकताको सुरुवात र मुख्य कारणहरू
+        </div>
+
+        <div class="content-box pink-light">
+            <p>औद्योगिक क्रान्तिपछि युरोपमा अत्यधिक वस्तु उत्पादन भयो। उत्पादित वस्तु बिक्री गर्न नयाँ <strong>बजार</strong> र उद्योगका लागि <strong>कच्चा पदार्थ</strong> आवश्यक पर्‍यो। यसका लागि युरोपेली राष्ट्रहरू (बेलायत, फ्रान्स, स्पेन, पोर्चुगल, जर्मनी) ले एसिया, अफ्रिका, उत्तर र दक्षिण अमेरिकाका राष्ट्रहरूलाई कब्जा गरी उपनिवेश बनाए।</p>
+        </div>
+
+        <div class="content-box blue-light">
+            <p><strong>औपनिवेशिकताका ६ मुख्य कारणहरू:</strong></p>
+            <ul>
+                <li><strong>उद्योगधन्दाको विस्तार:</strong> नयाँ बजार र लगानीका क्षेत्र खोजी गर्नु।</li>
+                <li><strong>कच्चा पदार्थको उपलब्धता:</strong> उखु, कपास, फलाम आदि खनिज तथा कृषि सामग्री जुटाउनु।</li>
+                <li><strong>सस्तो श्रम शक्ति:</strong> स्थानीय मानिसहरूलाई कम ज्यालामा काममा लगाउनु।</li>
+                <li><strong>बजारको आवश्यकता:</strong> उत्पादित थुप्रै सामान बिक्री गर्ने क्षेत्र बनाउनु।</li>
+                <li><strong>आर्थिक लाभ:</strong> औपनिवेशिक मुलुकको प्राकृतिक र आर्थिक स्रोत दोहन गर्नु।</li>
+                <li><strong>राजनीतिक प्रभुत्व:</strong> विश्व राजनीतिमा आफ्नो साम्राज्य र शक्तिको धाक जमाउनु।</li>
+            </ul>
+        </div>
+
+        <!-- २.५ Nepal & Colonialism -->
+        <div class="sub-head">
+            <i class="fas fa-mountain"></i>
+            २.५ औपनिवेशिकता र नेपाल
+        </div>
+
+        <div class="content-box green-light">
+            <ul>
+                <li><strong>पृथ्वीनारायण शाहको दूरदर्शिता:</strong> नेपाल एकीकरणका क्रममा राष्ट्रनिर्माता पृथ्वीनारायण शाहले युरोपेली व्यापारी र औपनिवेशिक खतरालाई बुझेर <em>"विदेशी व्यापारीलाई गोठ प्रसाद (प्रसागढी) देखि माथि आउन नदिनु"</em> भन्ने दिव्योपदेश दिएका थिए।</li>
+                <li><strong>नेपाल-अंग्रेज युद्ध र सुगौली सन्धि:</strong> बेलायती इस्ट इन्डिया कम्पनीको दक्षिण एसियामा विस्तारका क्रममा सन् १८१४-१८१६ मा नेपाल-अंग्रेज युद्ध भयो। युद्धपछि सन् १८१६ मा सुगौली सन्धि भयो, जसले नेपालको पूर्वमा मेची र पश्चिममा महाकाली सिमाना कायम गर्‍यो।</li>
+            </ul>
+        </div>
+
+        <!-- २.६ Democracy -->
+        <div class="sub-head">
+            <i class="fas fa-landmark"></i>
+            २.६ लोकतन्त्रको उदय र विकासक्रम
+        </div>
+
+        <div class="mermaid-flow">
+            <div class="mermaid-step root">लोकतन्त्रको विकासक्रम</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step">एथेन्स (प्राचीन ग्रिस)</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step">युरोप/अमेरिका</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step">नेपाल (वि.सं. २००७/२०४६/२०६२-६३)</div>
+        </div>
+
+        <div class="content-box teal-light">
+            <ul>
+                <li><strong>शब्दावली उत्पत्ति:</strong> अंग्रेजी शब्द 'Democracy' ग्रीक शब्द 'Demos' (जनता) र 'Kratos/Krateia' (शासन) बाट बनेको हो, जसको अर्थ 'जनताको शासन' हुन्छ।</li>
+                <li><strong>प्राचीन अभ्यास:</strong> आजभन्दा करिब २५०० वर्ष पहिले प्राचीन ग्रिसको <strong>एथेन्स (Athens)</strong> बाट प्रत्यक्ष लोकतन्त्रको सुरुवात भएको मानिन्छ।</li>
+                <li><strong>आधुनिक विकास:</strong> आधुनिक प्रतिनिधिमूलक लोकतन्त्रको व्यवस्थित विकास <strong>संयुक्त राज्य अमेरिका (USA)</strong> र युरोपेली देशहरूबाट भएको हो।</li>
+            </ul>
+        </div>
+
+        <div class="content-box purple-light">
+            <p><strong>नेपालमा लोकतन्त्रको विकासक्रम:</strong></p>
+            <ul>
+                <li><strong>वि.सं. २००७ को क्रान्ति:</strong> १०४ वर्षे निरङ्कुश राणा शासनको अन्त्य र प्रजातन्त्रको स्थापना।</li>
+                <li><strong>वि.सं. २०४६ को जनआन्दोलन:</strong> ३० वर्षे निरङ्कुश पञ्चायती व्यवस्थाको अन्त्य र बहुदलीय प्रजातन्त्रको पुनर्वहाली।</li>
+                <li><strong>वि.सं. २०६२/६३ को दोस्रो जनआन्दोलन:</strong> निरङ्कुश राजतन्त्रको पूर्ण अन्त्य, सङ्घीय लोकतान्त्रिक गणतन्त्रको स्थापना र नयाँ संविधान सभाबाट संविधान निर्माण।</li>
+            </ul>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ३. क्रियाकलाप समाधान ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section3">
+            <i class="fas fa-pen-to-square"></i>
+            ३. क्रियाकलापको पूर्ण समाधान
+            <span class="mark-badge green">Activities</span>
+        </div>
+
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-clipboard-question"></i> क्रियाकलाप १ (पृष्ठ १००): औपनिवेशिकताले विश्व राजनीति र नेपालमा पारेको प्रभावबारे समीक्षा</p>
+            <p><strong>उत्तर:</strong> औपनिवेशिकताले विश्व राजनीतिमा युरोपेली देशहरूको प्रभुत्व कायम गर्‍यो भने एसिया र अफ्रिकाका देशहरूको आर्थिक दोहन गर्‍यो। नेपालको सन्दर्भमा बेलायती साम्राज्यवादी नीतिले गर्दा सुगौली सन्धिमार्फत आफ्नो एक-तिहाइ भूभाग गुमाउनुपर्‍यो। तर पृथ्वीनारायण शाहको कूटनीतिक दूरदर्शिताका कारण नेपाल कहिल्यै कसैको प्रत्यक्ष उपनिवेश भने बनेन।</p>
+        </div>
+
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-clipboard-question"></i> क्रियाकलाप २ (पृष्ठ १०१): औद्योगिक क्रान्तिका १० मुख्य आविष्कारहरूको तालिका अध्ययन</p>
+            <p><strong>उत्तर:</strong> पाठ्यपुस्तकको पृष्ठ १०१ मा उल्लिखित तालिका अनुसार जोन केको फ्लाइङ सटल (१७३३) देखि थोमस एडिसनको बिजुली (१८७९) सम्मका १० वटा आविष्कारहरूले मानव समाजलाई कृषि युगबाट आधुनिक औद्योगिक युगमा प्रवेश गराउन मुख्य भूमिका खेलेका छन्।</p>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ४. अभ्यास समाधान ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section4">
+            <i class="fas fa-list-check"></i>
+            ४. अभ्यासको पूर्ण समाधान
+            <span class="mark-badge purple">Exercises</span>
+        </div>
+
+        <!-- Exercise 1 -->
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">(१)</span><span>औद्योगिक क्रान्ति भनेको के हो? यसका मुख्य कारणहरू उल्लेख गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>१८औँ शताब्दीको मध्यतिर बेलायतबाट सुरु भई मानवीय तथा पशु श्रमको ठाउँमा मेसिन, वाष्प इन्जिन र प्रविधिको प्रयोगद्वारा उत्पादन प्रणालीमा ल्याइएको तीव्र र युगान्तकारी परिवर्तनलाई <strong>औद्योगिक क्रान्ति</strong> भनिन्छ।</p>
+                <p><strong>यसका मुख्य कारणहरू:</strong></p>
+                <ol>
+                    <li>वैज्ञानिक आविष्कारहरू (स्टिम इन्जिन, स्पिनिङ जेनी आदिको विकास)।</li>
+                    <li>बेलायतमा पर्याप्त कोइला र फलाम जस्ता खनिज स्रोतको उपलब्धता।</li>
+                    <li>पुँजीको उपलब्धता र व्यापारिक विस्तार।</li>
+                    <li>सस्तो श्रम शक्तिको उपलब्धता र अनुकूल सरकारी नीति।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Exercise 2 -->
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">(२)</span><span>युरोपेली औपनिवेशिकता सुरु हुनुका मुख्य कारणहरू व्याख्या गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>युरोपेली देशहरूमा औद्योगिक क्रान्तिपछि कलकारखानाबाट ठुलो मात्रामा वस्तुहरू उत्पादन हुन थाले। यसका लागि देहायका कारणहरूले गर्दा औपनिवेशिकता सुरु भयो:</p>
+                <ol>
+                    <li><strong>नयाँ बजारको खोजी:</strong> उत्पादित अत्यधिक सामानहरू बेच्नका लागि एसिया, अफ्रिका र अमेरिकामा बजार बनाउनु।</li>
+                    <li><strong>कच्चा पदार्थको आपूर्ति:</strong> उद्योगका लागि आवश्यक पर्ने उखु, कपास, फलाम जस्ता कच्चा पदार्थ सस्तोमा प्राप्त गर्नु।</li>
+                    <li><strong>सस्तो श्रम शक्ति:</strong> औपनिवेशिक मुलुकका मानिसहरूलाई कम ज्यालामा श्रम गराउनु।</li>
+                    <li><strong>आर्थिक तथा राजनीतिक प्रभुत्व:</strong> विश्वभर आफ्नो साम्राज्य फैलाएर आर्थिक लाभ र राजनीतिक शक्ति हासिल गर्नु।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Exercise 3 -->
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">(३)</span><span>लोकतन्त्रको अवधारणा र यसको विकासक्रमबारे चर्चा गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>लोकतन्त्र (Democracy) भनेको जनताद्वारा, जनताका लागि र जनताले नै सञ्चालन गर्ने सार्वभौमसत्तासम्पन्न शासन प्रणाली हो।</p>
+                <p><strong>विकासक्रम:</strong></p>
+                <ul>
+                    <li>आजभन्दा २५०० वर्षअघि प्राचीन ग्रिसको एथेन्स शहरबाट लोकतन्त्रको सुरुवात भएको थियो।</li>
+                    <li>१७औँ र १८औँ शताब्दीमा युरोप र अमेरिकामा भएका राजनीतिक क्रान्तिहरू (जस्तै: अमेरिकी स्वतन्त्रता सङ्ग्राम, फ्रान्सेली राज्यक्रान्ति) ले आधुनिक लोकतन्त्रको जग बसाले।</li>
+                    <li>२०औँ शताब्दीमा प्रथम र दोस्रो विश्वयुद्धपछि विश्वभर राजतन्त्र र औपनिवेशिकताको अन्त्य भई प्रतिनिधिमूलक लोकतन्त्र सर्वस्वीकार्य शासन व्यवस्था बन्यो।</li>
+                    <li>नेपालमा पनि वि.सं. २००७, २०४६ र २०६२/६३ का जनआन्दोलनहरूमार्फत सङ्घीय लोकतान्त्रिक गणतन्त्र स्थापना भएको छ।</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ५. परीक्षा उपयोगी Q&A ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section5">
+            <i class="fas fa-graduation-cap"></i>
+            ५. परीक्षा विशेष सम्भावित प्रश्नोत्तर
+            <span class="mark-badge pink">Practice Q&amp;A</span>
+        </div>
+
+        <!-- 1-mark -->
+        <div class="sub-head">
+            <i class="fas fa-circle-check"></i>
+            अति संक्षिप्त प्रश्नोत्तरहरू (१ अङ्क)
+        </div>
+
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">प्रश्न १:</span><span>औद्योगिक क्रान्तिको सुरुवात कुन देशबाट र कहिले भएको हो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> औद्योगिक क्रान्तिको सुरुवात १८औँ शताब्दीको मध्य (सन् १७६० तिर) बेलायतबाट भएको हो।</p></div>
+        </div>
+
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">प्रश्न २:</span><span>स्टिम इन्जिनको आविष्कार कसले र कहिले गरेका हुन्?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> स्टिम इन्जिनको आविष्कार जेम्स वाटले सन् १७६५ मा गरेका हुन्।</p></div>
+        </div>
+
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">प्रश्न ३:</span><span>'Democracy' शब्द कुन भाषाका कुन-कुन शब्दबाट बनेको हो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> 'Democracy' शब्द ग्रीक भाषाका 'Demos' (जनता) र 'Kratos/Krateia' (शासन) शब्द मिलेर बनेको हो।</p></div>
+        </div>
+
+        <div class="qa-block color4">
+            <div class="q"><span class="qnum">प्रश्न ४:</span><span>नेपाल-अंग्रेज युद्धपछि कुन सन्धि भएको थियो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> नेपाल-अंग्रेज युद्धपछि सन् १८१६ मा ऐतिहासिक सुगौली सन्धि भएको थियो।</p></div>
+        </div>
+
+        <!-- 5-mark -->
+        <div class="sub-head">
+            <i class="fas fa-pen-nib"></i>
+            संक्षिप्त प्रश्नोत्तर (५ अङ्क)
+        </div>
+
+        <div class="qa-block color5">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>औद्योगिक क्रान्तिका ५ वटा सकारात्मक र ५ वटा नकारात्मक प्रभावहरू सूचीकृत गर्नुहोस्।</span></div>
+            <div class="a">
+                <p><strong>सकारात्मक प्रभावहरू:</strong></p>
+                <ol>
+                    <li>उत्पादनमा तीव्र वृद्धि भई उपभोग्य वस्तुहरू सुलभ बनेको।</li>
+                    <li>यातायात र सञ्चार क्षेत्रमा क्रान्तिकारी विकास भएको।</li>
+                    <li>नयाँ रोजगारीका अवसरहरू सिर्जना भई सहरीकरण बढेको।</li>
+                    <li>प्रविधि र विज्ञानको क्षेत्रमा अभूतपूर्व प्रगति भएको।</li>
+                    <li>मानव जीवनशैली र शैक्षिक स्तरमा सुधार आएको।</li>
+                </ol>
+                <p><strong>नकारात्मक प्रभावहरू:</strong></p>
+                <ol>
+                    <li>पुँजीपति र श्रमिकबिच वर्गीय खाडल र शोषण बढेको।</li>
+                    <li>महिला तथा बालबालिकाहरूको सस्तो श्रम शोषण भएको।</li>
+                    <li>वातावरणीय प्रदूषण र प्राकृतिक स्रोतको अत्यधिक दोहन भएको।</li>
+                    <li>औपनिवेशिकता र साम्राज्यवादी होडबाजी बढेको।</li>
+                    <li>परम्परागत घरेलु उद्योग र सांस्कृतिक मूल्यहरू विस्थापित भएका।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- 8-mark -->
+        <div class="sub-head">
+            <i class="fas fa-trophy"></i>
+            लामो उत्तरात्मक प्रश्न (८ अङ्क — NEB ४-चरण ढाँचा)
+        </div>
+
+        <div class="qa-block color8">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>"औद्योगिक क्रान्तिले युरोपलाई समृद्ध बनाए पनि यसले एसिया र अफ्रिकामा औपनिवेशिकताको कालो छाया पार्यो।" — यस भनाइलाई ऐतिहासिक तथ्यका आधारमा विश्लेषणात्मक विवेचना गर्नुहोस्।</span></div>
+            <div class="a">
+
+                <p><span class="step-title">१. परिचय (Introduction):</span></p>
+                <p>१८औँ शताब्दीको मध्यतिर बेलायतबाट सुरु भएको <strong>औद्योगिक क्रान्ति</strong>ले मानव उत्पादन प्रणालीमा युगान्तकारी परिवर्तन ल्यायो। हाते औजारको ठाउँमा ठुला मेसिन र कलकारखानाको प्रयोगले उत्पादनमा गुणात्मक वृद्धि ल्यायो। तर, यो समृद्धिसँगै युरोपेली शक्तिहरूले आफ्नो बजार र कच्चा पदार्थको खोजीमा एसिया, अफ्रिका र अमेरिकाका देशहरूलाई कब्जा गर्ने <strong>औपनिवेशिक नीति</strong> अपनाए।</p>
+
+                <p><span class="step-title">२. मुख्य विश्लेषण तथा तर्क (Core Analysis & Arguments):</span></p>
+                <p>औद्योगिक क्रान्ति र औपनिवेशिकताको अन्तरसम्बन्धलाई देहायका दुई पाटाबाट विश्लेषण गर्न सकिन्छ:</p>
+
+                <div class="content-box green-light" style="margin:10px 0;">
+                    <p><strong>युरोपको समृद्धि (सकारात्मक पाटो):</strong></p>
+                    <ul>
+                        <li>मेसिनको प्रयोगले बेलायत, फ्रान्स, जर्मनी जस्ता देशहरूमा अत्यधिक वस्तु उत्पादन भयो।</li>
+                        <li>नयाँ-नयाँ आविष्कारहरू (स्टिम इन्जिन, टेलिफोन, बिजुली) ले युरोपेली जीवनस्तरलाई आधुनिक र समृद्ध बनायो।</li>
+                        <li>व्यापार र पुँजीको सञ्चयले युरोपलाई विश्वको आर्थिक केन्द्र बनायो।</li>
+                    </ul>
+                </div>
+
+                <div class="content-box pink-light" style="margin:10px 0;">
+                    <p><strong>एसिया र अफ्रिकामा परेको नकारात्मक प्रभाव (कालो छाया):</strong></p>
+                    <ul>
+                        <li><strong>कच्चा पदार्थको दोहन:</strong> युरोपेली राष्ट्रहरूले एसिया र अफ्रिकाका बहुमूल्य प्राकृतिक स्रोत, खनिज र कृषि उपज सस्तोमा आफ्नो देश लगे।</li>
+                        <li><strong>सस्तो श्रम र दास प्रथा:</strong> स्थानीय जनतालाई अत्यन्तै कम ज्यालामा जोखिमपूर्ण काममा लगाइयो र लाखौँ मानिसलाई दास बनाएर किनबेच गरियो।</li>
+                        <li><strong>स्थानीय उद्योगको पतन:</strong> युरोपबाट आएका सस्ता मेसिन निर्मित सामानले एसिया र अफ्रिकाका परम्परागत घरेलु उद्योग र हस्तकलालाई पूर्ण रूपमा ध्वस्त बनाए।</li>
+                        <li><strong>राजनीतिक र सांस्कृतिक अतिक्रमण:</strong> भारत जस्ता समृद्ध देशहरूलाई इस्ट इन्डिया कम्पनीमार्फत पूर्ण रूपमा कब्जा गरी राजनीतिक स्वतन्त्रता खोसियो।</li>
+                    </ul>
+                </div>
+
+                <p><span class="step-title">३. व्यावहारिक र ऐतिहासिक उदाहरण (Practical & Historical Example):</span></p>
+                <p>ऐतिहासिक रूपमा, बेलायतले भारतलाई आफ्नो उपनिवेश बनाएर त्यहाँको सुती कपडा उद्योग ध्वस्त बनायो र कच्चा कपास बेलायत लगेर कपडा बनाई पुनः भारतमै महँगोमा बेच्यो। नेपालको सन्दर्भमा पनि बेलायती साम्राज्यवादी नीतिकै कारण सन् १८१४-१८१६ को युद्ध लड्नुपर्‍यो र सुगौली सन्धिमार्फत आफ्नो उर्वर भूभाग गुमाउनुपर्‍यो।</p>
+
+                <p><span class="step-title">४. निष्कर्ष (Conclusion):</span></p>
+                <p>निष्कर्षमा, औद्योगिक क्रान्ति आधुनिक विश्वको वैज्ञानिक र आर्थिक विकासको कोसेढुङ्गा भए तापनि यसले जन्माएको औपनिवेशिकताले एसिया र अफ्रिकाका मुलुकहरूलाई शताब्दीयौंसम्म गरिबी, शोषण र राजनीतिक दासतामा धकेलिदियो। आजको आधुनिक विश्वमा औपनिवेशिकताको अन्त्य भई लोकतन्त्र र समानताको स्थापना हुनु यसै ऐतिहासिक सङ्घर्षको परिणाम हो।</p>
+
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <i class="fas fa-lightbulb"></i>
+            <strong>परीक्षा सुझाव:</strong> १ अङ्कमा सिधा १–२ वाक्य (नाम/वर्ष/स्थान सहित), ५ अङ्कमा परिचय + ५ बुँदा + निष्कर्ष, र ८ अङ्कमा ४-चरण ढाँचा (परिचय → युरोपको समृद्धि → एसिया/अफ्रिकाको शोषण → ऐतिहासिक उदाहरण → निष्कर्ष) अनिवार्य पालना गर्नुहोस्। सन् १७६० (औद्योगिक क्रान्ति), सन् १८१६ (सुगौली सन्धि), र वि.सं. २००७/२०४६/२०६२-६३ को सही उल्लेखले अङ्क बढाउँछ।
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <div class="footer-copy">
+            <span><i class="fas fa-book"></i> कक्षा ११ · एकाइ ६ · पाठ ३ — औद्योगिक क्रान्ति, औपनिवेशिकता र लोकतन्त्र</span>
+            <span class="highlight"><i class="fas fa-user-edit"></i> Prepared by: Narayan Sir</span>
+            <span><i class="fas fa-envelope"></i> nregmi511@gmail.com</span>
+        </div>
+
+    </div>
+
+    <button id="scrollUpBtn" aria-label="माथि जानुहोस्">↑</button>
+
+    <script>
+        const scrollUpBtn = document.getElementById('scrollUpBtn');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 420) scrollUpBtn.classList.add('visible');
+            else scrollUpBtn.classList.remove('visible');
+        });
+        scrollUpBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>
