@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>एकाइ ७, पाठ ३ – जाति, जनजाति र पहिचान (कक्षा ११)</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --wine: #881337;
+            --wine-deep: #4C0519;
+            --wine-light: #FFF1F2;
+
+            --gold: #CA8A04;
+            --gold-deep: #713F12;
+            --gold-light: #FEF9C3;
+
+            --teal: #0F766E;
+            --teal-deep: #134E4A;
+            --teal-light: #F0FDFA;
+
+            --navy: #1E3A8A;
+            --navy-deep: #1E1B4B;
+            --navy-light: #EFF6FF;
+
+            --plum: #7E22CE;
+            --plum-deep: #581C87;
+            --plum-light: #FAF5FF;
+
+            --rose: #BE185D;
+            --rose-deep: #831843;
+            --rose-light: #FDF2F8;
+
+            --ink: #1a0f14;
+            --soft: #57534E;
+            --paper: #ffffff;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background:
+                radial-gradient(1200px 600px at 8% 0%, #FEF3C7 0%, transparent 55%),
+                radial-gradient(1100px 550px at 92% 3%, #FFF1F2 0%, transparent 55%),
+                radial-gradient(1200px 700px at 50% 100%, #CCFBF1 0%, transparent 55%),
+                linear-gradient(180deg, #FFFBF5 0%, #FFF1F2 50%, #F0FDFA 100%);
+            color: var(--ink);
+            padding: 16px 12px 30px;
+            line-height: 2;
+            scroll-behavior: smooth;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 32px;
+            box-shadow: 0 20px 60px rgba(136, 19, 55, 0.15);
+            padding: 28px 22px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        .container::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #4C0519 0%, #881337 25%, #CA8A04 50%, #0F766E 75%, #1E3A8A 100%);
+        }
+
+        /* ----- HEADER ----- */
+        .main-header {
+            border-bottom: 4px solid #FECDD3;
+            padding-bottom: 16px;
+            margin-bottom: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .main-header h1 {
+            font-size: 2rem;
+            font-weight: 900;
+            line-height: 1.25;
+            background: linear-gradient(90deg, #4C0519 0%, #881337 40%, #CA8A04 70%, #0F766E 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: #881337;
+        }
+        .main-header h1 i {
+            -webkit-text-fill-color: #CA8A04;
+            color: #CA8A04;
+            margin-right: 10px;
+        }
+        .main-header .subtitle {
+            font-size: 1.16rem;
+            color: var(--soft);
+            font-weight: 600;
+            margin-top: 4px;
+        }
+        .badge-class {
+            background: linear-gradient(90deg, #881337, #CA8A04);
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: 800;
+            padding: 4px 18px;
+            border-radius: 40px;
+            letter-spacing: 0.5px;
+            display: inline-block;
+            margin-left: 6px;
+            box-shadow: 0 3px 12px rgba(202, 138, 4, 0.35);
+        }
+
+        .credit-bar {
+            background: linear-gradient(90deg, #FFF1F2, #FEF9C3, #F0FDFA);
+            border-radius: 60px;
+            padding: 14px 28px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px 20px;
+            margin: 6px 0 24px;
+            border: 2px solid #FECDD3;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .credit-bar .name { color: var(--wine-deep); font-weight: 800; font-size: 1.15rem; }
+        .credit-bar .email { color: var(--teal-deep); font-weight: 700; }
+        .credit-bar i { color: var(--wine); margin-right: 6px; }
+
+        /* ----- TABLE OF CONTENTS ----- */
+        .toc-section {
+            background: linear-gradient(135deg, #4C0519 0%, #881337 50%, #CA8A04 100%);
+            border-radius: 20px;
+            padding: 18px 24px;
+            margin: 6px 0 28px;
+            box-shadow: 0 8px 24px rgba(136, 19, 55, 0.30);
+        }
+        .toc-section h3 {
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.36rem;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .toc-section h3 i { color: #FEF08A; font-size: 1.3rem; }
+        .toc-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 4px 16px;
+        }
+        .toc-grid a {
+            color: #FFE4E6;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16.5px;
+            padding: 4px 0 4px 6px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .toc-grid a:hover {
+            color: #FEF08A;
+            border-bottom-color: #FEF08A;
+            transform: translateX(4px);
+        }
+        .toc-grid a i { color: #FEF08A; font-size: 0.6rem; min-width: 14px; }
+
+        @media (max-width: 700px) {
+            .toc-grid { grid-template-columns: 1fr 1fr; }
+            .toc-grid a { font-size: 15px; }
+        }
+        @media (max-width: 480px) {
+            .toc-grid { grid-template-columns: 1fr; }
+            .toc-grid a { font-size: 14px; }
+        }
+
+        /* ----- SECTION HEADERS (rotating burgundy-gold-teal) ----- */
+        .section-head {
+            font-size: 1.7rem;
+            font-weight: 900;
+            color: #ffffff;
+            background: linear-gradient(135deg, #4C0519 0%, #881337 50%, #BE185D 100%);
+            margin: 42px 0 16px;
+            padding: 12px 22px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            scroll-margin-top: 80px;
+            box-shadow: 0 6px 20px rgba(136, 19, 55, 0.32);
+        }
+        .section-head:nth-of-type(2n) {
+            background: linear-gradient(135deg, #713F12 0%, #CA8A04 50%, #B45309 100%);
+            box-shadow: 0 6px 20px rgba(202, 138, 4, 0.32);
+        }
+        .section-head:nth-of-type(3n) {
+            background: linear-gradient(135deg, #134E4A 0%, #0F766E 50%, #0E7490 100%);
+            box-shadow: 0 6px 20px rgba(15, 118, 110, 0.32);
+        }
+        .section-head:nth-of-type(5n) {
+            background: linear-gradient(135deg, #1E1B4B 0%, #1E3A8A 50%, #7E22CE 100%);
+            box-shadow: 0 6px 20px rgba(30, 58, 138, 0.32);
+        }
+        .section-head i { font-size: 1.5rem; color: #FEF08A; }
+        .section-head .mark-badge {
+            color: var(--wine-deep);
+            font-size: 0.7rem;
+            font-weight: 800;
+            padding: 3px 14px;
+            border-radius: 40px;
+            margin-left: 4px;
+            background: #ffffff;
+        }
+        .section-head .mark-badge.gold { background: #FEF08A; color: #713F12; }
+        .section-head .mark-badge.green { background: #A7F3D0; color: #064E3B; }
+        .section-head .mark-badge.purple { background: #DDD6FE; color: #3B0764; }
+        .section-head .mark-badge.blue { background: #BFDBFE; color: #1E3A8A; }
+        .section-head .mark-badge.pink { background: #FECDD3; color: #881337; }
+
+        .sub-head {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--wine-deep);
+            margin: 28px 0 12px;
+            padding-left: 14px;
+            border-left: 6px solid var(--gold);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            scroll-margin-top: 80px;
+        }
+        .sub-head i { color: var(--gold); font-size: 1.1rem; }
+
+        .sub-head-sm {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--wine-deep);
+            margin: 18px 0 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sub-head-sm i { color: var(--gold); }
+
+        /* ----- CONTENT BOXES ----- */
+        .content-box {
+            border-radius: 16px;
+            padding: 20px 26px;
+            margin: 14px 0 18px;
+            border-left: 6px solid var(--wine);
+            font-weight: 500;
+            line-height: 2;
+        }
+        .content-box p,
+        .content-box ul,
+        .content-box ol,
+        .content-box li {
+            font-size: 1.19rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .content-box ul,
+        .content-box ol { padding-left: 28px; margin: 8px 0 8px; }
+        .content-box li { margin-bottom: 6px; }
+        .content-box strong { color: var(--wine-deep); font-weight: 900; }
+
+        .content-box.brown-light   { border-left-color: var(--wine);   background: #FFF1F2; }
+        .content-box.amber-light   { border-left-color: var(--gold);   background: #FEF9C3; }
+        .content-box.blue-light    { border-left-color: var(--navy);   background: #EFF6FF; }
+        .content-box.green-light   { border-left-color: var(--teal);   background: #F0FDFA; }
+        .content-box.purple-light  { border-left-color: var(--plum);   background: #FAF5FF; }
+        .content-box.teal-light    { border-left-color: var(--teal);   background: #F0FDFA; }
+        .content-box.pink-light    { border-left-color: var(--rose);   background: #FDF2F8; }
+        .content-box.gold-light    { border-left-color: var(--gold);   background: #FEFCE8; }
+
+        /* ----- TABLES ----- */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 16px 0 14px;
+            border-radius: 14px;
+            border: 2px solid #FECDD3;
+            box-shadow: 0 4px 16px rgba(136, 19, 55, 0.08);
+        }
+        table { width: 100%; border-collapse: collapse; font-size: 1.05rem; min-width: 320px; }
+        th, td {
+            padding: 12px 16px;
+            border: 1px solid #FECDD3;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background: linear-gradient(135deg, #4C0519 0%, #881337 100%);
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.08rem;
+        }
+        td { font-weight: 500; font-size: 1.05rem; }
+        tbody tr:nth-child(even) { background: #FFF1F2; }
+        tbody tr:hover { background: #FFE4E6; }
+        .table-caption {
+            background: linear-gradient(90deg, #FFF1F2, #FEF9C3);
+            padding: 10px 18px;
+            font-weight: 700;
+            font-size: 1.08rem;
+            color: var(--wine-deep);
+            border-bottom: 2px solid #FECDD3;
+        }
+
+        /* ----- IDENTITY TABLE (special) ----- */
+        .identity-table {
+            border-radius: 14px;
+            border: 3px solid #FECDD3;
+            overflow: hidden;
+            margin: 16px 0;
+            box-shadow: 0 6px 20px rgba(136, 19, 55, 0.12);
+        }
+        .identity-table .identity-head {
+            background: linear-gradient(135deg, #4C0519, #CA8A04);
+            padding: 14px 20px;
+            color: #fff;
+            font-weight: 900;
+            font-size: 1.15rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .identity-table .identity-head i { color: #FEF08A; }
+        .identity-table table { margin: 0; }
+        .identity-table th {
+            background: linear-gradient(135deg, #713F12, #CA8A04);
+            font-size: 1.02rem;
+        }
+        .identity-table td { font-weight: 600; }
+        .identity-table .identity-type {
+            background: linear-gradient(90deg, #FFF1F2, #FEF9C3);
+            font-weight: 900;
+            color: var(--wine-deep);
+        }
+
+        /* ----- Q&A BLOCKS ----- */
+        .qa-block {
+            border-radius: 16px;
+            padding: 18px 24px;
+            margin: 14px 0 18px;
+            border-left: 6px solid var(--wine);
+        }
+        .qa-block.color1 { border-left-color: var(--wine);  background: #FFF1F2; }
+        .qa-block.color2 { border-left-color: var(--navy);  background: #EFF6FF; }
+        .qa-block.color3 { border-left-color: var(--teal);  background: #F0FDFA; }
+        .qa-block.color4 { border-left-color: var(--plum);  background: #FAF5FF; }
+        .qa-block.color5 { border-left-color: var(--gold);  background: #FEF9C3; }
+        .qa-block.color6 { border-left-color: var(--rose);  background: #FDF2F8; }
+        .qa-block.color7 { border-left-color: #A855F7;      background: #FAF5FF; }
+        .qa-block.color8 { border-left-color: #9A3412;      background: #FEFCE8; }
+
+        .qa-block .q {
+            font-weight: 900;
+            color: var(--wine-deep);
+            display: flex;
+            gap: 10px;
+            align-items: baseline;
+            font-size: 1.22rem;
+        }
+        .qa-block .q .qnum {
+            color: var(--gold);
+            font-weight: 900;
+            min-width: 30px;
+        }
+        .qa-block .a {
+            margin-top: 6px;
+            padding-left: 46px;
+            color: #2d1a1e;
+            font-weight: 500;
+            font-size: 1.19rem;
+        }
+        .qa-block .a ul,
+        .qa-block .a ol { padding-left: 24px; margin: 6px 0 6px; }
+        .qa-block .a li { margin-bottom: 5px; font-weight: 500; }
+        .qa-block .a strong { color: var(--wine-deep); font-weight: 900; }
+        .qa-block .a .step-title {
+            font-weight: 700;
+            color: var(--teal-deep);
+            font-size: 1.1rem;
+        }
+
+        /* ----- GLOSSARY GRID ----- */
+        .glossary-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin: 16px 0 8px;
+        }
+        .glossary-item {
+            background: #FEF9C3;
+            border-radius: 12px;
+            padding: 14px 18px;
+            border-left: 5px solid var(--wine);
+            transition: transform .2s;
+        }
+        .glossary-item:nth-child(5n+1) { border-left-color: var(--wine); background: #FFF1F2; }
+        .glossary-item:nth-child(5n+2) { border-left-color: var(--gold); background: #FEF9C3; }
+        .glossary-item:nth-child(5n+3) { border-left-color: var(--teal); background: #F0FDFA; }
+        .glossary-item:nth-child(5n+4) { border-left-color: var(--navy); background: #EFF6FF; }
+        .glossary-item:nth-child(5n)   { border-left-color: var(--rose); background: #FDF2F8; }
+        .glossary-item:hover { transform: translateY(-2px); }
+        .glossary-item strong {
+            color: var(--wine-deep);
+            font-size: 1.15rem;
+            font-weight: 900;
+        }
+        .glossary-item p {
+            margin-top: 3px;
+            font-size: 1.125rem;
+            color: #2d1a1e;
+            font-weight: 500;
+        }
+
+        /* ----- FLOW CHART (CSS) ----- */
+        .mermaid-flow {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            margin: 16px 0;
+            padding: 18px 12px;
+            background: linear-gradient(135deg, #FFF1F2, #FEF9C3, #F0FDFA);
+            border-radius: 20px;
+            border: 2px dashed var(--gold);
+        }
+        .mermaid-step {
+            background: #ffffff;
+            padding: 8px 22px;
+            border-radius: 40px;
+            font-weight: 800;
+            font-size: 1rem;
+            color: var(--wine-deep);
+            box-shadow: 0 3px 10px rgba(136, 19, 55, 0.15);
+            border: 2px solid var(--wine);
+            text-align: center;
+            min-width: 160px;
+        }
+        .mermaid-step.root {
+            background: linear-gradient(135deg, #4C0519, #881337);
+            color: #ffffff;
+            border-color: transparent;
+            box-shadow: 0 6px 18px rgba(136, 19, 55, 0.40);
+        }
+        .mermaid-step.rise    { border-color: var(--teal); color: var(--teal-deep); }
+        .mermaid-step.decline { border-color: var(--gold); color: var(--gold-deep); }
+        .mermaid-arrow {
+            font-size: 1.6rem;
+            color: var(--gold);
+            line-height: 1;
+            font-weight: 800;
+        }
+        @media (max-width: 600px) {
+            .mermaid-step { font-size: 0.85rem; padding: 6px 14px; min-width: 120px; }
+        }
+        @media (min-width: 768px) {
+            .mermaid-flow {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 4px 14px;
+            }
+        }
+
+        /* ----- MNEMONIC CARD ----- */
+        .mnemonic-card {
+            background: linear-gradient(135deg, #FEF9C3, #FEFCE8);
+            border-radius: 14px;
+            padding: 16px 22px;
+            border: 2px solid #FDE047;
+            border-left: 6px solid var(--gold);
+            margin: 12px 0;
+            box-shadow: 0 4px 14px rgba(202, 138, 4, 0.12);
+        }
+        .mnemonic-card .mn-title {
+            font-weight: 900;
+            color: var(--gold-deep);
+            font-size: 1.12rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+        .mnemonic-card .mn-title i { color: var(--gold); }
+        .mnemonic-card .mn-code {
+            display: inline-block;
+            background: linear-gradient(90deg, #881337, #CA8A04);
+            color: #ffffff;
+            font-weight: 900;
+            padding: 2px 14px;
+            border-radius: 30px;
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+        .mnemonic-card p,
+        .mnemonic-card li {
+            font-weight: 500;
+            font-size: 1.08rem;
+            margin-bottom: 4px;
+        }
+        .mnemonic-card ul { padding-left: 24px; }
+        .mnemonic-card strong { color: var(--wine-deep); font-weight: 900; }
+
+        /* ----- ACTIVITY BOX ----- */
+        .activity-box {
+            background: linear-gradient(135deg, #F0FDFA, #EFF6FF);
+            border-radius: 16px;
+            padding: 18px 22px;
+            border: 2px solid #A7F3D0;
+            margin: 12px 0;
+            border-left: 6px solid var(--teal);
+        }
+        .activity-box .act-title {
+            font-weight: 900;
+            color: var(--teal-deep);
+            font-size: 1.1rem;
+        }
+        .activity-box p,
+        .activity-box li {
+            font-weight: 500;
+            font-size: 1.12rem;
+        }
+        .activity-box ul,
+        .activity-box ol { padding-left: 24px; }
+
+        /* ----- COMMISSION BOX (आदिवासी जनजाति आयोग) ----- */
+        .commission-box {
+            background: linear-gradient(135deg, #FFFBEB, #FEFCE8);
+            border-radius: 18px;
+            padding: 26px 30px;
+            margin: 20px 0;
+            border: 2px solid #FDE047;
+            border-left: 8px solid var(--gold);
+            box-shadow: 0 8px 24px rgba(202, 138, 4, 0.12);
+            position: relative;
+        }
+        .commission-box::before {
+            content: "🏛";
+            position: absolute;
+            top: -16px;
+            left: 24px;
+            background: var(--gold);
+            color: #fff;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            box-shadow: 0 4px 12px rgba(202, 138, 4, 0.30);
+        }
+        .commission-box .comm-title {
+            font-size: 1.25rem;
+            font-weight: 900;
+            color: var(--gold-deep);
+            text-align: center;
+            margin: 8px 0 16px;
+            padding-bottom: 12px;
+            border-bottom: 3px double #FDE047;
+            line-height: 1.4;
+        }
+        .commission-box h4 {
+            font-size: 1.12rem;
+            font-weight: 800;
+            color: var(--wine-deep);
+            margin: 14px 0 8px;
+            padding-left: 10px;
+            border-left: 4px solid var(--gold);
+        }
+        .commission-box p {
+            font-size: 1.12rem;
+            font-weight: 500;
+            line-height: 1.9;
+            color: #2d1a1e;
+            margin-bottom: 10px;
+        }
+        .commission-box ol {
+            padding-left: 24px;
+            margin: 6px 0 10px;
+        }
+        .commission-box li {
+            font-size: 1.1rem;
+            font-weight: 500;
+            line-height: 1.85;
+            margin-bottom: 5px;
+            color: #2d1a1e;
+        }
+        .commission-box strong { color: var(--wine-deep); font-weight: 800; }
+
+        /* ----- FOLK SONG BOX (लोकगीत) ----- */
+        .folk-song-box {
+            background: linear-gradient(135deg, #FFF1F2, #FDF2F8, #FEF9C3);
+            border-radius: 20px;
+            padding: 30px 28px 26px;
+            margin: 24px 0;
+            border: 3px solid #FECDD3;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(136, 19, 55, 0.15);
+            text-align: center;
+        }
+        .folk-song-box::before {
+            content: "♪";
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, #881337, #CA8A04);
+            color: #fff;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            font-weight: 800;
+            box-shadow: 0 6px 18px rgba(136, 19, 55, 0.35);
+            font-family: Georgia, serif;
+        }
+        .folk-song-box .song-title {
+            display: inline-block;
+            background: linear-gradient(90deg, #881337, #CA8A04);
+            color: #fff;
+            font-weight: 800;
+            font-size: 1rem;
+            padding: 4px 24px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            margin-top: 10px;
+            letter-spacing: 0.5px;
+        }
+        .folk-song-box .song-verse {
+            font-size: 1.22rem;
+            font-weight: 600;
+            line-height: 2.15;
+            color: #5b1024;
+            font-style: italic;
+            margin: 0 0 8px 0;
+            padding: 2px 0;
+        }
+        .folk-song-box .verse-break {
+            height: 16px;
+            position: relative;
+        }
+        .folk-song-box .verse-break::after {
+            content: "❋ ❋ ❋";
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            color: var(--gold);
+            font-size: 0.9rem;
+            letter-spacing: 6px;
+        }
+        .folk-song-box .song-note {
+            margin-top: 18px;
+            padding-top: 16px;
+            border-top: 2px dashed #FECDD3;
+            font-size: 1.05rem;
+            font-weight: 500;
+            color: var(--soft);
+            font-style: italic;
+        }
+
+        /* ----- SCROLL UP BUTTON ----- */
+        #scrollUpBtn {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            background: linear-gradient(135deg, #4C0519, #881337);
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            box-shadow: 0 6px 24px rgba(136, 19, 55, 0.50);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            font-weight: 800;
+        }
+        #scrollUpBtn.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        #scrollUpBtn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 8px 30px rgba(202, 138, 4, 0.6);
+        }
+
+        /* ----- FOOTER ----- */
+        .footer-copy {
+            margin-top: 40px;
+            padding: 22px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #4C0519 0%, #881337 35%, #CA8A04 65%, #0F766E 100%);
+            color: #ffffff;
+            text-align: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 28px;
+            font-weight: 700;
+            font-size: 0.98rem;
+        }
+        .footer-copy i { color: #FEF08A; margin-right: 6px; }
+        .footer-copy .highlight { font-weight: 800; color: #FEF08A; }
+
+        hr {
+            border: none;
+            border-top: 3px dotted #FECDD3;
+            margin: 28px 0 10px;
+        }
+
+        .tip-box {
+            background: linear-gradient(135deg, #4C0519 0%, #881337 100%);
+            color: #ffffff;
+            border-radius: 14px;
+            padding: 16px 22px;
+            margin: 12px 0;
+            font-weight: 500;
+            font-size: 1.1rem;
+            box-shadow: 0 6px 20px rgba(76, 5, 25, 0.30);
+        }
+        .tip-box i { margin-right: 8px; color: #FEF08A; }
+        .tip-box strong { color: #FEF08A; }
+
+        /* ----- RESPONSIVE ----- */
+        @media (max-width: 600px) {
+            .container { padding: 16px 12px 24px; border-radius: 20px; }
+            .main-header h1 { font-size: 1.5rem; }
+            .section-head { font-size: 1.35rem; padding: 10px 16px; }
+            .sub-head { font-size: 1.15rem; }
+            .qa-block .a { padding-left: 12px; }
+            .qa-block .q { font-size: 1.05rem; flex-wrap: wrap; }
+            .credit-bar {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+                font-size: 0.9rem;
+                padding: 10px 16px;
+            }
+            .glossary-grid { grid-template-columns: 1fr; }
+            #scrollUpBtn {
+                width: 50px; height: 50px; font-size: 1.3rem;
+                bottom: 18px; right: 18px;
+            }
+            .toc-section { padding: 14px 16px; }
+            .content-box { padding: 14px 16px; }
+            .content-box p,
+            .content-box ul,
+            .content-box ol,
+            .content-box li { font-size: 1.02rem; }
+            .qa-block .a { font-size: 1.02rem; }
+            table { font-size: 0.9rem; }
+            th, td { font-size: 0.9rem; padding: 6px 8px; }
+            .glossary-item strong { font-size: 1.05rem; }
+            .glossary-item p { font-size: 0.98rem; }
+            .activity-box p,
+            .activity-box li { font-size: 1.02rem; }
+            .mnemonic-card p,
+            .mnemonic-card li { font-size: 1.0rem; }
+            .mermaid-step { font-size: 0.8rem; padding: 4px 12px; min-width: 100px; }
+            .toc-grid a { font-size: 15px; }
+            .commission-box { padding: 20px 16px; }
+            .commission-box p, .commission-box li { font-size: 1.02rem; }
+            .folk-song-box { padding: 26px 16px 20px; }
+            .folk-song-box .song-verse { font-size: 1.05rem; }
+            .identity-table .identity-head { font-size: 1rem; padding: 12px 14px; }
+        }
+        @media (min-width: 768px) {
+            .container { padding: 36px 46px 50px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===== HEADER ===== -->
+        <div class="main-header">
+            <div>
+                <h1>
+                    <i class="fas fa-fingerprint"></i>
+                    एकाइ ७, पाठ ३: जाति, जनजाति र पहिचान
+                </h1>
+                <div class="subtitle">
+                    कक्षा ११ · सामाजिक अध्ययन तथा जीवनोपयोगी शिक्षा
+                    <span class="badge-class"><i class="fas fa-check-circle"></i> परीक्षा विशेष क्याप्सुल</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== CREDIT BAR ===== -->
+        <div class="credit-bar">
+            <span>
+                <i class="fas fa-user-edit"></i>
+                <span class="name">Prepared by: Narayan Sir</span>
+            </span>
+            <span>
+                <i class="fas fa-envelope"></i>
+                <span class="email">nregmi511@gmail.com</span>
+            </span>
+            <span>
+                <i class="fas fa-copyright"></i>
+                कक्षा ११ – एकाइ ७, पाठ ३
+            </span>
+        </div>
+
+        <!-- ===== TABLE OF CONTENTS ===== -->
+        <div class="toc-section" id="toc">
+            <h3><i class="fas fa-list-ul"></i> विषयसूची</h3>
+            <div class="toc-grid">
+                <a href="#section1"><i class="fas fa-chevron-right"></i> पारिभाषिक शब्दावली</a>
+                <a href="#section2"><i class="fas fa-chevron-right"></i> विस्तृत प्राज्ञिक नोट</a>
+                <a href="#section3"><i class="fas fa-chevron-right"></i> क्रियाकलाप समाधान</a>
+                <a href="#section4"><i class="fas fa-chevron-right"></i> अभ्यास तथा परियोजना</a>
+                <a href="#section5"><i class="fas fa-chevron-right"></i> परीक्षा उपयोगी Q&amp;A</a>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== १. पारिभाषिक शब्दावली ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section1">
+            <i class="fas fa-book-open"></i>
+            १. विषयगत पारिभाषिक शब्दावली
+            <span class="mark-badge blue">Glossary</span>
+        </div>
+
+        <div class="glossary-grid">
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#881337; margin-right:4px;"></i> जाति (Race/Ethnicity)</strong>
+                <p>मानवको शारीरिक बनावट, आकारप्रकार, अनुहारको टोली र जैविक विशेषताका आधारमा विभाजन गरिएको मानिसहरूको समूह (जस्तै: मङ्गोल, आर्य, नेग्रोइड)।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#881337; margin-right:4px;"></i> जनजाति (Janajati/Indigenous Nationalities)</strong>
+                <p>आफ्नै मौलिक भाषा, धर्म, संस्कृति, परम्परा, इतिहास र निश्चित परम्परागत भौगोलिक क्षेत्र वा बासस्थान भएका सांस्कृतिक समुदाय।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#881337; margin-right:4px;"></i> आदिवासी जनजाति (Adivasi Janajati)</strong>
+                <p>ऐतिहासिक कालदेखि नै कुनै निश्चित भूभागमा निरन्तर बसोबास गर्दै आएका, आफ्नै मौलिक सांस्कृतिक पहिचान भएका र राज्यको प्रभुत्वशाली वर्गभन्दा सामाजिक-आर्थिक रूपमा पछाडि परेका भूमिपुत्र समुदाय।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#881337; margin-right:4px;"></i> पहिचान (Identity)</strong>
+                <p>कुनै व्यक्ति, समूह वा समुदायलाई समाजमा अन्यभन्दा अलग वा विशिष्ट रूपमा चिनाउने व्यक्तिगत, सामाजिक, सांस्कृतिक, धार्मिक, भौगोलिक वा राजनीतिक विशेषता वा आत्मबोध।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#881337; margin-right:4px;"></i> एकल पहिचान (Single Identity)</strong>
+                <p>कुनै व्यक्ति वा समूहलाई केवल एउटै मात्र विशिष्ट आधार (जस्तै: लिङ्ग, जात, धर्म वा क्षेत्र) का आधारमा सीमित गरेर चिनाउने अवधारणा।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#881337; margin-right:4px;"></i> बहुपहिचान (Multiple Identities)</strong>
+                <p>एउटै व्यक्तिभित्र एकैसाथ विद्यमान रहने विविध पहिचानहरूको समग्रता (जस्तै: एउटै व्यक्ति नामले व्यक्तिगत, थरले जातीय, बसोबासले क्षेत्रीय, धर्मले धार्मिक र राष्ट्रियताले नेपाली हुनु)।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#881337; margin-right:4px;"></i> पहिचानको लचकता (Flexibility of Identity)</strong>
+                <p>समय, परिस्थिति, बसाइँसराइ, पेसागत परिवर्तन वा वातावरणीय अनुकूलनका कारण मानिसले आफ्नो पहिचानमा ल्याउने परिमार्जन वा रूपान्तरण।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#881337; margin-right:4px;"></i> बहुसांस्कृतिकता (Multiculturalism)</strong>
+                <p>एउटै राष्ट्र वा समाजभित्र विभिन्न जातीय, भाषिक, धार्मिक र सांस्कृतिक पहिचान भएका समुदायहरूको सहअस्तित्व र सम्मान कायम रहने अवस्था।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#881337; margin-right:4px;"></i> समानुपातिक समावेशीकरण (Proportional Inclusion)</strong>
+                <p>राज्यका सम्पूर्ण अङ्ग, निकाय र अवसरहरूमा पछाडि परेका जातीय, भाषिक र क्षेत्रीय समुदायलाई जनसङ्ख्याको अनुपातमा सहभागी गराउने संवैधानिक सिद्धान्त।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#881337; margin-right:4px;"></i> राष्ट्रिय पहिचान (National Identity)</strong>
+                <p>बहुजातीय, बहुभाषिक र बहुसांस्कृतिक विविधताका बाबजुद सम्पूर्ण नागरिकहरूलाई 'नेपाली' राष्ट्रियताको एउटै साझा सूत्रमा बाँध्ने सर्वोपरि पहिचान।</p>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== २. विस्तृत प्राज्ञिक नोट ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section2">
+            <i class="fas fa-book"></i>
+            २. विस्तृत प्राज्ञिक नोट
+            <span class="mark-badge gold">Detailed Notes</span>
+        </div>
+
+        <!-- २.१ जाति -->
+        <div class="sub-head">
+            <i class="fas fa-dna"></i>
+            २.१ जाति (Race/Ethnicity) को अवधारणा र वर्गीकरण
+        </div>
+
+        <div class="content-box amber-light">
+            <ul>
+                <li><strong>परिभाषा:</strong> बृहत् नेपाली शब्दकोशका अनुसार शारीरिक बनावट, आकारप्रकार, गुण र स्वभावका आधारमा छुट्याइने मानव समूहलाई जाति भनिन्छ।</li>
+                <li><strong>मङ्गोल (Mongol):</strong> चेप्टो नाक, थेप्चो अनुहार, साना र चिम्सा आँखा तथा कसिलो शारीरिक बनावट भएका समुदाय (जस्तै: तामाङ, गुरुङ, मगर, राई, लिम्बू, शेर्पा आदि)।</li>
+                <li><strong>आर्य (Aryan):</strong> उँचो कद, नाक चुच्चो परेको, ठुलो निधार र कोरा अनुहार भएका समुदाय (जस्तै: ब्राह्मण, क्षेत्री, ठकुरी, सन्यासी तथा आर्य मूलका दलितहरू)।</li>
+            </ul>
+        </div>
+
+        <!-- २.२ जनजाति -->
+        <div class="sub-head">
+            <i class="fas fa-people-roof"></i>
+            २.२ जनजाति (Janajati) को अवधारणा र नेपालमा यसको स्थिति
+        </div>
+
+        <div class="content-box teal-light">
+            <ul>
+                <li><strong>परिभाषा:</strong> आफ्नै धर्म, भाषा, संस्कृति, परम्परा र लिखित वा अलिखित इतिहास भई निश्चित भौगोलिक क्षेत्रमा परम्परागत रूपमा बसोबास गर्दै आएका समुदायलाई जनजाति भनिन्छ।</li>
+            </ul>
+            <p><strong>नेपालका प्रमुख जनजाति र तिनको परम्परागत भौगोलिक क्षेत्र:</strong></p>
+            <ul>
+                <li><strong>काठमाडौँ उपत्यका र वरपरका पहाड:</strong> तामाङ, नेवार।</li>
+                <li><strong>मध्य पहाडी क्षेत्र:</strong> गुरुङ, मगर।</li>
+                <li><strong>पूर्वी पहाडी क्षेत्र:</strong> राई, लिम्बू।</li>
+                <li><strong>पूर्वी हिमाली क्षेत्र:</strong> शेर्पा।</li>
+                <li><strong>पश्चिम तराई क्षेत्र:</strong> थारु, बोटा, राजी।</li>
+            </ul>
+            <p><strong>आधुनिक परिवर्तन:</strong> आधुनिक यातायात, शिक्षा, सहरीकरण र पेसागत विकासका कारण आज नेपालका सम्पूर्ण जनजातिहरू देशका सबै भाग र सहरहरूमा फैलिएर बसोबास गर्दछन्।</p>
+        </div>
+
+        <!-- २.३ पहिचान -->
+        <div class="sub-head">
+            <i class="fas fa-fingerprint"></i>
+            २.३ पहिचान (Identity) का आयामहरू
+        </div>
+
+        <div class="content-box blue-light">
+            <ul>
+                <li><strong>व्यक्तिगत र सामाजिक पहिचान:</strong> हरेक व्यक्ति समाजमा आफ्नो पहिचान खोजिरहेको हुन्छ।</li>
+                <li><strong>एकल बनाम बहुपहिचान:</strong> मानिसको पहिचान एउटै मात्र हुँदैन। उदाहरणका लागि: "सुमन" नाम गरेको व्यक्ति नामले <em>व्यक्तिगत</em>, थर 'यादव' ले <em>जातीय</em>, मधेश प्रदेशमा बस्ने भएकाले <em>क्षेत्रीय</em>, हिन्दु धर्म मान्ने भएकाले <em>धार्मिक</em> र समग्रमा <em>नेपाली</em> राष्ट्रिय पहिचान बोक्दछ।</li>
+                <li><strong>पहिचानको लचकता:</strong> बसाइँसराइ, कामको खोजी वा अन्य सामाजिक कारणले मानिसले आफ्नो पहिचान फेर्न, अनुकूलन गर्न वा नयाँ पहिचान कायम गर्न सक्छ।</li>
+            </ul>
+        </div>
+
+        <div class="mnemonic-card">
+            <div class="mn-title"><i class="fas fa-lightbulb"></i> घोक्ने सुत्र — पहिचानका ५ आयामहरू</div>
+            <div class="mn-code">व्य – जा – धा – क्षे – रा</div>
+            <ul>
+                <li><strong>व्य (व्यक्तिगत):</strong> नाम र परिचय</li>
+                <li><strong>जा (जातीय):</strong> थर र समुदाय</li>
+                <li><strong>धा (धार्मिक):</strong> हिन्दु/बौद्ध/इस्लाम आदि</li>
+                <li><strong>क्षे (क्षेत्रीय):</strong> प्रदेश र बसोबास</li>
+                <li><strong>रा (राष्ट्रिय):</strong> नेपाली नागरिकता</li>
+            </ul>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ३. क्रियाकलाप समाधान ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section3">
+            <i class="fas fa-pen-to-square"></i>
+            ३. क्रियाकलापको पूर्ण समाधान
+            <span class="mark-badge green">Activities</span>
+        </div>
+
+        <!-- Activity 1 — Commission Report -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-landmark-columns"></i> क्रियाकलाप १ (पृष्ठ ११४): आदिवासी जनजाति आयोगको वेबसाइट वा अन्य माध्यमबाट सूचना सङ्कलन गरी प्रस्तुत गर्नुहोस्</p>
+        </div>
+
+        <div class="commission-box">
+            <div class="comm-title">आदिवासी जनजाति आयोग (National Identity / Tribal Commission) सम्बन्धी संक्षिप्त अध्ययन प्रतिवेदन</div>
+
+            <h4>संवैधानिक व्यवस्था</h4>
+            <p>नेपालको संविधानको <strong>धारा २६१</strong> मा संवैधानिक आयोगका रूपमा 'आदिवासी जनजाति आयोग' को व्यवस्था गरिएको छ।</p>
+
+            <h4>स्थापनाको उद्देश्य</h4>
+            <p>आदिवासी जनजातिको अधिकारको संरक्षण, प्रवर्द्धन, सशक्तीकरण र उनीहरूको इतिहास, भाषा, संस्कृति तथा परम्पराको जगेर्ना गर्नु।</p>
+
+            <h4>मुख्य कार्यहरू</h4>
+            <ol>
+                <li>आदिवासी जनजातिको सर्वाङ्गीण विकासका लागि नीति तथा कार्यक्रमको तर्जुमा गरी सरकारलाई सिफारिस गर्ने।</li>
+                <li>आदिवासी जनजातिको सूचीकृत वर्गीकरण पुनरावलोकन गर्ने।</li>
+                <li>आदिवासी जनजातिमाथि हुने सामाजिक, सांस्कृतिक वा कानुनी विभेदको अनुगमन र छानबिन गर्ने।</li>
+                <li>राज्यका संयन्त्रहरूमा सकारात्मक विभेद र समावेशीकरणको प्रभावकारी कार्यान्वयन भए/नभएको अनुगमन गर्ने।</li>
+            </ol>
+        </div>
+
+        <!-- Activity 2 — Identity Table -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-id-card"></i> क्रियाकलाप २ (पृष्ठ ११४): तपाईँ आफूलाई कसरी चिनाउनुहुन्छ, परिवारका सदस्यहरूसँग छलफल गरी आफ्नो एकल र बहुपहिचानको सूची तयार पार्नुहोस्</p>
+        </div>
+
+        <div class="identity-table">
+            <div class="identity-head"><i class="fas fa-user-tag"></i> मेरो एकल र बहुपहिचानको विश्लेषणात्मक तालिका</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width:22%;">पहिचानको प्रकार</th>
+                        <th style="width:26%;">पहिचानको आधार</th>
+                        <th>मेरो पहिचानको विवरण</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="identity-type">एकल पहिचान (Single Identity)</td>
+                        <td>जैविक/लैङ्गिक आधार</td>
+                        <td>पुरुष / महिला / अन्य (कुनै एक मात्र आधारमा चिनाउँदा)</td>
+                    </tr>
+                    <tr>
+                        <td class="identity-type" rowspan="5">बहुपहिचान (Multiple Identities)</td>
+                        <td>१. व्यक्तिगत पहिचान</td>
+                        <td>नाम: रोहन श्रेष्ठ (विद्यार्थी)</td>
+                    </tr>
+                    <tr>
+                        <td>२. जातीय/सांस्कृतिक पहिचान</td>
+                        <td>नेवार जनजाति (आफ्नै भाषा, गुठी र जात्रा परम्परा)</td>
+                    </tr>
+                    <tr>
+                        <td>३. धार्मिक पहिचान</td>
+                        <td>बौद्ध/हिन्दु धर्म संस्कृति</td>
+                    </tr>
+                    <tr>
+                        <td>४. भौगोलिक/क्षेत्रीय पहिचान</td>
+                        <td>बागमती प्रदेश, काठमाडौँ उपत्यकावासी</td>
+                    </tr>
+                    <tr>
+                        <td>५. राष्ट्रिय पहिचान</td>
+                        <td>सार्वभौम नेपाली नागरिक</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Activity 3 — Constitutional Provisions -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-scroll"></i> क्रियाकलाप ३ (पृष्ठ ११४): संविधानमा जनजाति र समावेशिताका सम्बन्धमा भएका व्यवस्था टिपोट गरी आफ्नो समुदायका व्यक्तिहरूसँग अन्तरक्रिया गर्नुहोस्</p>
+        </div>
+
+        <div class="content-box gold-light">
+            <p><strong>नेपालको संविधानमा जनजाति र समावेशिता सम्बन्धी प्रमुख संवैधानिक व्यवस्थाहरू:</strong></p>
+            <ol>
+                <li><strong>प्रस्तावना:</strong> बहुजातीय, बहुभाषिक, बहुधार्मिक, बहुसांस्कृतिक विशेषतायुक्त राष्ट्रिय एकता र समानुपातिक समावेशी सिद्धान्तको अङ्गीकार।</li>
+                <li><strong>धारा १८ (समानताको हक):</strong> सामाजिक वा सांस्कृतिक दृष्टिले पछाडि परेका आदिवासी, जनजाति, मधेसी, दलित आदि नागरिकको संरक्षण र विकासका लागि विशेष कानुनी व्यवस्था गर्न सकिने (सकारात्मक विभेद)।</li>
+                <li><strong>धारा ४२ (सामाजिक न्यायको हक):</strong> आर्थिक, सामाजिक वा शैक्षिक दृष्टिले पछाडि परेका आदिवासी जनजातिलाई समानुपातिक समावेशी सिद्धान्तका आधारमा राज्यका निकायमा सहभागी हुने हक।</li>
+                <li><strong>धारा ५६ र ५७ (सङ्घीयता र स्वायत्तता):</strong> सङ्घीय संरचनामार्फत स्थानीय तथा प्रादेशिक स्तरमा जनजातिहरूको स्वशासन र पहिचानको सम्मान।</li>
+                <li><strong>धारा २६१:</strong> आदिवासी जनजाति आयोगको संवैधानिक गठन।</li>
+            </ol>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ४. अभ्यास तथा परियोजना ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section4">
+            <i class="fas fa-list-check"></i>
+            ४. अभ्यास तथा परियोजना कार्यको पूर्ण समाधान
+            <span class="mark-badge purple">Exercises</span>
+        </div>
+
+        <!-- Exercise 1 -->
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">(१)</span><span>'नेपाल बहुजातीय, बहुभाषिक र बहुसांस्कृतिक मुलुक हो।' यस भनाइलाई पुष्टि गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>नेपाल एक सानो भौगोलिक भूभागमा विशाल सामाजिक र सांस्कृतिक विविधता बोकेको अद्वितीय राष्ट्र हो। नेपालको संविधानको धारा ३ ले नेपाललाई बहुजातीय, बहुभाषिक, बहुधार्मिक र बहुसांस्कृतिक विशेषतायुक्त राष्ट्रका रूपमा अङ्गीकार गरेको छ। यस भनाइलाई देहायका तथ्यहरूद्वारा पुष्टि गर्न सकिन्छ:</p>
+                <ol>
+                    <li><strong>बहुजातीय विविधता (Multi-ethnic Diversity):</strong> राष्ट्रिय जनगणना २०७८ अनुसार नेपालमा १४२ भन्दा बढी जातजातिहरू सहअस्तित्वका साथ बसोबास गर्दछन्। मङ्गोल र आर्य मूलका विविध जाति तथा ६० भन्दा बढी सूचीकृत आदिवासी जनजातिहरू यहाँका आभूषण हुन्।</li>
+                    <li><strong>बहुभाषिक विविधता (Multilingual Diversity):</strong> नेपालमा १२४ भन्दा बढी मातृभाषाहरू बोलिन्छन्। नेपाली भाषा राष्ट्रभाषा र सरकारी कानुनी भाषा भए तापनि मैथिली, भोजपुरी, थारु, तामाङ, नेवारी, गुरुङ, मगर, राई, लिम्बू आदि भाषाहरू यहाँका मौलिक पहिचान हुन्।</li>
+                    <li><strong>बहुसांस्कृतिक तथा धार्मिक विविधता (Multicultural & Religious Diversity):</strong> नेपालमा हिन्दु, बौद्ध, किराँत, इस्लाम, इसाई, बोन आदि धार्मिक सम्प्रदायहरू एकआपसमा धार्मिक सहिष्णुता र सद्भाव कायम गरी बस्छन्। दशैँ, तिहार, ल्होसार, छठ, ईद, क्रिसमस, साकेला, उधौली-उभौली जस्ता चाडपर्वहरू राष्ट्रिय गौरवका रूपमा मनाइन्छन्।</li>
+                </ol>
+                <p>निष्कर्षमा, नेपालको विविधता नै यसको सबल राष्ट्रिय शक्ति र सुन्दरता हो। यस विविधताभित्रको आपसी भ्रातृत्व, सहअस्तित्व र राष्ट्रिय एकता नै नेपाली हुनुको वास्तविक पहिचान हो।</p>
+            </div>
+        </div>
+
+        <!-- Exercise 2 -->
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">(२)</span><span>समाजमा जातीय र क्षेत्रीय विविधताका कारण प्राप्त हुने अवसरहरूको सूची तयार पार्नुहोस्।</span></div>
+            <div class="a">
+                <p>समाजमा विद्यमान जातीय र क्षेत्रीय विविधता समस्या वा चुनौती मात्र नभई राष्ट्र विकासका लागि अपार सम्भावना र अवसरको स्रोत हो। यसका प्रमुख अवसरहरू निम्न बमोजिम छन्:</p>
+                <ol>
+                    <li><strong>सांस्कृतिक पर्यटनको विकास:</strong> विविध जातजातिका मौलिक भेषभूषा, खानपान, नाचगान, चाडपर्व र जीवनशैलीले गर्दा आन्तरिक तथा बाह्य सांस्कृतिक पर्यटन (Cultural Tourism) को तीव्र विकास हुने अवसर।</li>
+                    <li><strong>पारम्परिक ज्ञान र सीपको हस्तान्तरण:</strong> फरक-फरक जाति र क्षेत्रसँग परम्परागत ज्ञान, औषधिजन्य वनस्पति, काष्ठकला, हस्तकला, धातु उद्योग र वातावरण अनुकूलनका अद्वितीय सीपहरू उपलब्ध हुनु।</li>
+                    <li><strong>अन्तरसांस्कृतिक सिकाइ र सहिष्णुता:</strong> विभिन्न संस्कृति र क्षेत्रका मानिसहरूसँग उठबस गर्दा बहुसांस्कृतिक दृष्टिकोण, फराकिलो सोच र अन्तर्राष्ट्रिय स्तरको समायोजन क्षमता अभिवृद्धि हुनु।</li>
+                    <li><strong>स्थानीय स्रोतसाधनको विविधतापूर्ण उपयोग:</strong> हिमाली क्षेत्रको जडीबुटी र पशुपालन, पहाडको फलफूल खेती र जलविद्युत्, तथा तराईको खाद्यान्न उत्पादन जस्ता क्षेत्रीय विविधताले मुलुकलाई आर्थिक रूपमा आत्मनिर्भर बनाउने अवसर।</li>
+                    <li><strong>समानुपातिक र समावेशी लोकतन्त्रको सुदृढीकरण:</strong> राज्यका निकायमा सबै वर्ग र क्षेत्रको प्रतिनिधित्व भई दिगो शान्ति र बलियो राष्ट्रिय एकता कायम हुने वातावरण निर्माण हुनु।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Project — Folk Song -->
+        <div class="sub-head">
+            <i class="fas fa-music"></i>
+            परियोजना कार्य: स्थानीय प्रचलित गीत/कथा/टुक्का सङ्कलन
+        </div>
+
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-clipboard-list"></i> विषय: आफ्ना समाज, क्षेत्र र परिवेशमा प्रचलित जातीय वा क्षेत्रीय अवस्था वा पहिचान झल्किने प्रचलित गीत, कथा वा टुक्का सङ्कलन गरी प्रस्तुत गर्नुहोस्।</p>
+            <p style="margin-top:8px;"><strong>नमुना प्रस्तुति:</strong> नेपालको पहाडी/पूर्वी क्षेत्रमा प्रचलित साकेला/उधौली-उभौली गीत र सांस्कृतिक पहिचान</p>
+        </div>
+
+        <div class="folk-song-box">
+            <div class="song-title">♪ सङ्कलित लोकगीत ♪</div>
+            <p class="song-verse">वातावरण साकेला थानमा, सोलोइनी चासोक थानमा...</p>
+            <p class="song-verse">सोलोइनी सिरुवा र साकेला नाच,</p>
+            <p class="song-verse">उधौली र उभौली मानौँ है माझ...</p>
+            <div class="verse-break"></div>
+            <p class="song-note">
+                <strong>सांस्कृतिक व्याख्या:</strong> यो गीत/टुक्काले नेपालका राई, लिम्बू र किराँत समुदायको प्राकृतिक र कृषि चक्रसँग जोडिएको 'उभौली' (वैशाख पूर्णिमामा बाली लगाउने समय) र 'उधौली' (मङ्सिर पूर्णिमामा बाली भित्र्याउने समय) को सांस्कृतिक पहिचानलाई झल्काउँछ। यसले नेपालको बहुसांस्कृतिक पहिचान र प्रकृतिसँगको मानव सम्बन्धलाई उजागर गर्दछ।
+            </p>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ५. परीक्षा उपयोगी Q&A ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section5">
+            <i class="fas fa-graduation-cap"></i>
+            ५. परीक्षा विशेष सम्भावित प्रश्नोत्तर
+            <span class="mark-badge pink">Practice Q&amp;A</span>
+        </div>
+
+        <!-- 1-mark -->
+        <div class="sub-head">
+            <i class="fas fa-circle-check"></i>
+            अति संक्षिप्त प्रश्नोत्तरहरू (१ अङ्क)
+        </div>
+
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">प्रश्न १:</span><span>जाति (Race) र जात (Caste) बिचको मुख्य भिन्नता के हो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> जाति जैविक तथा शारीरिक बनावट (जस्तै: मङ्गोल, आर्य) का आधारमा तय हुन्छ भने जात सामाजिक, धार्मिक तथा पेसागत विभाजन (जस्तै: ब्राह्मण, क्षेत्री, वैश्य, शूद्र) का आधारमा तय हुन्छ।</p></div>
+        </div>
+
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">प्रश्न २:</span><span>'पहिचानको लचकता' (Flexibility of Identity) भनेको के हो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> बसाइँसराइ, शिक्षा, पेसा वा सामाजिक परिवर्तनका कारण मानिसले आफ्नो परम्परागत पहिचानमा ल्याउने अनुकूलन वा परिमार्जनलाई पहिचानको लचकता भनिन्छ।</p></div>
+        </div>
+
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">प्रश्न ३:</span><span>नेपालको संविधान अनुसार नेपाल कस्तो मुलुक हो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> नेपालको संविधानको धारा ३ अनुसार नेपाल बहुजातीय, बहुभाषिक, बहुधार्मिक, बहुसांस्कृतिक विशेषतायुक्त र भौगोलिक विविधतामा आधारित स्वतन्त्र, सार्वभौमसत्तासम्पन्न मुलुक हो।</p></div>
+        </div>
+
+        <div class="qa-block color4">
+            <div class="q"><span class="qnum">प्रश्न ४:</span><span>एकल पहिचान र बहुपहिचानबिचको एक वाक्यमा फरक लेख्नुहोस्।</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> कुनै व्यक्तिलाई केवल एउटा सामाजिक वा जैविक गुणका आधारमा चिनाउनु एकल पहिचान हो भने उसका अनेकौँ सामाजिक, धार्मिक, भौगोलिक र पेसागत गुणहरूलाई एकसाथ स्वीकार्नु बहुपहिचान हो।</p></div>
+        </div>
+
+        <!-- 5-mark -->
+        <div class="sub-head">
+            <i class="fas fa-pen-nib"></i>
+            संक्षिप्त प्रश्नोत्तर (५ अङ्क)
+        </div>
+
+        <div class="qa-block color5">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>जनजाति (Janajati) का मुख्य ५ वटा विशेषताहरू उल्लेख गर्दै नेपालमा यिनीहरूको महत्त्व स्पष्ट पार्नुहोस्।</span></div>
+            <div class="a">
+                <p><strong>जनजातिका ५ मुख्य विशेषताहरू:</strong></p>
+                <ol>
+                    <li>आफ्नै मौलिक मातृभाषा र मौखिक वा लिखित साहित्य हुनु।</li>
+                    <li>आफ्नै परम्परागत धर्म, संस्कृति, चाडपर्व र रीतिरिवाज हुनु।</li>
+                    <li>ऐतिहासिक रूपमा निश्चित भौगोलिक भूभाग वा क्षेत्रमा बसोबासको परम्परा हुनु।</li>
+                    <li>आफ्नै परम्परागत सामाजिक संरचना, गुठी वा मुखिया प्रणाली हुनु।</li>
+                    <li>राज्यको प्रभुत्वशाली वर्गभन्दा सामाजिक र आर्थिक रूपमा पछाडि परेको ऐतिहासिक पृष्ठभूमि हुनु।</li>
+                </ol>
+                <p><strong>नेपालमा जनजातिको महत्त्व:</strong></p>
+                <p>नेपालका जनजातिहरू केवल जनसङ्ख्याका अङ्क मात्र नभई नेपालको मौलिक पहिचान, लोकसंस्कृति, परम्परागत सीप र वातावरणीय ज्ञानका सङ्वाहक हुन्। उनीहरूको भाषा, कला र संस्कृतिले नेपाललाई विश्वमाझ अद्वितीय बहुसांस्कृतिक राष्ट्रका रूपमा चिनाएको छ।</p>
+            </div>
+        </div>
+
+        <!-- 8-mark -->
+        <div class="sub-head">
+            <i class="fas fa-trophy"></i>
+            लामो उत्तरात्मक प्रश्न (८ अङ्क — NEB ४-चरण ढाँचा)
+        </div>
+
+        <div class="qa-block color8">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>"सबल र समावेशी राष्ट्रिय एकता निर्माणका लागि जातीय तथा क्षेत्रीय बहुपहिचानको सम्मान अपरिहार्य हुन्छ।" — यस भनाइलाई नेपालको वर्तमान संवैधानिक र सामाजिक परिवेशसँग जोडेर विश्लेषणात्मक विवेचना गर्नुहोस्।</span></div>
+            <div class="a">
+
+                <p><span class="step-title">१. परिचय (Introduction):</span></p>
+                <p>मानव समाजमा हरेक व्यक्तिको पहिचान बहुआयामिक हुन्छ। व्यक्ति केवल एउटा जात, धर्म वा लिङ्गमा मात्र सीमित नभई उम्मेदवार, नागरिक, पेसाकर्मी र भौगोलिक बासिन्दाका रूपमा बहुपहिचान बोकेको हुन्छ। नेपाल जस्तो बहुजातीय, बहुभाषिक र बहुसांस्कृतिक देशमा राज्यले सबै नागरिक र समुदायको बहुपहिचानलाई आत्मसात् गरी समानुपातिक समावेशीकरणको नीति अपनाउनु नै समावेशी राष्ट्रिय एकताको मूल आधार हो।</p>
+
+                <p><span class="step-title">२. मुख्य विश्लेषण तथा तर्क (Core Analysis & Arguments):</span></p>
+                <p>जातीय तथा क्षेत्रीय बहुपहिचानको सम्मानले राष्ट्रिय एकतालाई मजबुत बनाउन देहाय अनुसार योगदान पुर्‍याउँछ:</p>
+
+                <div class="content-box pink-light" style="margin:10px 0;">
+                    <p><strong>विभेद र द्वन्द्वको अन्त्य:</strong></p>
+                    <p>विगतमा केन्द्रीकृत र एकात्मक राज्यसत्ताले एउटै मात्र भाषा वा संस्कृतिलाई प्राथमिकता दिँदा सामाजिक विभेद र असन्तोष जन्मिएको थियो। बहुपहिचानको स्वीकार्यताले जातीय वा क्षेत्रीय असन्तोष र विखण्डनको खतरालाई पूर्ण रूपमा अन्त्य गर्छ।</p>
+                </div>
+
+                <div class="content-box teal-light" style="margin:10px 0;">
+                    <p><strong>स्वाभिमान र अपनत्वमा वृद्धि:</strong></p>
+                    <p>जब राज्यका निकाय, शिक्षा, कानुन र सार्वजनिक सेवामा हरेक जनजातिको मातृभाषा, पोसाक र संस्कृतिको सम्मान हुन्छ, तब नागरिकमा राष्ट्रप्रति साँचो भक्ति र अपनत्वको भावना जागृत हुन्छ।</p>
+                </div>
+
+                <div class="content-box gold-light" style="margin:10px 0;">
+                    <p><strong>संवैधानिक समावेशीकरणको कार्यान्वयन:</strong></p>
+                    <p>नेपालको संविधान २०७२ ले धर्मनिरपेक्षता, समानुपातिक समावेशीकरण, र सङ्घीय शासन प्रणालीमार्फत स्थानीय तथा प्रादेशिक पहिचानलाई संवैधानिक रूपमा सुनिश्चित गरेको छ।</p>
+                </div>
+
+                <div class="content-box blue-light" style="margin:10px 0;">
+                    <p><strong>सांस्कृतिक समृद्धिको प्रवर्द्धन:</strong></p>
+                    <p>विविधतालाई बोझ मान्नुको साटो राष्ट्रको सम्पत्ति मान्दा पर्यटन प्रवर्द्धन, मौलिक सीपको संरक्षण र विविधताभित्रको एकता सुदृढ हुन्छ।</p>
+                </div>
+
+                <p><span class="step-title">३. व्यावहारिक र सामाजिक उदाहरण (Practical Example):</span></p>
+                <p>नेपालमा सङ्घीयता लागू भएसँगै मधेश प्रदेशमा मैथिली र भोजपुरी, बागमती प्रदेशमा नेवारी र तामाङ, र गण्डकी प्रदेशमा गुरुङ र मगर भाषा तथा संस्कृतिको संरक्षणमा प्रादेशिक सरकारहरूले विशेष कदम चालेका छन्। लोकसेवा आयोग र अन्य राज्यका अङ्गमार्फत ४५% आरक्षणमा आदिवासी जनजाति, मधेसी, थारु र मुस्लिम समुदायलाई समावेश गरी राज्यको मूलधारमा ल्याउने प्रयास गरिएको छ, जसले राष्ट्रिय एकतालाई अझ कसिलो बनाएको छ।</p>
+
+                <p><span class="step-title">४. निष्कर्ष (Conclusion):</span></p>
+                <p>निष्कर्षमा, बहुपहिचानको सम्बोधन गर्नु राष्ट्र विखण्डन गर्नु होइन, बल्कि सिङ्गो राष्ट्रलाई 'सयौँ थुँगा फूलका हामी एउटै माला नेपाली' को भावनामा गास्नु हो। तसर्थ, जातीय, भाषिक र क्षेत्रीय विविधताको कदर गर्दै राज्यका हरेक तहमा समानुपातिक प्रतिनिधित्व र सामाजिक न्याय सुनिश्चित गर्नु नै २१औँ शताब्दीको समृद्ध र शान्त नेपाल निर्माणको निर्विकल्प मार्ग हो।</p>
+
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <i class="fas fa-lightbulb"></i>
+            <strong>परीक्षा सुझाव:</strong> १ अङ्कमा सिधा १–२ वाक्य (धारा/नाम सहित), ५ अङ्कमा परिचय + ५ विशेषता + महत्त्व, र ८ अङ्कमा ४-चरण ढाँचा (परिचय → ४ विश्लेषण बुँदा → प्रादेशिक उदाहरण → निष्कर्ष) अनिवार्य पालना गर्नुहोस्। धारा ३, १८, ४२, ५६-५७ र २६१; १४२+ जातजाति; १२४+ भाषा; र ६०+ सूचीकृत आदिवासी जनजातिका सही तथ्याङ्कले अङ्क बढाउँछ।
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <div class="footer-copy">
+            <span><i class="fas fa-book"></i> कक्षा ११ · एकाइ ७ · पाठ ३ — जाति, जनजाति र पहिचान</span>
+            <span class="highlight"><i class="fas fa-user-edit"></i> Prepared by: Narayan Sir</span>
+            <span><i class="fas fa-envelope"></i> nregmi511@gmail.com</span>
+        </div>
+
+    </div>
+
+    <button id="scrollUpBtn" aria-label="माथि जानुहोस्">↑</button>
+
+    <script>
+        const scrollUpBtn = document.getElementById('scrollUpBtn');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 420) scrollUpBtn.classList.add('visible');
+            else scrollUpBtn.classList.remove('visible');
+        });
+        scrollUpBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>
