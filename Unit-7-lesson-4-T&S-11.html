@@ -1,0 +1,1282 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>एकाइ ७, पाठ ४ – वर्ग र नेपालमा वर्ग विभाजन (कक्षा ११)</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --magenta: #C026D3;
+            --magenta-deep: #86198F;
+            --magenta-light: #FAE8FF;
+
+            --tangerine: #EA580C;
+            --tangerine-deep: #9A3412;
+            --tangerine-light: #FFF7ED;
+
+            --sunbeam: #EAB308;
+            --sunbeam-deep: #854D0E;
+            --sunbeam-light: #FEF9C3;
+
+            --marine: #0E7490;
+            --marine-deep: #155E75;
+            --marine-light: #ECFEFF;
+
+            --emerald: #10B981;
+            --emerald-deep: #047857;
+            --emerald-light: #ECFDF5;
+
+            --rose: #BE185D;
+            --rose-deep: #831843;
+            --rose-light: #FDF2F8;
+
+            --ink: #1a0f14;
+            --soft: #57534E;
+            --paper: #ffffff;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background:
+                radial-gradient(1200px 600px at 5% 0%, #FEF9C3 0%, transparent 55%),
+                radial-gradient(1100px 550px at 95% 3%, #FCE7F3 0%, transparent 55%),
+                radial-gradient(1200px 700px at 50% 100%, #D1FAE5 0%, transparent 55%),
+                linear-gradient(180deg, #FFFBEB 0%, #FDF2F8 50%, #ECFDF5 100%);
+            color: var(--ink);
+            padding: 16px 12px 30px;
+            line-height: 2;
+            scroll-behavior: smooth;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 32px;
+            box-shadow: 0 20px 60px rgba(192, 38, 211, 0.18);
+            padding: 28px 22px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        .container::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #C026D3 0%, #EA580C 25%, #EAB308 50%, #10B981 75%, #0E7490 100%);
+        }
+
+        /* ----- HEADER ----- */
+        .main-header {
+            border-bottom: 4px solid #FAE8FF;
+            padding-bottom: 16px;
+            margin-bottom: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .main-header h1 {
+            font-size: 2rem;
+            font-weight: 900;
+            line-height: 1.25;
+            background: linear-gradient(90deg, #86198F 0%, #C026D3 30%, #EA580C 60%, #EAB308 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: #C026D3;
+        }
+        .main-header h1 i {
+            -webkit-text-fill-color: #EA580C;
+            color: #EA580C;
+            margin-right: 10px;
+        }
+        .main-header .subtitle {
+            font-size: 1.16rem;
+            color: var(--soft);
+            font-weight: 600;
+            margin-top: 4px;
+        }
+        .badge-class {
+            background: linear-gradient(90deg, #C026D3, #EA580C);
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: 800;
+            padding: 4px 18px;
+            border-radius: 40px;
+            letter-spacing: 0.5px;
+            display: inline-block;
+            margin-left: 6px;
+            box-shadow: 0 3px 12px rgba(234, 88, 12, 0.40);
+        }
+
+        .credit-bar {
+            background: linear-gradient(90deg, #FAE8FF, #FEF9C3, #ECFDF5);
+            border-radius: 60px;
+            padding: 14px 28px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px 20px;
+            margin: 6px 0 24px;
+            border: 2px solid #FAE8FF;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .credit-bar .name { color: var(--magenta-deep); font-weight: 800; font-size: 1.15rem; }
+        .credit-bar .email { color: var(--marine-deep); font-weight: 700; }
+        .credit-bar i { color: var(--magenta); margin-right: 6px; }
+
+        /* ----- TABLE OF CONTENTS ----- */
+        .toc-section {
+            background: linear-gradient(135deg, #86198F 0%, #C026D3 40%, #EA580C 100%);
+            border-radius: 20px;
+            padding: 18px 24px;
+            margin: 6px 0 28px;
+            box-shadow: 0 8px 24px rgba(192, 38, 211, 0.30);
+        }
+        .toc-section h3 {
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.36rem;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .toc-section h3 i { color: #FEF08A; font-size: 1.3rem; }
+        .toc-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 4px 16px;
+        }
+        .toc-grid a {
+            color: #FAE8FF;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16.5px;
+            padding: 4px 0 4px 6px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .toc-grid a:hover {
+            color: #FEF08A;
+            border-bottom-color: #FEF08A;
+            transform: translateX(4px);
+        }
+        .toc-grid a i { color: #FEF08A; font-size: 0.6rem; min-width: 14px; }
+
+        @media (max-width: 700px) {
+            .toc-grid { grid-template-columns: 1fr 1fr; }
+            .toc-grid a { font-size: 15px; }
+        }
+        @media (max-width: 480px) {
+            .toc-grid { grid-template-columns: 1fr; }
+            .toc-grid a { font-size: 14px; }
+        }
+
+        /* ----- SECTION HEADERS (rotating electric gradients) ----- */
+        .section-head {
+            font-size: 1.7rem;
+            font-weight: 900;
+            color: #ffffff;
+            background: linear-gradient(135deg, #86198F 0%, #C026D3 50%, #DB2777 100%);
+            margin: 42px 0 16px;
+            padding: 12px 22px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            scroll-margin-top: 80px;
+            box-shadow: 0 6px 20px rgba(192, 38, 211, 0.32);
+        }
+        .section-head:nth-of-type(2n) {
+            background: linear-gradient(135deg, #9A3412 0%, #EA580C 50%, #EAB308 100%);
+            box-shadow: 0 6px 20px rgba(234, 88, 12, 0.32);
+        }
+        .section-head:nth-of-type(3n) {
+            background: linear-gradient(135deg, #047857 0%, #10B981 50%, #0E7490 100%);
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.32);
+        }
+        .section-head:nth-of-type(5n) {
+            background: linear-gradient(135deg, #831843 0%, #BE185D 50%, #C026D3 100%);
+            box-shadow: 0 6px 20px rgba(190, 24, 93, 0.32);
+        }
+        .section-head i { font-size: 1.5rem; color: #FEF08A; }
+        .section-head .mark-badge {
+            color: var(--magenta-deep);
+            font-size: 0.7rem;
+            font-weight: 800;
+            padding: 3px 14px;
+            border-radius: 40px;
+            margin-left: 4px;
+            background: #ffffff;
+        }
+        .section-head .mark-badge.gold { background: #FEF08A; color: #854D0E; }
+        .section-head .mark-badge.green { background: #A7F3D0; color: #064E3B; }
+        .section-head .mark-badge.purple { background: #E9D5FF; color: #581C87; }
+        .section-head .mark-badge.blue { background: #BAE6FD; color: #0C4A6E; }
+        .section-head .mark-badge.pink { background: #FBCFE8; color: #831843; }
+
+        .sub-head {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--magenta-deep);
+            margin: 28px 0 12px;
+            padding-left: 14px;
+            border-left: 6px solid var(--tangerine);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            scroll-margin-top: 80px;
+        }
+        .sub-head i { color: var(--tangerine); font-size: 1.1rem; }
+
+        .sub-head-sm {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--magenta-deep);
+            margin: 18px 0 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sub-head-sm i { color: var(--tangerine); }
+
+        /* ----- CONTENT BOXES ----- */
+        .content-box {
+            border-radius: 16px;
+            padding: 20px 26px;
+            margin: 14px 0 18px;
+            border-left: 6px solid var(--magenta);
+            font-weight: 500;
+            line-height: 2;
+        }
+        .content-box p,
+        .content-box ul,
+        .content-box ol,
+        .content-box li {
+            font-size: 1.19rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .content-box ul,
+        .content-box ol { padding-left: 28px; margin: 8px 0 8px; }
+        .content-box li { margin-bottom: 6px; }
+        .content-box strong { color: var(--magenta-deep); font-weight: 900; }
+
+        .content-box.brown-light   { border-left-color: var(--magenta);   background: #FAE8FF; }
+        .content-box.amber-light   { border-left-color: var(--tangerine); background: #FFF7ED; }
+        .content-box.blue-light    { border-left-color: var(--marine);    background: #ECFEFF; }
+        .content-box.green-light   { border-left-color: var(--emerald);   background: #ECFDF5; }
+        .content-box.purple-light  { border-left-color: #A855F7;          background: #FAF5FF; }
+        .content-box.teal-light    { border-left-color: var(--marine);    background: #ECFEFF; }
+        .content-box.pink-light    { border-left-color: var(--rose);      background: #FDF2F8; }
+        .content-box.gold-light    { border-left-color: var(--sunbeam);   background: #FEF9C3; }
+
+        /* ----- TABLES ----- */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 16px 0 14px;
+            border-radius: 14px;
+            border: 2px solid #FAE8FF;
+            box-shadow: 0 4px 16px rgba(192, 38, 211, 0.08);
+        }
+        table { width: 100%; border-collapse: collapse; font-size: 1.05rem; min-width: 320px; }
+        th, td {
+            padding: 12px 16px;
+            border: 1px solid #FAE8FF;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background: linear-gradient(135deg, #86198F 0%, #C026D3 100%);
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.08rem;
+        }
+        td { font-weight: 500; font-size: 1.05rem; }
+        tbody tr:nth-child(even) { background: #FAF5FF; }
+        tbody tr:hover { background: #FAE8FF; }
+        .table-caption {
+            background: linear-gradient(90deg, #FAE8FF, #FEF9C3);
+            padding: 10px 18px;
+            font-weight: 700;
+            font-size: 1.08rem;
+            color: var(--magenta-deep);
+            border-bottom: 2px solid #FAE8FF;
+        }
+
+        /* ----- Q&A BLOCKS ----- */
+        .qa-block {
+            border-radius: 16px;
+            padding: 18px 24px;
+            margin: 14px 0 18px;
+            border-left: 6px solid var(--magenta);
+        }
+        .qa-block.color1 { border-left-color: var(--magenta);   background: #FAE8FF; }
+        .qa-block.color2 { border-left-color: var(--tangerine); background: #FFF7ED; }
+        .qa-block.color3 { border-left-color: var(--emerald);   background: #ECFDF5; }
+        .qa-block.color4 { border-left-color: var(--sunbeam);   background: #FEF9C3; }
+        .qa-block.color5 { border-left-color: var(--marine);    background: #ECFEFF; }
+        .qa-block.color6 { border-left-color: var(--rose);      background: #FDF2F8; }
+        .qa-block.color7 { border-left-color: #A855F7;          background: #FAF5FF; }
+        .qa-block.color8 { border-left-color: #DB2777;          background: #FDF2F8; }
+
+        .qa-block .q {
+            font-weight: 900;
+            color: var(--magenta-deep);
+            display: flex;
+            gap: 10px;
+            align-items: baseline;
+            font-size: 1.22rem;
+        }
+        .qa-block .q .qnum {
+            color: var(--tangerine);
+            font-weight: 900;
+            min-width: 30px;
+        }
+        .qa-block .a {
+            margin-top: 6px;
+            padding-left: 46px;
+            color: #2d1a1e;
+            font-weight: 500;
+            font-size: 1.19rem;
+        }
+        .qa-block .a ul,
+        .qa-block .a ol { padding-left: 24px; margin: 6px 0 6px; }
+        .qa-block .a li { margin-bottom: 5px; font-weight: 500; }
+        .qa-block .a strong { color: var(--magenta-deep); font-weight: 900; }
+        .qa-block .a .step-title {
+            font-weight: 700;
+            color: var(--marine-deep);
+            font-size: 1.1rem;
+        }
+
+        /* ----- GLOSSARY GRID ----- */
+        .glossary-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin: 16px 0 8px;
+        }
+        .glossary-item {
+            background: #FEF9C3;
+            border-radius: 12px;
+            padding: 14px 18px;
+            border-left: 5px solid var(--magenta);
+            transition: transform .2s;
+        }
+        .glossary-item:nth-child(5n+1) { border-left-color: var(--magenta);   background: #FAE8FF; }
+        .glossary-item:nth-child(5n+2) { border-left-color: var(--tangerine); background: #FFF7ED; }
+        .glossary-item:nth-child(5n+3) { border-left-color: var(--emerald);   background: #ECFDF5; }
+        .glossary-item:nth-child(5n+4) { border-left-color: var(--sunbeam);   background: #FEF9C3; }
+        .glossary-item:nth-child(5n)   { border-left-color: var(--marine);    background: #ECFEFF; }
+        .glossary-item:hover { transform: translateY(-2px); }
+        .glossary-item strong {
+            color: var(--magenta-deep);
+            font-size: 1.15rem;
+            font-weight: 900;
+        }
+        .glossary-item p {
+            margin-top: 3px;
+            font-size: 1.125rem;
+            color: #2d1a1e;
+            font-weight: 500;
+        }
+
+        /* ----- FLOW CHART (CSS) ----- */
+        .mermaid-flow {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            margin: 16px 0;
+            padding: 18px 12px;
+            background: linear-gradient(135deg, #FAE8FF, #FEF9C3, #ECFDF5);
+            border-radius: 20px;
+            border: 2px dashed var(--tangerine);
+        }
+        .mermaid-step {
+            background: #ffffff;
+            padding: 8px 22px;
+            border-radius: 40px;
+            font-weight: 800;
+            font-size: 1rem;
+            color: var(--magenta-deep);
+            box-shadow: 0 3px 10px rgba(192, 38, 211, 0.15);
+            border: 2px solid var(--magenta);
+            text-align: center;
+            min-width: 160px;
+        }
+        .mermaid-step.root {
+            background: linear-gradient(135deg, #86198F, #C026D3);
+            color: #ffffff;
+            border-color: transparent;
+            box-shadow: 0 6px 18px rgba(192, 38, 211, 0.40);
+        }
+        .mermaid-step.rise    { border-color: var(--emerald); color: var(--emerald-deep); }
+        .mermaid-step.decline { border-color: var(--tangerine); color: var(--tangerine-deep); }
+        .mermaid-arrow {
+            font-size: 1.6rem;
+            color: var(--tangerine);
+            line-height: 1;
+            font-weight: 800;
+        }
+        @media (max-width: 600px) {
+            .mermaid-step { font-size: 0.85rem; padding: 6px 14px; min-width: 120px; }
+        }
+        @media (min-width: 768px) {
+            .mermaid-flow {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 4px 14px;
+            }
+        }
+
+        /* ----- MNEMONIC CARD ----- */
+        .mnemonic-card {
+            background: linear-gradient(135deg, #FEF9C3, #FEFCE8);
+            border-radius: 14px;
+            padding: 16px 22px;
+            border: 2px solid #FDE047;
+            border-left: 6px solid var(--sunbeam);
+            margin: 12px 0;
+            box-shadow: 0 4px 14px rgba(234, 179, 8, 0.12);
+        }
+        .mnemonic-card .mn-title {
+            font-weight: 900;
+            color: var(--sunbeam-deep);
+            font-size: 1.12rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+        .mnemonic-card .mn-title i { color: var(--sunbeam); }
+        .mnemonic-card .mn-code {
+            display: inline-block;
+            background: linear-gradient(90deg, #C026D3, #EA580C);
+            color: #ffffff;
+            font-weight: 900;
+            padding: 2px 14px;
+            border-radius: 30px;
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+        .mnemonic-card p,
+        .mnemonic-card li {
+            font-weight: 500;
+            font-size: 1.08rem;
+            margin-bottom: 4px;
+        }
+        .mnemonic-card ul { padding-left: 24px; }
+        .mnemonic-card strong { color: var(--magenta-deep); font-weight: 900; }
+
+        /* ----- ACTIVITY BOX ----- */
+        .activity-box {
+            background: linear-gradient(135deg, #ECFDF5, #ECFEFF);
+            border-radius: 16px;
+            padding: 18px 22px;
+            border: 2px solid #A7F3D0;
+            margin: 12px 0;
+            border-left: 6px solid var(--emerald);
+        }
+        .activity-box .act-title {
+            font-weight: 900;
+            color: var(--emerald-deep);
+            font-size: 1.1rem;
+        }
+        .activity-box p,
+        .activity-box li {
+            font-weight: 500;
+            font-size: 1.12rem;
+        }
+        .activity-box ul,
+        .activity-box ol { padding-left: 24px; }
+
+        /* ----- DIALOGUE BOX (संवाद) ----- */
+        .dialogue-box {
+            background: linear-gradient(135deg, #FFF7ED, #FAE8FF);
+            border-radius: 18px;
+            padding: 22px 26px;
+            margin: 18px 0;
+            border: 2px solid #FED7AA;
+            border-left: 8px solid var(--tangerine);
+            box-shadow: 0 8px 24px rgba(234, 88, 12, 0.10);
+        }
+        .dialogue-box .speaker {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(90deg, #EA580C, #C026D3);
+            color: #fff;
+            font-weight: 800;
+            font-size: 0.95rem;
+            padding: 4px 16px;
+            border-radius: 20px;
+            margin-bottom: 8px;
+            margin-top: 4px;
+            letter-spacing: 0.4px;
+        }
+        .dialogue-box .speaker i { color: #FEF08A; font-size: 0.9rem; }
+        .dialogue-box .line {
+            font-size: 1.15rem;
+            font-weight: 500;
+            line-height: 1.95;
+            color: #2d1a1e;
+            margin: 0 0 14px 0;
+            padding-left: 20px;
+            border-left: 3px dotted #FED7AA;
+        }
+
+        /* ----- PROJECT REPORT BOX ----- */
+        .project-report-box {
+            background: #FFFBF5;
+            border-radius: 18px;
+            padding: 26px 30px;
+            margin: 20px 0;
+            border: 2px solid #FEF08A;
+            border-top: 8px solid var(--sunbeam);
+            box-shadow: 0 8px 24px rgba(234, 179, 8, 0.12);
+            position: relative;
+        }
+        .project-report-box::before {
+            content: "📋";
+            position: absolute;
+            top: 14px;
+            right: 22px;
+            font-size: 1.8rem;
+            opacity: 0.5;
+        }
+        .project-report-box .proj-title {
+            font-size: 1.28rem;
+            font-weight: 900;
+            color: var(--sunbeam-deep);
+            text-align: center;
+            margin: 6px 0 14px;
+            padding-bottom: 12px;
+            border-bottom: 3px double #FEF08A;
+            line-height: 1.4;
+        }
+        .project-report-box .proj-section {
+            background: #fff;
+            border: 1px solid #FEF08A;
+            border-left: 5px solid var(--sunbeam);
+            border-radius: 0 10px 10px 0;
+            padding: 10px 16px;
+            margin: 10px 0;
+        }
+        .project-report-box .proj-section .proj-label {
+            display: inline-block;
+            background: linear-gradient(90deg, #EAB308, #EA580C);
+            color: #fff;
+            font-weight: 800;
+            font-size: 0.82rem;
+            padding: 2px 12px;
+            border-radius: 15px;
+            margin-bottom: 6px;
+            letter-spacing: 0.4px;
+        }
+        .project-report-box .proj-section p {
+            font-size: 1.1rem;
+            font-weight: 500;
+            line-height: 1.85;
+            color: #2d1a1e;
+            margin: 0;
+        }
+
+        /* ----- SCROLL UP BUTTON ----- */
+        #scrollUpBtn {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            background: linear-gradient(135deg, #86198F, #C026D3);
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            box-shadow: 0 6px 24px rgba(192, 38, 211, 0.50);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            font-weight: 800;
+        }
+        #scrollUpBtn.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        #scrollUpBtn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 8px 30px rgba(234, 88, 12, 0.6);
+        }
+
+        /* ----- FOOTER ----- */
+        .footer-copy {
+            margin-top: 40px;
+            padding: 22px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #86198F 0%, #C026D3 25%, #EA580C 50%, #EAB308 75%, #10B981 100%);
+            color: #ffffff;
+            text-align: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 28px;
+            font-weight: 700;
+            font-size: 0.98rem;
+        }
+        .footer-copy i { color: #FEF08A; margin-right: 6px; }
+        .footer-copy .highlight { font-weight: 800; color: #FEF08A; }
+
+        hr {
+            border: none;
+            border-top: 3px dotted #FAE8FF;
+            margin: 28px 0 10px;
+        }
+
+        .tip-box {
+            background: linear-gradient(135deg, #86198F 0%, #C026D3 100%);
+            color: #ffffff;
+            border-radius: 14px;
+            padding: 16px 22px;
+            margin: 12px 0;
+            font-weight: 500;
+            font-size: 1.1rem;
+            box-shadow: 0 6px 20px rgba(134, 25, 143, 0.30);
+        }
+        .tip-box i { margin-right: 8px; color: #FEF08A; }
+        .tip-box strong { color: #FEF08A; }
+
+        /* ----- RESPONSIVE ----- */
+        @media (max-width: 600px) {
+            .container { padding: 16px 12px 24px; border-radius: 20px; }
+            .main-header h1 { font-size: 1.5rem; }
+            .section-head { font-size: 1.35rem; padding: 10px 16px; }
+            .sub-head { font-size: 1.15rem; }
+            .qa-block .a { padding-left: 12px; }
+            .qa-block .q { font-size: 1.05rem; flex-wrap: wrap; }
+            .credit-bar {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+                font-size: 0.9rem;
+                padding: 10px 16px;
+            }
+            .glossary-grid { grid-template-columns: 1fr; }
+            #scrollUpBtn {
+                width: 50px; height: 50px; font-size: 1.3rem;
+                bottom: 18px; right: 18px;
+            }
+            .toc-section { padding: 14px 16px; }
+            .content-box { padding: 14px 16px; }
+            .content-box p,
+            .content-box ul,
+            .content-box ol,
+            .content-box li { font-size: 1.02rem; }
+            .qa-block .a { font-size: 1.02rem; }
+            table { font-size: 0.9rem; }
+            th, td { font-size: 0.9rem; padding: 6px 8px; }
+            .glossary-item strong { font-size: 1.05rem; }
+            .glossary-item p { font-size: 0.98rem; }
+            .activity-box p,
+            .activity-box li { font-size: 1.02rem; }
+            .mnemonic-card p,
+            .mnemonic-card li { font-size: 1.0rem; }
+            .mermaid-step { font-size: 0.8rem; padding: 4px 12px; min-width: 100px; }
+            .toc-grid a { font-size: 15px; }
+            .dialogue-box { padding: 18px 16px; }
+            .dialogue-box .line { font-size: 1.02rem; padding-left: 14px; }
+            .dialogue-box .speaker { font-size: 0.85rem; padding: 3px 12px; }
+            .project-report-box { padding: 20px 16px; }
+            .project-report-box .proj-title { font-size: 1.1rem; }
+            .project-report-box .proj-section p { font-size: 1.02rem; }
+        }
+        @media (min-width: 768px) {
+            .container { padding: 36px 46px 50px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===== HEADER ===== -->
+        <div class="main-header">
+            <div>
+                <h1>
+                    <i class="fas fa-layer-group"></i>
+                    एकाइ ७, पाठ ४: वर्ग र नेपालमा वर्ग विभाजन
+                </h1>
+                <div class="subtitle">
+                    कक्षा ११ · सामाजिक अध्ययन तथा जीवनोपयोगी शिक्षा
+                    <span class="badge-class"><i class="fas fa-check-circle"></i> परीक्षा विशेष क्याप्सुल</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== CREDIT BAR ===== -->
+        <div class="credit-bar">
+            <span>
+                <i class="fas fa-user-edit"></i>
+                <span class="name">Prepared by: Narayan Sir</span>
+            </span>
+            <span>
+                <i class="fas fa-envelope"></i>
+                <span class="email">nregmi511@gmail.com</span>
+            </span>
+            <span>
+                <i class="fas fa-copyright"></i>
+                कक्षा ११ – एकाइ ७, पाठ ४
+            </span>
+        </div>
+
+        <!-- ===== TABLE OF CONTENTS ===== -->
+        <div class="toc-section" id="toc">
+            <h3><i class="fas fa-list-ul"></i> विषयसूची</h3>
+            <div class="toc-grid">
+                <a href="#section1"><i class="fas fa-chevron-right"></i> पारिभाषिक शब्दावली</a>
+                <a href="#section2"><i class="fas fa-chevron-right"></i> विस्तृत प्राज्ञिक नोट</a>
+                <a href="#section3"><i class="fas fa-chevron-right"></i> क्रियाकलाप समाधान</a>
+                <a href="#section4"><i class="fas fa-chevron-right"></i> अभ्यास र परियोजना</a>
+                <a href="#section5"><i class="fas fa-chevron-right"></i> परीक्षा उपयोगी Q&amp;A</a>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== १. पारिभाषिक शब्दावली ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section1">
+            <i class="fas fa-book-open"></i>
+            १. विषयगत पारिभाषिक शब्दावली
+            <span class="mark-badge blue">Glossary</span>
+        </div>
+
+        <div class="glossary-grid">
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#C026D3; margin-right:4px;"></i> वर्ग (Social Class)</strong>
+                <p>आर्थिक स्थिति, आम्दानी, सम्पत्ति, उत्पादनका साधनमाथिको पहुँच, पेसा, र सामाजिक हैसियतका आधारमा समाजमा निर्माण हुने मानिसहरूको समान आर्थिक-सामाजिक तह वा समूह।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#C026D3; margin-right:4px;"></i> वर्ग विभाजन / वर्ग स्तरीकरण</strong>
+                <p>समाजमा मानिसहरूलाई उनीहरूको आर्थिक हैसियत, सम्पत्तिको स्वामित्व, र अवसरहरूको असमान वितरणका आधारमा उच्च, मध्यम र निम्न जस्ता विभिन्न तहहरूमा वर्गीकरण गर्ने प्रक्रिया।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#C026D3; margin-right:4px;"></i> उत्पादनका साधन (Means of Production)</strong>
+                <p>वस्तु तथा सेवा उत्पादन गर्न आवश्यक पर्ने जमिन, कलकारखाना, पुँजी, औजार, प्रविधि, र कच्चा पदार्थ जस्ता आर्थिक स्रोतहरू।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#C026D3; margin-right:4px;"></i> उच्च वर्ग (Upper Class)</strong>
+                <p>उत्पादनका साधन र पुँजीमाथि ठुलो स्वामित्व रहेको, उच्च आम्दानी, प्रशासनिक तथा राजनीतिक शक्ति र उच्च सामाजिक प्रतिष्ठा हासिल गरेको आर्थिक-सामाजिक माथिल्लो तह।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#C026D3; margin-right:4px;"></i> मध्यम वर्ग (Middle Class)</strong>
+                <p>बौद्धिक सीप, सेवासम्बन्धी पेसा, व्यापार, प्राविधिक ज्ञान, र मध्यम स्तरको आम्दानी भएका मानिसहरूको समूह, जसले समाजमा आर्थिक र सामाजिक स्थायित्व कायम गर्न मुख्य भूमिका खेल्छ।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#C026D3; margin-right:4px;"></i> निम्न/श्रमजीवी वर्ग</strong>
+                <p>आफ्नो दैनिक श्रम (शारीरिक वा सीपमूलक) बेचेर ज्याला वा ज्यालादारीमा जीवनयापन गर्ने, उत्पादनका साधनमा स्वामित्व नभएको वा न्यून भएको र न्यून आम्दानी हुने सर्वसाधारण वर्ग।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#C026D3; margin-right:4px;"></i> वर्ग चेतना (Class Consciousness)</strong>
+                <p>समाजमा आफू कुन आर्थिक-सामाजिक वर्गमा पर्छु र आफ्नो वर्गको हक, हित तथा अधिकारका लागि के-कस्ता सामूहिक प्रयासहरू गर्नुपर्छ भन्ने विषयमा व्यक्ति वा समूहमा आउने सामाजिक-राजनीतिक सचेतना।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#C026D3; margin-right:4px;"></i> सामाजिक गतिशीलता (Social Mobility)</strong>
+                <p>शिक्षा, सीप, रोजगारी, वा व्यवसायका माध्यमबाट व्यक्ति वा परिवारको साविकको आर्थिक-सामाजिक वर्ग वा तहमा आउने उर्ध्वमुखी (माथि जाने) वा अधोमुखी (तल जाने) परिवर्तन।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#C026D3; margin-right:4px;"></i> वर्गीय असमानता (Class Inequality)</strong>
+                <p>समाजमा धन, सम्पत्ति, आम्दानी, अवसर, र शक्तिमाथिको पहुँचमा मानिसहरूबिच रहेको विषम र असमान अवस्था।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#C026D3; margin-right:4px;"></i> प्रगतिशील कर (Progressive Taxation)</strong>
+                <p>धनी र उच्च आम्दानी हुने वर्गलाई बढी दरमा र न्यून आम्दानी हुने वर्गलाई कम वा छुट दिने गरी निर्धारण गरिने न्यायोचित कर प्रणाली, जसले वर्गीय खाडल घटाउन मद्दत गर्छ।</p>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== २. विस्तृत प्राज्ञिक नोट ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section2">
+            <i class="fas fa-book"></i>
+            २. विस्तृत प्राज्ञिक नोट
+            <span class="mark-badge gold">Detailed Notes</span>
+        </div>
+
+        <!-- २.१ Concept -->
+        <div class="sub-head">
+            <i class="fas fa-circle-info"></i>
+            २.१ वर्ग र वर्ग विभाजनको अवधारणा
+        </div>
+
+        <div class="content-box amber-light">
+            <p><strong>परिभाषा:</strong> वर्ग भन्नाले समाजमा मानिसहरूको आर्थिक स्थिति, सम्पत्तिको स्वामित्व, आम्दानीको स्रोत, पेसा, र जीवनस्तरका आधारमा कायम हुने आर्थिक-सामाजिक स्थिति हो।</p>
+            <p><strong>विशेषताहरू:</strong></p>
+            <ul>
+                <li>वर्ग जन्मबाट भन्दा पनि मुख्यतया आर्जन (Ascribed vs. Achieved status) र आर्थिक हैसियतका आधारमा निर्धारण हुन्छ।</li>
+                <li>वर्ग खुला प्रणाली (Open system) मा आधारित हुन्छ, जहाँ शिक्षा, सीप, र कडा मिहिनेतका माध्यमबाट व्यक्तिले आफ्नो वर्ग परिवर्तन (सामाजिक गतिशीलता) गर्न सक्छ।</li>
+                <li>यसले मानिसको जीवनशैली, उपभोग ढाँचा, शिक्षा, र स्वास्थ्यमाथिको पहुँचलाई प्रत्यक्ष प्रभावित गर्छ।</li>
+            </ul>
+        </div>
+
+        <!-- २.२ Sociological Views -->
+        <div class="sub-head">
+            <i class="fas fa-users-viewfinder"></i>
+            २.२ वर्ग विभाजनसम्बन्धी मुख्य समाजशास्त्रीय दृष्टिकोणहरू
+        </div>
+
+        <div class="content-box pink-light">
+            <p><strong>कार्ल मार्क्सको वर्गीय दृष्टिकोण (Marxist View):</strong></p>
+            <ul>
+                <li>मार्क्सका अनुसार वर्गको आधार <strong>उत्पादनका साधनमाथिको स्वामित्व</strong> हो।</li>
+                <li>उनले समाजलाई दुई मुख्य वर्गमा विभाजन गरे: <strong>पुँजीपति/शोषक वर्ग (Bourgeoisie)</strong> र <strong>श्रमिक/शोषित वर्ग (Proletariat)</strong>।</li>
+                <li>उत्पादनका साधनमा पुँजीपतिको नियन्त्रण हुने भएकाले श्रमिक वर्गको श्रम शोषण हुन्छ, जसले वर्गीय द्वन्द्व सिर्जना गर्छ।</li>
+            </ul>
+        </div>
+
+        <div class="content-box blue-light">
+            <p><strong>म्याक्स वेबरको त्रि-आयामी दृष्टिकोण (Weberian View):</strong></p>
+            <ul>
+                <li>वेबरका अनुसार वर्ग विभाजन केवल अर्थतन्त्र वा सम्पत्तिमा मात्र सीमित हुँदैन।</li>
+                <li>उनले सामाजिक स्तरीकरणका तीन मुख्य आधारहरू प्रस्तुत गरे: <strong>वर्ग (Class - आर्थिक स्थिति)</strong>, <strong>हैसियत/प्रतिष्ठा (Status - सामाजिक सम्मान)</strong>, र <strong>शक्ति (Power - राजनीतिक प्रभाव)</strong>।</li>
+            </ul>
+        </div>
+
+        <!-- २.३ Bases -->
+        <div class="sub-head">
+            <i class="fas fa-sitemap"></i>
+            २.३ नेपालमा वर्ग विभाजनका मुख्य आधारहरू
+        </div>
+
+        <div class="content-box green-light">
+            <p>नेपालमा परम्परागत कृषि समाजबाट आधुनिक औद्योगिक तथा सेवामूलक समाजतर्फ रूपान्तरण भइरहँदा वर्ग विभाजनका मुख्य आधारहरू निम्न बमोजिम रहेका छन्:</p>
+            <ol>
+                <li><strong>जमिन र प्राकृतिक स्रोतको स्वामित्व:</strong> कृषिप्रधान नेपालमा जमिनको क्षेत्रफल र गुणस्तर वर्ग निर्धारणको ऐतिहासिक आधार हो।</li>
+                <li><strong>आम्दानी र सम्पत्तिको आकार:</strong> नगद आम्दानी, घरजग्गा, सेयर, र अन्य भौतिक सम्पत्तिको परिमाण।</li>
+                <li><strong>पेसा र रोजगारको प्रकृति:</strong> सरकारी सेवा, वैदेशिक रोजगारी, व्यापार, कृषि, र ज्यालादारी श्रम।</li>
+                <li><strong>शिक्षा र व्यावसायिक सीप:</strong> उच्च प्राविधिक तथा व्यावसायिक शिक्षा र दक्षता भएका मानिसहरू उच्च/मध्यम वर्गमा पर्दछन्।</li>
+                <li><strong>राजनीतिक र प्रशासनिक पहुँच:</strong> राज्यका निकायहरू र निर्णय प्रक्रियामा पहुँच र प्रभाव।</li>
+            </ol>
+        </div>
+
+        <!-- २.४ Comparison Table -->
+        <div class="sub-head">
+            <i class="fas fa-table-columns"></i>
+            २.४ तीन मुख्य आर्थिक-सामाजिक वर्गहरूको तुलनात्मक तालिका
+        </div>
+
+        <div class="table-wrap">
+            <div class="table-caption"><i class="fas fa-table"></i> उच्च / मध्यम / निम्न वर्गको तुलना</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width:20%;">तुलनाको आधार</th>
+                        <th style="width:26%;">उच्च वर्ग</th>
+                        <th style="width:27%;">मध्यम वर्ग</th>
+                        <th style="width:27%;">निम्न/श्रमजीवी वर्ग</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>आर्थिक आधार</strong></td>
+                        <td>ठुला उद्योगी, व्यापारी, ठुला जमिनदार, र उच्च व्यवसायी।</td>
+                        <td>निजामती/निजी कर्मचारी, शिक्षक, साना व्यापारी, र सीपालु प्राविधिक।</td>
+                        <td>कृषि मजदुर, निर्माण श्रमिक, अनौपचारिक क्षेत्रका ज्यालादारी कामदार।</td>
+                    </tr>
+                    <tr>
+                        <td><strong>आम्दानी र सम्पत्ति</strong></td>
+                        <td>अत्यधिक बचत, विशाल पुँजी, र विविध भौतिक सम्पत्ति।</td>
+                        <td>नियमित मासिक आम्दानी, मध्यम बचत, र जीवनयापनका लागि पर्याप्त सम्पत्ति।</td>
+                        <td>न्यून र अनिश्चित आम्दानी, बचतको अभाव, र न्यूनतम सम्पत्ति।</td>
+                    </tr>
+                    <tr>
+                        <td><strong>शिक्षा र स्वास्थ्यमा पहुँच</strong></td>
+                        <td>उच्चस्तरीय, महँगा र अन्तर्राष्ट्रिय स्तरका संस्थामा सहज पहुँच।</td>
+                        <td>गुणस्तरीय स्वदेशी तथा निजी/सरकारी संस्थामा पहुँच।</td>
+                        <td>सरकारी/सार्वजनिक संस्थामा आश्रित वा पहुँचमा कठिनाइ।</td>
+                    </tr>
+                    <tr>
+                        <td><strong>सामाजिक र राजनीतिक शक्ति</strong></td>
+                        <td>राज्यका नीति निर्माण र निर्णय प्रक्रियामा उच्च प्रभाव।</td>
+                        <td>सचेत, सङ्गठित र विचार निर्माणमा क्रियाशील।</td>
+                        <td>आवाजहीन, असङ्गठित र निर्णय प्रक्रियामा न्यून पहुँच।</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- २.५ Flowchart -->
+        <div class="sub-head">
+            <i class="fas fa-diagram-project"></i>
+            २.५ वर्ग विभाजनको प्रवाहचित्र
+        </div>
+
+        <div class="mermaid-flow">
+            <div class="mermaid-step root">नेपालमा वर्ग विभाजनका आधारहरू</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step">आर्थिक स्रोत र सम्पत्ति</div>
+            <div class="mermaid-arrow">+</div>
+            <div class="mermaid-step">पेसा र व्यावसायिक सीप</div>
+            <div class="mermaid-arrow">+</div>
+            <div class="mermaid-step">शिक्षा र राजनीतिक पहुँच</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step rise">उच्च वर्ग</div>
+            <div class="mermaid-step rise">मध्यम वर्ग</div>
+            <div class="mermaid-step decline">निम्न वर्ग</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step root">सामाजिक गतिशीलता र आर्थिक रूपान्तरण</div>
+        </div>
+
+        <!-- २.६ Constitutional Remedies -->
+        <div class="sub-head">
+            <i class="fas fa-scale-balanced"></i>
+            २.६ वर्गीय असमानता न्यूनीकरणका संवैधानिक र नीतिगत उपायहरू
+        </div>
+
+        <div class="content-box purple-light">
+            <ul>
+                <li><strong>संवैधानिक ग्यारेन्टी:</strong> नेपालको संविधानले समाजवाद-उन्मुख अर्थतन्त्रको लक्ष्य राखेको छ र सामाजिक न्याय तथा समानताको अधिकार प्रत्याभूत गरेको छ।</li>
+                <li><strong>प्रगतिशील कर प्रणाली:</strong> उच्च आम्दानी हुनेलाई बढी कर र न्यून आम्दानी हुनेलाई कर छुटको व्यवस्था।</li>
+                <li><strong>सामाजिक सुरक्षा कार्यक्रम:</strong> जेष्ठ नागरिक भत्ता, एकल महिला भत्ता, अपाङ्गता संरक्षण, र सामाजिक सुरक्षा कोषको विस्तार।</li>
+                <li><strong>भूमि सुधार र कृषि आधुनिकीकरण:</strong> भूमिसम्बन्धी ऐनमार्फत हदबन्दी तोक्ने र भूमिहीनलाई जमिनको व्यवस्था।</li>
+                <li><strong>निःशुल्क शिक्षा र स्वास्थ्य:</strong> आधारभूत शिक्षा र स्वास्थ्य सेवामा सर्वसाधारणको पहुँच सुनिश्चित गर्ने नीति।</li>
+            </ul>
+        </div>
+
+        <div class="mnemonic-card">
+            <div class="mn-title"><i class="fas fa-lightbulb"></i> घोक्ने सुत्र — वर्ग विभाजनका ५ आधार</div>
+            <div class="mn-code">ज – आ – पे – शि – रा</div>
+            <ul>
+                <li><strong>ज (जमिन र स्रोत):</strong> कृषि र प्राकृतिक स्रोतको स्वामित्व</li>
+                <li><strong>आ (आम्दानी):</strong> आम्दानी र सम्पत्तिको आकार</li>
+                <li><strong>पे (पेसा):</strong> रोजगार र व्यवसायको प्रकृति</li>
+                <li><strong>शि (शिक्षा):</strong> शैक्षिक र व्यावसायिक सीप</li>
+                <li><strong>रा (राजनीति):</strong> राजनीतिक/प्रशासनिक पहुँच</li>
+            </ul>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ३. क्रियाकलाप समाधान ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section3">
+            <i class="fas fa-pen-to-square"></i>
+            ३. क्रियाकलापको पूर्ण समाधान
+            <span class="mark-badge green">Activities</span>
+        </div>
+
+        <!-- Activity 1 — Dialogue -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-comments"></i> क्रियाकलाप १: नेपालमा मध्यम वर्गको विस्तार र यसले समाजमा पारेको प्रभावबारे दुई साथीबिचको संवाद</p>
+            <p style="margin-top:8px;"><strong>पात्रहरू:</strong> सङ्गीत र समीक्षा</p>
+        </div>
+
+        <div class="dialogue-box">
+            <span class="speaker"><i class="fas fa-user"></i> सङ्गीत:</span>
+            <p class="line">नमस्ते समीक्षा! हिजो सामाजिक अध्ययन कक्षामा सरले नेपालमा 'मध्यम वर्ग' को तीव्र विस्तार भइरहेको छ भन्नुभएको थियो, यसका मुख्य कारणहरू के-के होलान्?</p>
+
+            <span class="speaker"><i class="fas fa-user"></i> समीक्षा:</span>
+            <p class="line">नमस्ते सङ्गीत! एकदम सही प्रश्न उठायौ। नेपालमा शिक्षाको विस्तार, वैदेशिक रोजगारीबाट भित्रिने विप्रेषण (Remittance), सहरीकरण, र सेवा क्षेत्रको विकासले गर्दा मध्यम वर्गको सङ्ख्या उल्लेख्य रूपमा बढेको हो।</p>
+
+            <span class="speaker"><i class="fas fa-user"></i> सङ्गीत:</span>
+            <p class="line">अनि यसरी मध्यम वर्ग बढ्दा नेपाली समाजमा कस्तो प्रभाव परेको छ त?</p>
+
+            <span class="speaker"><i class="fas fa-user"></i> समीक्षा:</span>
+            <p class="line">यसका धेरै सकारात्मक प्रभावहरू छन्। मध्यम वर्गले गुणस्तरीय शिक्षा, स्वास्थ्य र प्रविधिमा लगानी गर्छ। यसले बजारमा उपभोग र व्यापार बढाउँछ, सामाजिक सचेतना ल्याउँछ र लोकतान्त्रिक मूल्यमान्यतालाई बलियो बनाउँछ।</p>
+
+            <span class="speaker"><i class="fas fa-user"></i> सङ्गीत:</span>
+            <p class="line">तर केही चुनौतीहरू पनि त होलान् नि, होइन र?</p>
+
+            <span class="speaker"><i class="fas fa-user"></i> समीक्षा:</span>
+            <p class="line">हो, उपभोगवादी जीवनशैली बढ्नु, देखावटी खर्च हुनु, र तल्लो वर्ग तथा मध्यम वर्गबिचको दूरी महसुस हुनु यसका केही चुनौतीहरू हुन्। तर समग्रमा यसले सामाजिक गतिशीलता बढाएको छ।</p>
+
+            <span class="speaker"><i class="fas fa-user"></i> सङ्गीत:</span>
+            <p class="line">धेरै धन्यवाद समीक्षा! मध्यम वर्गको भूमिकाबारे स्पष्ट भएँ।</p>
+        </div>
+
+        <!-- Activity 2 — Table -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-list-check"></i> क्रियाकलाप २: वर्गीय असमानता घटाउन स्थानीय तहले गर्न सक्ने कार्यहरूको तालिका</p>
+        </div>
+
+        <div class="table-wrap">
+            <div class="table-caption"><i class="fas fa-local-government"></i> वर्गीय असमानता न्यूनीकरणका लागि स्थानीय तहका प्रयासहरू</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width:8%;">क्र.सं.</th>
+                        <th style="width:22%;">क्षेत्र</th>
+                        <th>प्रयासहरू</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>१.</td>
+                        <td><strong>शिक्षा र सीप विकास</strong></td>
+                        <td>विपन्न र दलित बालबालिकालाई छात्रवृत्ति, निःशुल्क प्राविधिक तथा व्यावसायिक सीपमूलक तालिम (सिलाई, प्लम्बिङ, मोबाइल मर्मत आदि)।</td>
+                    </tr>
+                    <tr>
+                        <td>२.</td>
+                        <td><strong>स्वास्थ्य र पोषण</strong></td>
+                        <td>आधारभूत स्वास्थ्य सेवा निःशुल्क उपलब्ध गराउने, आमा तथा बालबालिकाका लागि पोषण कार्यक्रम सञ्चालन गर्ने।</td>
+                    </tr>
+                    <tr>
+                        <td>३.</td>
+                        <td><strong>रोजगारी र आयआर्जन</strong></td>
+                        <td>स्थानीय कृषि, पशुपालन र घरेलु उद्योगका लागि अनुदान, ब्याज अनुदानमा ऋण, र 'प्रधानमन्त्री रोजगार कार्यक्रम' को प्रभावकारी कार्यान्वयन।</td>
+                    </tr>
+                    <tr>
+                        <td>४.</td>
+                        <td><strong>सामाजिक सुरक्षा</strong></td>
+                        <td>असहाय, भूमिहीन र विपन्न परिवारको पहिचान गरी परिचयपत्र वितरण र लक्षित राहत कार्यक्रम सञ्चालन।</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ४. अभ्यास र परियोजना ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section4">
+            <i class="fas fa-list-check"></i>
+            ४. अभ्यास र परियोजना कार्यको पूर्ण समाधान
+            <span class="mark-badge purple">Exercises</span>
+        </div>
+
+        <!-- Exercise 1 -->
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">(१)</span><span>वर्ग भनेको के हो? नेपालमा वर्ग विभाजनका प्रमुख आधारहरू उल्लेख गर्नुहोस्।</span></div>
+            <div class="a">
+                <p><strong>वर्गको परिभाषा:</strong> समाजमा मानिसहरूको आर्थिक स्थिति, सम्पत्तिको स्वामित्व, आम्दानीको परिमाण, पेसा, र जीवनस्तरका आधारमा निर्माण हुने मानिसहरूको समान आर्थिक-सामाजिक तह वा समूहलाई वर्ग भनिन्छ।</p>
+                <p><strong>नेपालमा वर्ग विभाजनका प्रमुख आधारहरू:</strong></p>
+                <ol>
+                    <li><strong>उत्पादनका साधन र जमिनको स्वामित्व:</strong> परम्परागत कृषि समाजमा जमिनको क्षेत्रफल र आधुनिक समाजमा कलकारखाना, पुँजी तथा प्रविधिमाथिको स्वामित्व।</li>
+                    <li><strong>आम्दानी र सम्पत्तिको परिमाण:</strong> नगद आम्दानी, घरजग्गा, सेयर तथा बचतको परिमाण।</li>
+                    <li><strong>पेसा र रोजगारीको स्वरूप:</strong> उच्च प्रशासनिक/व्यावसायिक पेसा, निजामती सेवा, व्यापार, कृषि वा ज्यालादारी शारीरिक श्रम।</li>
+                    <li><strong>शिक्षा, प्राविधिक ज्ञान र सीप:</strong> उच्च व्यावसायिक तथा प्राविधिक शिक्षा र दक्षता (उच्च/मध्यम वर्गको मुख्य आधार)।</li>
+                    <li><strong>राजनीतिक र सामाजिक पहुँच:</strong> राज्यका नीति निर्माण निकायहरूमा पहुँच र प्रभावको स्तर।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Exercise 2 -->
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">(२)</span><span>नेपालमा विद्यमान उच्च, मध्यम र निम्न वर्गका मुख्य विशेषताहरूको तुलनात्मक व्याख्या गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>नेपालमा विद्यमान तीन मुख्य आर्थिक-सामाजिक वर्गहरूका मुख्य विशेषताहरू देहाय बमोजिम छन्:</p>
+                <ol>
+                    <li><strong>उच्च वर्ग (Upper Class):</strong> यस वर्गमा ठुला उद्योगी, व्यापारी, उच्च पदस्थ अधिकारी, र ठुला जमिनदारहरू पर्दछन्। यिनीहरूसँग अत्यधिक पुँजी, भौतिक सम्पत्ति, र बचत हुन्छ। शिक्षा र स्वास्थ्यमा अन्तर्राष्ट्रिय स्तरको पहुँच र राजनीतिक-प्रशासनिक निर्णय प्रक्रियामा प्रत्यक्ष प्रभाव यिनीहरूको मुख्य विशेषता हो।</li>
+                    <li><strong>मध्यम वर्ग (Middle Class):</strong> यस वर्गमा शिक्षक, कर्मचारी, साना व्यापारी, सीपालु प्राविधिक, र वैदेशिक रोजगारीमा रहेका मानिसहरू पर्दछन्। यिनीहरूको मुख्य आधार नियमित आम्दानी र शैक्षिक/व्यावसायिक सीप हो। यिनीहरू समाजमा आर्थिक स्थायित्व कायम गर्न, उपभोग बढाउन र सामाजिक सचेतना ल्याउन अग्रणी हुन्छन्।</li>
+                    <li><strong>निम्न/श्रमजीवी वर्ग (Lower/Working Class):</strong> यस वर्गमा भूमिहीन किसान, कृषि मजदुर, निर्माण श्रमिक, र असङ्गठित क्षेत्रका कामदारहरू पर्दछन्। यिनीहरूसँग उत्पादनका साधन र पुँजीको अभाव हुन्छ। दैनिक श्रम बेचेर प्राप्त हुने न्यून र अनिश्चित ज्यालाबाट यिनीहरूले जीवनयापन गर्नुपर्छ।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Exercise 3 -->
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">(३)</span><span>'शिक्षा र सीप विकासले सामाजिक गतिशीलता (Social Mobility) ल्याई वर्गीय खाडल पुर्न मद्दत गर्छ।' यस भनाइलाई उदाहरणसहित स्पष्ट पार्नुहोस्।</span></div>
+            <div class="a">
+                <p><strong>सामाजिक गतिशीलता (Social Mobility)</strong> भन्नाले व्यक्ति वा समूहको आर्थिक-सामाजिक वर्गमा आउने सकारात्मक (उर्ध्वमुखी) वा नकारात्मक (अधोमुखी) परिवर्तनलाई बुझाउँछ। शिक्षा र सीप विकास मानिसका लागि सामाजिक गतिशीलता हासिल गर्ने सबैभन्दा शक्तिशाली माध्यमहरू हुन्।</p>
+                <p><strong>तर्क र उदाहरणहरू:</strong></p>
+                <ul>
+                    <li><strong>आम्दानी र रोजगारीमा वृद्धि:</strong> एक विपन्न परिवारको सदस्यले उच्च प्राविधिक शिक्षा (जस्तै: इन्जिनियरिङ, चिकित्सा, वा सूचना प्रविधि) वा व्यावसायिक सीप (जस्तै: प्लम्बिङ, इलेक्ट्रिसियन, वा डिजिटल मार्केटिङ) हासिल गरेमा उसले उच्च आम्दानी हुने रोजगारी प्राप्त गर्छ।</li>
+                    <li><strong>पुस्तान्तरण रूपान्तरण:</strong> यसले निजको परिवारलाई साविकको निम्न वर्गबाट मध्यम वा उच्च वर्गमा पुर्‍याउँछ। उदाहरणका लागि, नेपालका ग्रामीण क्षेत्रका भूमिहीन मजदुरका बालबालिकाले अध्ययन र सीप सिकेर सरकारी अधिकृत, डाक्टर, वा सफल उद्यमी बनी आफ्नो वर्गीय हैसियत बदलेका हजारौँ उदाहरणहरू छन्।</li>
+                    <li><strong>समान अवसरको सिर्जना:</strong> शिक्षा र सीपले मानिसमा क्षमता र प्रतिस्पर्धात्मक शक्ति बढाउँछ, जसले गर्दा पुँजी र सम्पत्ति नभएका व्यक्तिहरूले पनि आफ्नो ज्ञानका बलमा आर्थिक समृद्धि हासिल गरी समाजको वर्गीय खाडल पुर्न मद्दत पुर्‍याउँछन्।</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Project Report -->
+        <div class="sub-head">
+            <i class="fas fa-clipboard-list"></i>
+            परियोजना कार्य: स्थानीय समुदायको वर्गीय संरचना अध्ययन प्रतिवेदन
+        </div>
+
+        <div class="project-report-box">
+            <div class="proj-title">📋 [आफ्नो टोल/गाउँ] को आर्थिक-सामाजिक र वर्गीय संरचनासम्बन्धी अध्ययन प्रतिवेदन</div>
+
+            <div class="proj-section">
+                <span class="proj-label">१. शीर्षक</span>
+                <p>[आफ्नो टोल/गाउँ] को आर्थिक-सामाजिक र वर्गीय संरचनासम्बन्धी अध्ययन प्रतिवेदन।</p>
+            </div>
+
+            <div class="proj-section">
+                <span class="proj-label">२. उद्देश्य</span>
+                <p>स्थानीय समुदायमा रहेका मानिसहरूको पेसागत विविधता, आम्दानीका स्रोतहरू र वर्गीय अवस्थाको विश्लेषण गर्नु।</p>
+            </div>
+
+            <div class="proj-section">
+                <span class="proj-label">३. विधिविज्ञान</span>
+                <p>१० वटा घरपरिवारको अन्तर्वार्ता र प्रत्यक्ष अवलोकन।</p>
+            </div>
+
+            <div class="proj-section">
+                <span class="proj-label">४. मुख्य निष्कर्ष</span>
+                <p>समुदायमा मुख्यतया कृषि (३०%), वैदेशिक रोजगारी र व्यापार (४०%), र ज्यालादारी श्रम (३०%) मा आधारित मानिसहरू रहेका छन्। मध्यम वर्गको सङ्ख्या बढ्दो क्रममा छ भने अनौपचारिक क्षेत्रका श्रमिकहरूको आर्थिक अवस्था अझै कमजोर रहेको पाइयो।</p>
+            </div>
+
+            <div class="proj-section">
+                <span class="proj-label">५. सुझाव</span>
+                <p>स्थानीय तहले सीपमूलक तालिम र साना व्यवसायका लागि अनुदान/ऋण उपलब्ध गराउनुपर्ने।</p>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ५. परीक्षा उपयोगी Q&A ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section5">
+            <i class="fas fa-graduation-cap"></i>
+            ५. परीक्षा विशेष सम्भावित प्रश्नोत्तर
+            <span class="mark-badge pink">Practice Q&amp;A</span>
+        </div>
+
+        <!-- 1-mark -->
+        <div class="sub-head">
+            <i class="fas fa-circle-check"></i>
+            अति संक्षिप्त प्रश्नोत्तरहरू (१ अङ्क)
+        </div>
+
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">प्रश्न १:</span><span>वर्ग (Social Class) भन्नाले के बुझिन्छ?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> आर्थिक स्थिति, सम्पत्तिको स्वामित्व, आम्दानी, पेसा, र सामाजिक हैसियतका आधारमा समाजमा कायम हुने मानिसहरूको समान तह वा समूहलाई वर्ग भनिन्छ।</p></div>
+        </div>
+
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">प्रश्न २:</span><span>कार्ल मार्क्सका अनुसार समाजका दुई मुख्य वर्गहरू कुन-कुन हुन्?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> कार्ल मार्क्सका अनुसार समाजका दुई मुख्य वर्गहरू पुँजीपति/शोषक वर्ग (Bourgeoisie) र श्रमिक/शोषित वर्ग (Proletariat) हुन्।</p></div>
+        </div>
+
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">प्रश्न ३:</span><span>सामाजिक गतिशीलता (Social Mobility) भनेको के हो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> शिक्षा, सीप, रोजगारी वा व्यवसायका माध्यमबाट व्यक्ति वा परिवारको साविकको आर्थिक-सामाजिक वर्ग वा हैसियतमा आउने परिवर्तनलाई सामाजिक गतिशीलता भनिन्छ।</p></div>
+        </div>
+
+        <div class="qa-block color4">
+            <div class="q"><span class="qnum">प्रश्न ४:</span><span>म्याक्स वेबरका अनुसार सामाजिक स्तरीकरणका तीन आधारहरू के-के हुन्?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> म्याक्स वेबरका अनुसार सामाजिक स्तरीकरणका तीन आधारहरू वर्ग (Class/Economic status), हैसियत (Status/Honor), र शक्ति (Power) हुन्।</p></div>
+        </div>
+
+        <div class="qa-block color5">
+            <div class="q"><span class="qnum">प्रश्न ५:</span><span>नेपालमा मध्यम वर्गको विस्तार हुनाका दुई मुख्य कारणहरू लेख्नुहोस्।</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> नेपालमा मध्यम वर्गको विस्तार हुनाका दुई मुख्य कारणहरू वैदेशिक रोजगारीबाट प्राप्त विप्रेषण (Remittance) र शिक्षा तथा सेवा क्षेत्रको विकास हुन्।</p></div>
+        </div>
+
+        <!-- 5-mark -->
+        <div class="sub-head">
+            <i class="fas fa-pen-nib"></i>
+            संक्षिप्त प्रश्नोत्तर (५ अङ्क)
+        </div>
+
+        <div class="qa-block color6">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>नेपालमा वर्गीय असमानता न्यूनीकरणका लागि राज्यले गरेका प्रयासहरूको समीक्षा गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>नेपालमा धनी र गरिबबिचको वर्गीय खाडल घटाउन र सामाजिक न्याय कायम गर्न राज्यले देहायका संवैधानिक, कानुनी तथा नीतिगत प्रयासहरू गरेको छ:</p>
+                <ol>
+                    <li><strong>संवैधानिक प्रतिबद्धता:</strong> नेपालको संविधानले नेपाललाई समाजवाद-उन्मुख राज्य घोषणा गर्दै सामाजिक न्याय, समानता, र शोषणरहित समाज निर्माणको लक्ष्य लिएको छ।</li>
+                    <li><strong>प्रगतिशील कर नीति:</strong> उच्च आम्दानी हुने व्यक्ति र ठुला उद्योगीहरूलाई बढी दरमा कर लगाउने र न्यून आम्दानी हुनेहरूलाई कर छुट तथा सहुलियत दिने व्यवस्था गरिएको छ।</li>
+                    <li><strong>सामाजिक सुरक्षा र कल्याणकारी कार्यक्रम:</strong> जेष्ठ नागरिक, एकल महिला, अपाङ्गता भएका व्यक्तिहरूलाई सामाजिक सुरक्षा भत्ता र योगदानमा आधारित सामाजिक सुरक्षा कोष सञ्चालन गरिएको छ।</li>
+                    <li><strong>निःशुल्क शिक्षा र स्वास्थ्य सेवा:</strong> आधारभूत तहसम्म निःशुल्क र अनिवार्य शिक्षा, स्वास्थ्य बिमा कार्यक्रम, र लक्षित वर्गका लागि छात्रवृत्तिको व्यवस्था गरिएको छ।</li>
+                    <li><strong>रोजगारी र सीप विकास:</strong> 'प्रधानमन्त्री रोजगार कार्यक्रम', युवा स्वरोजगार कोष, र सीपमूलक तालिममार्फत विपन्न वर्गको आयआर्जन बढाउने प्रयास गरिएको छ।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- 8-mark -->
+        <div class="sub-head">
+            <i class="fas fa-trophy"></i>
+            लामो उत्तरात्मक प्रश्न (८ अङ्क — NEB ४-चरण ढाँचा)
+        </div>
+
+        <div class="qa-block color8">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>"वर्ग विभाजन आर्थिक र सामाजिक विकासको स्वाभाविक उपज भए तापनि अनियन्त्रित वर्गीय असमानताले सामाजिक द्वन्द्व र अशान्ति निम्त्याउँछ।" — यस भनाइलाई नेपालको सन्दर्भ जोडी विश्लेषणात्मक विवेचना गर्नुहोस्।</span></div>
+            <div class="a">
+
+                <p><span class="step-title">१. परिचय (Introduction):</span></p>
+                <p>मानव समाजको विकासक्रमसँगै श्रमको विभाजन, प्रविधिको प्रयोग, र उत्पादनका साधनमाथिको असमान अधिकारका कारण <strong>वर्ग (Social Class)</strong> को सिर्जना भएको हो। मानिसको आम्दानी, सम्पत्ति, पेसा, र सामाजिक हैसियतका आधारमा समाज उच्च, मध्यम र निम्न वर्गमा विभाजित हुन्छ। वर्ग विभाजनले प्रतिस्पर्धा र विकासमा योगदान पुर्‍याए तापनि धनी र गरिबबिचको वर्गीय खाडल अत्यधिक फराकिलो हुँदा यसले सामाजिक न्यायलाई कुण्ठित गर्छ र समाजमा असन्तोष, अपराध तथा द्वन्द्वको बीजारोपण गर्छ।</p>
+
+                <p><span class="step-title">२. मुख्य विश्लेषण तथा तर्क (Core Analysis & Arguments):</span></p>
+                <p>वर्गीय असमानता र यसका सामाजिक-आर्थिक प्रभावहरूलाई देहायका बुँदाहरूमा विश्लेषण गर्न सकिन्छ:</p>
+
+                <div class="content-box green-light" style="margin:10px 0;">
+                    <p><strong>विकास र गतिशीलतामा वर्गको भूमिका:</strong></p>
+                    <ul>
+                        <li>आर्थिक अवसर, निजी सम्पत्तिको संरक्षण, र स्वस्थ प्रतिस्पर्धाले मानिसलाई कडा मिहिनेत गर्न र नयाँ प्रविधि/व्यवसाय सञ्चालन गर्न अभिप्रेरित गर्छ।</li>
+                        <li>मध्यम वर्गको विस्तारले उपभोग, लगानी, र सामाजिक सचेतना बढाउँछ।</li>
+                    </ul>
+                </div>
+
+                <div class="content-box pink-light" style="margin:10px 0;">
+                    <p><strong>अनियन्त्रित वर्गीय असमानताका जोखिमहरू:</strong></p>
+                    <ul>
+                        <li><strong>अवसरमा असमानता:</strong> धनी वर्गका बालबालिकाले उत्कृष्ट शिक्षा र स्वास्थ्य सेवा पाउँदा विपन्न वर्गका बालबालिका आधारभूत अधिकारबाट वञ्चित हुन्छन्, जसले गरिबीको चक्रलाई निरन्तरता दिन्छ।</li>
+                        <li><strong>सामाजिक दूरी र कुण्ठा:</strong> समाजमा धनीहरूको फजुल खर्च र विपन्नहरूको अभावले निम्न वर्गमा हीनताबोध, आक्रोश र निराशा पैदा गर्छ।</li>
+                        <li><strong>राजनीतिक अस्थिरता र द्वन्द्व:</strong> जब उत्पादन र राज्यका स्रोतहरूमा सीमित सम्भ्रान्त वर्गको हालीमुहाली हुन्छ, तब उत्पीडित र श्रमजीवी वर्गले आफ्ना अधिकारका लागि सङ्घर्ष गर्छन्। नेपालमा भएको १० वर्षे सशस्त्र द्वन्द्व र विभिन्न जनान्दोलनहरूमा वर्गीय शोषण र असमानता मुख्य उत्प्रेरक कारण थिए।</li>
+                    </ul>
+                </div>
+
+                <p><span class="step-title">३. व्यावहारिक र नेपालको सन्दर्भ (Practical & Contextual Example):</span></p>
+                <p>नेपालमा परम्परागत रूपमा जमिनको असमान स्वामित्व र सामन्ती प्रथाले गर्दा किसान र भूदासहरू शोषित थिए। वर्तमान समयमा सहरीकरण र पुँजीवादको विस्तारसँगै सहरहरूमा एकातिर भव्य महल र विलासी जीवनशैली छ भने अर्कातिर सुकुम्बासी बस्ती, अनौपचारिक क्षेत्रका दैनिक ज्यालादारी मजदुरहरूको दयनीय अवस्था छ। यद्यपि, वैदेशिक रोजगारीबाट भित्रिएको विप्रेषणले गर्दा नेपालमा ठुलो जनसङ्ख्या निम्न वर्गबाट मध्यम वर्गमा उक्लिएको छ, जसले आर्थिक गतिशीलता ल्याएको छ। तर स्वास्थ्य र शिक्षामा भएको तीव्र व्यापारीकरणले वर्गीय खाडललाई अझ फराकिलो बनाउँदै लगेको छ।</p>
+
+                <p><span class="step-title">४. निष्कर्ष (Conclusion):</span></p>
+                <p>निष्कर्षमा, वर्ग विभाजन र आर्थिक विषमतालाई पूर्ण रूपमा समाप्त पार्न असम्भव भए तापनि वर्गीय खाडललाई न्यूनतम सीमाभित्र राख्नु लोकतान्त्रिक र कल्याणकारी राज्यको प्रमुख दायित्व हो। नेपालले अङ्गीकार गरेको समाजवाद-उन्मुख अर्थतन्त्रको मर्म अनुसार प्रगतिशील कर प्रणाली, गुणस्तरीय सार्वजनिक शिक्षा र स्वास्थ्यमा सबैको समान पहुँच, साना तथा घरेलु उद्योगमा अनुदान, र लक्षित सामाजिक सुरक्षा कार्यक्रमहरूको प्रभावकारी कार्यान्वयनमार्फत वर्गीय असमानता न्यूनीकरण गरी समावेशी र न्यायपूर्ण समाज निर्माण गर्नु आजको आवश्यकता हो।</p>
+
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <i class="fas fa-lightbulb"></i>
+            <strong>परीक्षा सुझाव:</strong> १ अङ्कमा सिधा १–२ वाक्य (विद्वान/धारा सहित), ५ अङ्कमा परिचय + ५ बुँदा + निष्कर्ष, र ८ अङ्कमा ४-चरण ढाँचा (परिचय → विकास/जोखिम दुवै पक्ष → नेपालको सन्दर्भ → निष्कर्ष) अनिवार्य पालना गर्नुहोस्। कार्ल मार्क्स (Bourgeoisie/Proletariat), म्याक्स वेबर (Class/Status/Power), विप्रेषण (Remittance), सामाजिक गतिशीलता, र प्रगतिशील करका सही उल्लेखले अङ्क बढाउँछ।
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <div class="footer-copy">
+            <span><i class="fas fa-book"></i> कक्षा ११ · एकाइ ७ · पाठ ४ — वर्ग र नेपालमा वर्ग विभाजन</span>
+            <span class="highlight"><i class="fas fa-user-edit"></i> Prepared by: Narayan Sir</span>
+            <span><i class="fas fa-envelope"></i> nregmi511@gmail.com</span>
+        </div>
+
+    </div>
+
+    <button id="scrollUpBtn" aria-label="माथि जानुहोस्">↑</button>
+
+    <script>
+        const scrollUpBtn = document.getElementById('scrollUpBtn');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 420) scrollUpBtn.classList.add('visible');
+            else scrollUpBtn.classList.remove('visible');
+        });
+        scrollUpBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>
