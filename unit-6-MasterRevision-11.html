@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>कक्षा ११ — एकाई ६: विश्वको इतिहास | मास्टर रिभिजन गाइड</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   THEME TOKENS
+   ============================================================ */
+:root{
+  --indigo:#4f46e5;
+  --indigo-d:#3730a3;
+  --violet:#7c3aed;
+  --pink:#ec4899;
+  --orange:#f97316;
+  --amber:#f59e0b;
+  --cyan:#06b6d4;
+  --teal:#14b8a6;
+  --green:#10b981;
+  --red:#ef4444;
+  --ink:#1e1b4b;
+  --ink-soft:#37305e;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(79,70,229,.10);
+  --shadow-lg:0 18px 45px rgba(79,70,229,.22);
+}
+
+/* ============================================================
+   BASE
+   ============================================================ */
+*{box-sizing:border-box;}
+
+html{scroll-behavior:smooth;}
+
+body{
+  margin:0;padding:0;
+  font-family:'Mukta','Kalimati','Noto Sans Devanagari',system-ui,-apple-system,sans-serif;
+  font-size:20px;                /* CONTENT = 20px */
+  line-height:1.85;
+  color:var(--ink);
+  background:
+     radial-gradient(circle at 0% 0%, #e0e7ff 0%, transparent 45%),
+     radial-gradient(circle at 100% 8%, #fce7f3 0%, transparent 45%),
+     radial-gradient(circle at 50% 100%, #ccfbf1 0%, transparent 50%),
+     linear-gradient(135deg,#f5f3ff 0%,#eef2ff 50%,#ecfeff 100%);
+  background-attachment:fixed;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ============================================================
+   HEADINGS — all 21px
+   ============================================================ */
+h1,h2,h3,h4,h5,h6{
+  font-size:21px;                /* HEADINGS = 21px */
+  line-height:1.5;
+  margin:0 0 .6em 0;
+  font-weight:700;
+  letter-spacing:.2px;
+}
+
+/* ============================================================
+   HAMBURGER (top-left, three lines)
+   ============================================================ */
+.menu-btn{
+  position:fixed;top:18px;left:18px;z-index:1200;
+  width:56px;height:56px;border:none;border-radius:16px;cursor:pointer;
+  display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;
+  background:linear-gradient(135deg,var(--indigo),var(--violet) 55%,var(--pink));
+  box-shadow:0 10px 24px rgba(79,70,229,.45);
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.menu-btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 16px 32px rgba(236,72,153,.5);}
+.menu-btn span{
+  display:block;width:26px;height:3.5px;border-radius:4px;background:#fff;
+  transition:transform .32s ease, opacity .25s ease;
+}
+.menu-btn.active span:nth-child(1){transform:translateY(9.5px) rotate(45deg);}
+.menu-btn.active span:nth-child(2){opacity:0;transform:scaleX(.2);}
+.menu-btn.active span:nth-child(3){transform:translateY(-9.5px) rotate(-45deg);}
+
+/* ============================================================
+   OVERLAY + DRAWER (CONTENT PAGE)
+   ============================================================ */
+.overlay{
+  position:fixed;inset:0;background:rgba(30,27,75,.45);
+  backdrop-filter:blur(3px);opacity:0;visibility:hidden;
+  transition:opacity .3s ease, visibility .3s ease;z-index:1050;
+}
+.overlay.show{opacity:1;visibility:visible;}
+
+.drawer{
+  position:fixed;top:0;left:0;height:100%;width:345px;max-width:88vw;z-index:1100;
+  transform:translateX(-105%);
+  transition:transform .38s cubic-bezier(.22,1,.36,1);
+  background:linear-gradient(170deg,#ffffff 0%,#f5f3ff 45%,#eff6ff 100%);
+  box-shadow:14px 0 45px rgba(30,27,75,.28);
+  display:flex;flex-direction:column;overflow:hidden;
+  border-right:4px solid transparent;
+  border-image:linear-gradient(180deg,var(--indigo),var(--violet),var(--pink),var(--amber),var(--cyan)) 1;
+}
+.drawer.open{transform:translateX(0);}
+
+.drawer-head{
+  padding:78px 24px 18px;
+  background:linear-gradient(135deg,var(--indigo),var(--violet) 55%,var(--pink));
+  color:#fff;flex-shrink:0;
+}
+.drawer-head h2{font-size:21px;margin:0;color:#fff;letter-spacing:.5px;}
+.drawer-head p{font-size:15px;margin:6px 0 0;opacity:.92;line-height:1.5;}
+
+.drawer-nav{
+  flex:1;overflow-y:auto;padding:16px 14px 40px;
+  scrollbar-width:thin;scrollbar-color:var(--violet) transparent;
+}
+.drawer-nav::-webkit-scrollbar{width:8px;}
+.drawer-nav::-webkit-scrollbar-thumb{
+  background:linear-gradient(var(--indigo),var(--pink));border-radius:8px;
+}
+
+.drawer-nav a{
+  display:block;text-decoration:none;color:var(--ink-soft);
+  font-size:17px;font-weight:600;padding:9px 14px;border-radius:12px;
+  margin-bottom:4px;border-left:4px solid transparent;
+  transition:all .2s ease;line-height:1.5;
+}
+.drawer-nav a:hover{
+  background:linear-gradient(90deg,rgba(79,70,229,.13),rgba(236,72,153,.08));
+  color:var(--indigo-d);border-left-color:var(--pink);transform:translateX(4px);
+}
+.drawer-nav a.sub{font-size:16px;font-weight:500;padding-left:30px;color:#5b5578;}
+.drawer-nav .group-title{
+  font-size:14px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;
+  color:var(--pink);padding:16px 14px 6px;margin-top:6px;
+  border-top:1px dashed rgba(79,70,229,.25);
+}
+.drawer-nav .group-title:first-child{border-top:none;margin-top:0;padding-top:4px;}
+
+/* ============================================================
+   PAGE WRAPPER
+   ============================================================ */
+.page{max-width:1020px;margin:0 auto;padding:100px 22px 90px;}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{
+  position:relative;border-radius:26px;padding:40px 34px;margin-bottom:34px;color:#fff;
+  background:linear-gradient(135deg,#4338ca 0%,#7c3aed 30%,#db2777 65%,#f97316 100%);
+  box-shadow:var(--shadow-lg);overflow:hidden;
+}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.14);}
+.hero::before{width:250px;height:250px;top:-95px;right:-65px;}
+.hero::after{width:180px;height:180px;bottom:-85px;left:-45px;background:rgba(255,255,255,.10);}
+
+.hero h1{
+  font-size:21px;line-height:1.6;margin:0 0 10px;position:relative;z-index:2;
+  text-shadow:0 2px 12px rgba(0,0,0,.22);
+}
+.hero .hero-sub{
+  font-size:19px;position:relative;z-index:2;margin:0;font-weight:600;
+  letter-spacing:.4px;color:#fff7ed;
+}
+.hero .chips{position:relative;z-index:2;margin-top:20px;display:flex;flex-wrap:wrap;gap:9px;}
+.hero .chip{
+  font-size:15px;font-weight:700;padding:6px 15px;border-radius:999px;
+  background:rgba(255,255,255,.22);border:1.5px solid rgba(255,255,255,.55);
+  backdrop-filter:blur(6px);
+}
+
+/* ============================================================
+   SECTION CARDS
+   ============================================================ */
+.section{
+  background:var(--card);border-radius:var(--radius);padding:30px 30px 26px;
+  margin-bottom:32px;box-shadow:var(--shadow);
+  border-top:6px solid var(--indigo);scroll-margin-top:88px;
+}
+.section.s2{border-top-color:var(--pink);}
+.section.s3{border-top-color:var(--amber);}
+.section.s4{border-top-color:var(--teal);}
+
+.section > h2{
+  display:inline-block;margin:0 0 22px 0;padding:10px 22px;border-radius:14px;
+  color:#fff;background:linear-gradient(120deg,var(--indigo),var(--violet));
+  box-shadow:0 8px 20px rgba(79,70,229,.30);
+}
+.section.s2 > h2{background:linear-gradient(120deg,#db2777,#f97316);box-shadow:0 8px 20px rgba(219,39,119,.30);}
+.section.s3 > h2{background:linear-gradient(120deg,#d97706,#f59e0b);box-shadow:0 8px 20px rgba(217,119,6,.30);}
+.section.s4 > h2{background:linear-gradient(120deg,#0d9488,#22c55e);box-shadow:0 8px 20px rgba(13,148,136,.30);}
+
+/* Lesson block */
+.lesson{
+  background:linear-gradient(135deg,#eef2ff 0%,#fdf2f8 100%);
+  border-left:7px solid var(--indigo);
+  border-radius:14px;padding:18px 22px;margin:26px 0;scroll-margin-top:88px;
+}
+.lesson:nth-of-type(even){
+  background:linear-gradient(135deg,#ecfeff 0%,#f0fdf4 100%);
+  border-left-color:var(--teal);
+}
+.lesson h3{color:var(--indigo-d);margin:0 0 14px;display:flex;align-items:flex-start;gap:10px;}
+.lesson:nth-of-type(even) h3{color:#0f766e;}
+.lesson h3::before{
+  content:"";width:10px;height:10px;border-radius:50%;margin-top:11px;
+  background:linear-gradient(135deg,var(--pink),var(--orange));
+  flex-shrink:0;box-shadow:0 0 0 4px rgba(236,72,153,.18);
+}
+
+h4{
+  color:#6d28d9;margin:18px 0 8px;padding-left:12px;
+  border-left:4px solid var(--amber);
+}
+
+/* ============================================================
+   TEXT
+   ============================================================ */
+p{font-size:20px;line-height:1.85;margin:0 0 14px;color:var(--ink-soft);}
+ul,ol{font-size:20px;line-height:1.85;margin:0 0 16px;padding-left:26px;color:var(--ink-soft);}
+li{font-size:20px;margin-bottom:9px;}
+li::marker{color:var(--pink);font-weight:800;}
+strong{color:var(--indigo-d);font-weight:700;}
+.hl{
+  background:linear-gradient(180deg,transparent 58%, #fde68a 58%);
+  padding:0 3px;font-weight:700;color:#7c2d12;
+}
+ul ul,ol ul,ul ol{margin-top:8px;margin-bottom:8px;}
+
+/* Note box */
+.note{
+  background:linear-gradient(135deg,#fff7ed,#fffbeb);
+  border:2px dashed var(--amber);border-radius:14px;
+  padding:18px 22px;margin:18px 0;
+}
+.note p:last-child{margin-bottom:0;}
+
+/* ============================================================
+   TABLES
+   ============================================================ */
+.table-wrap{
+  overflow-x:auto;border-radius:16px;
+  box-shadow:0 8px 24px rgba(79,70,229,.14);
+  margin:18px 0 26px;border:2px solid rgba(79,70,229,.16);
+}
+table{
+  width:100%;border-collapse:collapse;min-width:640px;
+  background:#fff;font-size:18px;
+}
+thead th{
+  background:linear-gradient(120deg,var(--indigo),var(--pink));
+  color:#fff;font-size:17px;font-weight:800;text-align:left;
+  padding:14px 16px;letter-spacing:.3px;
+  border-right:1px solid rgba(255,255,255,.22);
+}
+thead th:last-child{border-right:none;}
+tbody td{
+  padding:13px 16px;font-size:18px;line-height:1.7;color:var(--ink-soft);
+  border-bottom:1px solid #eef0ff;border-right:1px solid #f1f3ff;
+  vertical-align:top;
+}
+tbody td:first-child{
+  font-weight:700;color:var(--indigo-d);background:#f5f5ff;white-space:nowrap;
+}
+tbody tr:nth-child(even) td{background:#fdfbff;}
+tbody tr:nth-child(even) td:first-child{background:#f0f0ff;}
+tbody tr:hover td{background:#fdf2f8;}
+tbody td:last-child{border-right:none;}
+
+/* ============================================================
+   GLOSSARY
+   ============================================================ */
+.gloss{display:grid;gap:12px;margin-top:14px;}
+.gloss-item{
+  background:linear-gradient(135deg,#ffffff,#f5f3ff);
+  border:1.5px solid rgba(79,70,229,.16);
+  border-left:6px solid var(--pink);
+  border-radius:12px;padding:14px 18px;
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.gloss-item:hover{transform:translateX(6px);box-shadow:0 10px 24px rgba(236,72,153,.18);}
+.gloss-item .term{font-weight:800;color:var(--indigo-d);}
+.gloss-item .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:26px;height:26px;border-radius:50%;
+  background:linear-gradient(135deg,var(--indigo),var(--pink));
+  color:#fff;font-size:14px;font-weight:800;
+  margin-right:8px;vertical-align:middle;
+}
+
+/* ============================================================
+   Q & A BLOCKS
+   ============================================================ */
+.qa{
+  background:linear-gradient(135deg,#f0fdf4,#ecfdf5);
+  border-left:7px solid var(--green);
+  border-radius:14px;padding:18px 22px;margin:20px 0;scroll-margin-top:88px;
+}
+.qa .q{font-size:20px;font-weight:800;color:#065f46;margin:0 0 12px;}
+.qa .a-label{
+  display:inline-block;font-size:16px;font-weight:800;color:#fff;
+  background:linear-gradient(120deg,#059669,#22c55e);
+  padding:3px 14px;border-radius:999px;margin-bottom:10px;
+}
+.qa.short{background:linear-gradient(135deg,#eef2ff,#e0e7ff);border-left-color:#4f46e5;}
+.qa.short .q{color:#3730a3;}
+.qa.short .a-label{background:linear-gradient(120deg,#4f46e5,#818cf8);}
+
+/* ============================================================
+   SCROLL TOP BUTTON
+   ============================================================ */
+#scrollTop{
+  position:fixed;right:22px;bottom:26px;z-index:1150;
+  width:58px;height:58px;border:none;border-radius:50%;cursor:pointer;
+  background:linear-gradient(135deg,var(--pink),var(--orange));
+  color:#fff;font-size:24px;font-weight:800;line-height:1;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 12px 28px rgba(236,72,153,.45);
+  opacity:0;visibility:hidden;transform:translateY(24px) scale(.85);
+  transition:all .35s cubic-bezier(.22,1,.36,1);
+}
+#scrollTop.show{opacity:1;visibility:visible;transform:translateY(0) scale(1);}
+#scrollTop:hover{
+  background:linear-gradient(135deg,var(--indigo),var(--violet));
+  transform:translateY(-5px) scale(1.08);
+  box-shadow:0 18px 36px rgba(79,70,229,.5);
+}
+#scrollTop:active{transform:scale(.94);}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.footer{
+  text-align:center;padding:26px 18px;font-size:17px;font-weight:600;
+  color:#5b21b6;border-top:3px dashed rgba(79,70,229,.25);margin-top:12px;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width:640px){
+  body{font-size:19px;}
+  p,ul,ol,li{font-size:19px;}
+  .page{padding:92px 14px 90px;}
+  .hero{padding:30px 22px;border-radius:20px;}
+  .section{padding:22px 18px;}
+  .lesson{padding:16px 16px;}
+  .qa{padding:16px 16px;}
+  .menu-btn{width:52px;height:52px;top:14px;left:14px;}
+  table{font-size:17px;min-width:580px;}
+  thead th,tbody td{font-size:17px;padding:11px 12px;}
+  #scrollTop{right:16px;bottom:18px;width:52px;height:52px;font-size:21px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= HAMBURGER ================= -->
+<button class="menu-btn" id="menuBtn" aria-label="विषयसूची खोल्नुहोस्" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+
+<!-- ================= OVERLAY ================= -->
+<div class="overlay" id="overlay"></div>
+
+<!-- ================= DRAWER / TOC ================= -->
+<aside class="drawer" id="drawer" aria-label="विषयसूची">
+  <div class="drawer-head">
+    <h2>📚 विषयसूची (Contents)</h2>
+    <p>कक्षा ११ · एकाई ६ · विश्वको इतिहास</p>
+  </div>
+
+  <nav class="drawer-nav">
+    <a href="#top" class="toc-link">🏠 गृहपृष्ठ / परिचय</a>
+    <a href="#intro" class="toc-link">📌 प्रयोग निर्देशिका</a>
+
+    <div class="group-title">खण्ड १ — पाठगत सार-संक्षेप</div>
+    <a href="#khand1" class="toc-link">📖 खण्ड १: एकीकृत सार-संक्षेप</a>
+    <a href="#path1" class="sub toc-link">१. इतिहास लेखन र मूल प्रवृत्ति</a>
+    <a href="#path2" class="sub toc-link">२. मध्यकालीन एसियाको अर्थतन्त्र</a>
+    <a href="#path3" class="sub toc-link">३. औद्योगिक क्रान्ति, औपनिवेशिकता र लोकतन्त्र</a>
+    <a href="#path4" class="sub toc-link">४. विश्वयुद्ध र शान्ति प्रयास</a>
+
+    <div class="group-title">खण्ड २ — तुलनात्मक तालिकाहरू</div>
+    <a href="#khand2" class="toc-link">📊 खण्ड २: प्राज्ञिक तालिकाहरू</a>
+    <a href="#table1" class="sub toc-link">तालिका १: इतिहास लेखनका ४ प्रवृत्ति</a>
+    <a href="#table2" class="sub toc-link">तालिका २: प्रथम र दोस्रो विश्वयुद्ध</a>
+
+    <div class="group-title">खण्ड ३ — शब्दावली</div>
+    <a href="#khand3" class="toc-link">📝 खण्ड ३: पारिभाषिक शब्दावली</a>
+
+    <div class="group-title">खण्ड ४ — अभ्यास प्रश्नोत्तर</div>
+    <a href="#khand4" class="toc-link">✍️ खण्ड ४: नमुना प्रश्नोत्तर</a>
+    <a href="#short-q" class="sub toc-link">अति संक्षिप्त प्रश्नोत्तर (१ अङ्क)</a>
+    <a href="#medium-q" class="sub toc-link">संक्षिप्त प्रश्नोत्तर (५ अङ्क)</a>
+    <a href="#long-q" class="sub toc-link">लामो उत्तरात्मक प्रश्न (८ अङ्क)</a>
+  </nav>
+</aside>
+
+<!-- ================= PAGE ================= -->
+<main class="page" id="top">
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1>कक्षा ११: सामाजिक अध्ययन तथा जीवनोपयोगी शिक्षा<br>एकाई ६: विश्वको इतिहास (World History)</h1>
+    <p class="hero-sub">एकीकृत मास्टर रिभिजन गाइड (Master Revision Guide) — NEB परीक्षा तयारी नोट</p>
+    <div class="chips">
+      <span class="chip">NEB नयाँ पाठ्यक्रम</span>
+      <span class="chip">४ पाठ · एकीकृत</span>
+      <span class="chip">तालिका + शब्दावली</span>
+      <span class="chip">नमुना प्रश्नोत्तर</span>
+    </div>
+  </header>
+
+  <!-- INTRO -->
+  <section class="section s3" id="intro">
+    <h2>📌 परिचय तथा प्रयोग निर्देशिका</h2>
+    <p>यो <strong>मास्टर रिभिजन गाइड</strong> राष्ट्रिय परीक्षा बोर्ड (NEB) को नयाँ पाठ्यक्रम र विशिष्टीकरण तालिका (Specification Grid) लाई पूर्ण रूपमा पालना गरी कक्षा ११ का विद्यार्थीहरूका लागि एकाई ६ <span class="hl">"विश्वको इतिहास"</span> का सम्पूर्ण ४ वटै पाठहरूको एकीकृत अध्ययन, द्रुत दोहोर्‍याइ (Quick Revision) र परीक्षामा सर्वोत्कृष्ट अङ्क (८ मा ७.५ र ५ मा ४.५+) हासिल गर्न तयार पारिएको प्राज्ञिक दस्ताबेज हो।</p>
+  </section>
+
+  <!-- ================= खण्ड १ ================= -->
+  <section class="section" id="khand1">
+    <h2>खण्ड १: पाठगत एकीकृत सार-संक्षेप (Lesson-by-Lesson Core Synthesis)</h2>
+
+    <!-- पाठ १ -->
+    <article class="lesson" id="path1">
+      <h3>पाठ १: विश्व इतिहासको लेखन र मूल प्रवृत्ति (Historiography and Main Trends of World History)</h3>
+
+      <h4>इतिहास लेखन (Historiography) को अवधारणा</h4>
+      <p>इतिहास केवल विगतका घटनाहरूको सङ्ग्रह मात्र नभई इतिहास लेखनको ऐतिहासिक विकासक्रम, स्रोतको आधिकारिकता जाँच, दृष्टिकोण, र व्याख्याको प्राज्ञिक अध्ययन हो।</p>
+
+      <h4>इतिहासका पिता र वैज्ञानिक इतिहास लेखनका प्रणेता</h4>
+      <ul>
+        <li><strong>हेरोडोटस (Herodotus):</strong> ग्रिक इतिहासकार, जसलाई 'इतिहासका पिता' (Father of History) मानिन्छ। उनले घटनाहरूको आख्यानात्मक (Narrative) वर्णन प्रस्तुत गरे।</li>
+        <li><strong>थ्युसिडाइड्स (Thucydides):</strong> ग्रिक इतिहासकार, जसलाई 'वैज्ञानिक इतिहास लेखनका पिता' मानिन्छ। उनले 'पेलापोनेसियन युद्ध' को निष्पक्ष, तथ्यपरक र कार्य-कारण (Cause and Effect) विश्लेषण गरे।</li>
+      </ul>
+
+      <h4>इतिहास लेखनका ४ मूल प्रवृत्तिहरू</h4>
+      <ol>
+        <li><strong>साम्राज्यवादी/औपनिवेशिक इतिहास लेखन (Imperialist/Colonial Historiography):</strong> पश्चिमा शासकहरूको श्रेष्ठता स्थापित गर्ने र औपनिवेशीकरणलाई न्यायोचित ठहराउने दृष्टिकोण।</li>
+        <li><strong>राष्ट्रवादी इतिहास लेखन (Nationalist Historiography):</strong> औपनिवेशिक दृष्टिकोणको खण्डन गर्दै राष्ट्रिय पहिचान, सार्वभौमसत्ता, र गौरवशाली परम्पराको संरक्षण गर्ने प्रवृत्ति।</li>
+        <li><strong>माक्र्सवादी इतिहास लेखन (Marxist Historiography):</strong> इतिहासलाई वर्गीय सङ्घर्ष (Class Struggle), भौतिक उत्पादन प्रणाली, र आर्थिक सम्बन्धको आधारमा व्याख्या गर्ने दृष्टिकोण (कार्ल माक्र्स र एङ्गेल्स)।</li>
+        <li><strong>सबाल्टर्न/उत्पीडित वर्गीय इतिहास लेखन (Subaltern Historiography):</strong> शासक र सम्भ्रान्त वर्गको सट्टा इतिहासमा ओझेलमा परेका सीमान्तकृत, दलित, महिला, र श्रमिक वर्गको भूमिकालाई केन्द्रमा राखेर लेखिने आधुनिक इतिहास।</li>
+      </ol>
+    </article>
+
+    <!-- पाठ २ -->
+    <article class="lesson" id="path2">
+      <h3>पाठ २: मध्यकालीन एसियाको आर्थिक उदय र सङ्कुचन (Economic Rise and Contraction of Medieval Asia)</h3>
+
+      <h4>एसियाको आर्थिक सम्पन्नता र व्यापारिक सञ्जाल</h4>
+      <ul>
+        <li>मध्यकाल (विशेष गरी ५ औँ देखि १५ औँ शताब्दीसम्म) मा एसियाली अर्थतन्त्र (चीन, भारत, जापान, र अरब जगत) विश्वकै समृद्ध र शक्तिशाली अर्थतन्त्रका रूपमा स्थापित थिए।</li>
+        <li><strong>रेसम मार्ग (Silk Road):</strong> एसिया, युरोप, र अफ्रिकालाई जोड्ने ऐतिहासिक व्यापारिक तथा सांस्कृतिक महामार्ग, जसले रेशम, मसला, काँच, र प्रविधिको आदानप्रदान गरायो।</li>
+      </ul>
+
+      <h4>प्रमुख ऐतिहासिक आविष्कारहरू र प्रविधि हस्तान्तरण</h4>
+      <ul>
+        <li><strong>चीनका ४ महान् आविष्कार:</strong> कागज, छपाई प्रविधि (Printing Press), कम्पास (दिशासूचक यन्त्र), र बारुद (Gunpowder)।</li>
+        <li><strong>भारतीय उपमहाद्वीपको योगदान:</strong> गणितमा 'शून्य' (Zero) को आविष्कार, दशमलव प्रणाली, र सुती कपडा उद्योग।</li>
+      </ul>
+
+      <h4>मध्यकालीन नेपालको व्यापारिक भूमिका</h4>
+      <ul>
+        <li>मल्लकालमा नेपाल (काठमाडौँ उपत्यका) भारत र तिब्बत/चीनबिचको प्रमुख व्यापारिक मध्यस्थकर्ता (Trans-Himalayan Trade Hub) को रूपमा विकसित भएको थियो।</li>
+        <li>'सिक्का व्यापार' (तिब्बतका लागि नेपाली मुद्रा ढलाई) ले नेपालको अर्थतन्त्रलाई सुदृढ बनाएको थियो।</li>
+      </ul>
+
+      <h4>मध्यकालीन एसियाली अर्थतन्त्रको सङ्कुचनका कारणहरू</h4>
+      <ul>
+        <li><strong>युरोपेली जलमार्गको खोज:</strong> पोर्चुगिज, डच, र बेलायतीहरूले जलमार्ग (Cape of Good Hope) मार्फत सिधा व्यापार सुरु गरेपछि स्थलगत रेसम मार्ग ओझेलमा पर्‍यो।</li>
+        <li><strong>औद्योगिक क्रान्ति र औपनिवेशीकरण:</strong> युरोपमा मेसिनबाट सस्तो उत्पादन सुरु भएपछि एसियाका परम्परागत घरेलु उद्योगहरू ध्वस्त भए र एसियाली मुलुकहरू युरोपका कच्चा पदार्थ आपूर्तिकर्ता तथा निर्मित वस्तुका बजारमा सीमित भए।</li>
+      </ul>
+    </article>
+
+    <!-- पाठ ३ -->
+    <article class="lesson" id="path3">
+      <h3>पाठ ३: औद्योगिक क्रान्ति, औपनिवेशिकता र लोकतन्त्रको उदय र विकास</h3>
+
+      <h4>औद्योगिक क्रान्ति (Industrial Revolution)</h4>
+      <ul>
+        <li>१८ औँ शताब्दीको उत्तरार्ध (सन् १७६० को दशक) मा बेलायतबाट सुरु भई मेसिन, बाफको शक्ति, र कारखाना प्रणालीमार्फत उत्पादनमा आएको युगान्तकारी परिवर्तन।</li>
+        <li><strong>मुख्य आविष्कारहरू:</strong> जेम्स वाटको 'बाफबाट चल्ने इन्जिन' (Steam Engine), हार्ग्रिब्सको 'स्पिनिङ जेनी', र काट्राइटको 'पावर लुम'।</li>
+      </ul>
+
+      <h4>औपनिवेशिकता (Colonialism) र यसका प्रभावहरू</h4>
+      <ul>
+        <li><strong>अवधारणा:</strong> शक्तिशाली राष्ट्रले आफ्नो आर्थिक, राजनीतिक र सैन्य प्रभाव विस्तार गर्न कमजोर राष्ट्रमाथि पूर्ण वा आंशिक नियन्त्रण कायम गर्ने व्यवस्था।</li>
+        <li><strong>कारणहरू:</strong> कच्चा पदार्थको खोजी, उत्पादित वस्तुका लागि बजार, पुँजी लगानीको अवसर, र इसाई धर्मको प्रचार।</li>
+        <li><strong>प्रभावहरू:</strong> बहुमूल्य प्राकृतिक स्रोतको दोहन, परम्परागत अर्थतन्त्र र संस्कृतिको विनाश, र नेपालको सन्दर्भमा <span class="hl">सुगौली सन्धि (सन् १८१६)</span> मार्फत एक-तिहाइ भूभाग गुमाउनुपरेको परिस्थिति।</li>
+      </ul>
+
+      <h4>लोकतन्त्रको उदय र विकासक्रम</h4>
+      <ul>
+        <li><strong>प्राचीन ग्रिस (एथेन्स):</strong> प्रत्यक्ष लोकतन्त्र (Direct Democracy) को सुरुवात।</li>
+        <li><strong>बेलायतको म्याग्नाकार्टा (सन् १२१५):</strong> राजाको निरङ्कुश अधिकार कटौती गरी कानुनको सर्वोच्चता कायम।</li>
+        <li><strong>गौरवमय क्रान्ति (सन् १६८८):</strong> बेलायतमा संसदीय लोकतन्त्रको जग।</li>
+        <li><strong>अमेरिकी स्वतन्त्रता सङ्ग्राम (सन् १७७६) र फ्रान्सेली राज्यक्रान्ति (सन् १७८९):</strong> "स्वतन्त्रता, समानता र भ्रातृत्व" को नारासहित आधुनिक लोकतन्त्र र मानव अधिकारको घोषणा।</li>
+        <li><strong>नेपालमा लोकतन्त्र:</strong> वि.सं. २००७ को क्रान्ति, २०४६ को जनआन्दोलन-१, र २०६२/६३ को ऐतिहासिक जनआन्दोलन-२ मार्फत सङ्घीय लोकतान्त्रिक गणतन्त्रको स्थापना।</li>
+      </ul>
+    </article>
+
+    <!-- पाठ ४ -->
+    <article class="lesson" id="path4">
+      <h3>पाठ ४: विश्वयुद्ध र शान्ति प्रयास (World Wars and Peace Efforts)</h3>
+
+      <h4>प्रथम विश्वयुद्ध (१९१४ जुलाई २८ – १९१८ नोभेम्बर ११)</h4>
+      <ul>
+        <li><strong>तात्कालिक कारण:</strong> अस्ट्रियाका राजकुमार फ्रान्सिस फर्डिनान्ड र उनकी पत्नी सोफीको सारायेभोमा सर्बियन राष्ट्रवादीद्वारा हत्या।</li>
+        <li><strong>गुटहरू:</strong> मित्रराष्ट्र (Triple Entente: बेलायत, फ्रान्स, रुस, पछि अमेरिका) विरुद्ध धुरीराष्ट्र (Central Powers: जर्मनी, अस्ट्रिया-हङ्गेरी, अटोमन साम्राज्य)।</li>
+        <li><strong>अन्त्य र सन्धि:</strong> भर्साइल्सको सन्धि (Treaty of Versailles, 1919), जसले जर्मनीमाथि कठोर क्षतिपूर्ति थोपर्‍यो।</li>
+        <li><strong>शान्ति प्रयास:</strong> सन् १९२० मा <strong>राष्ट्रसङ्घ (League of Nations)</strong> को स्थापना।</li>
+      </ul>
+
+      <h4>दोस्रो विश्वयुद्ध (१९३९ सेप्टेम्बर १ – १९४५ अगस्ट १५/सेप्टेम्बर २)</h4>
+      <ul>
+        <li><strong>तात्कालिक कारण:</strong> जर्मनी (हिटलर) द्वारा पोल्यान्डमाथि आक्रमण।</li>
+        <li><strong>गुटहरू:</strong> मित्रराष्ट्र (Allied Powers: बेलायत, फ्रान्स, रुस, अमेरिका) विरुद्ध धुरीराष्ट्र (Axis Powers: जर्मनी, इटाली, जापान)।</li>
+        <li><strong>प्रमुख घटना:</strong> सन् १९४५ अगस्ट ६ र ९ मा अमेरिकाद्वारा जापानको हिरोसिमा र नागासाकीमा अणुबम प्रहार।</li>
+      </ul>
+
+      <h4>विश्वयुद्धमा नेपालको भूमिका</h4>
+      <ul>
+        <li>प्रथम र दोस्रो दुवै विश्वयुद्धमा नेपालका तर्फबाट राणा प्रधानमन्त्रीहरू (चन्द्र शमशेर र जुद्ध शमशेर) ले बेलायतलाई गोर्खा सैनिक र आर्थिक सहयोग उपलब्ध गराए।</li>
+        <li>गोर्खाली सैनिकहरूले अद्भूत वीरता प्रदर्शन गरी 'भिक्टोरिया क्रस' (VC) जस्ता सर्वोच्च सैन्य पदक प्राप्त गरे।</li>
+      </ul>
+
+      <h4>संयुक्त राष्ट्रसङ्घ (United Nations – UN) र शान्ति प्रयास</h4>
+      <ul>
+        <li><strong>स्थापना:</strong> २४ अक्टोबर १९४५ मा ५१ संस्थापक सदस्य राष्ट्रहरूसहित UN को स्थापना।</li>
+        <li><strong>नेपालको भूमिका:</strong> नेपाल १५ डिसेम्बर १९५५ मा UN को सदस्य बन्यो। सन् १९५८ देखि नेपालले UN शान्ति सेना (UN Peacekeeping Operations) मा सेना र प्रहरी पठाएर विश्व शान्तिमा दोस्रो ठुलो योगदानकर्ता राष्ट्रको पहिचान बनाएको छ।</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ================= खण्ड २ ================= -->
+  <section class="section s2" id="khand2">
+    <h2>खण्ड २: प्राज्ञिक तुलनात्मक तालिकाहरू (Comparative Tables)</h2>
+
+    <!-- तालिका १ -->
+    <div id="table1">
+      <h3>१. इतिहास लेखनका ४ मुख्य प्रवृत्तिहरूबिचको तुलनात्मक तालिका</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>तुलनाको आधार</th>
+              <th>साम्राज्यवादी/औपनिवेशिक</th>
+              <th>राष्ट्रवादी</th>
+              <th>माक्र्सवादी</th>
+              <th>सबाल्टर्न (उत्पीडित वर्गीय)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>मुख्य दृष्टिकोण</td>
+              <td>पश्चिमा शासकहरूको श्रेष्ठता र औपनिवेशीकरणको औचित्य</td>
+              <td>राष्ट्रिय पहिचान, सार्वभौमसत्ता र गौरवको रक्षा</td>
+              <td>वर्गीय सङ्घर्ष र भौतिक उत्पादन सम्बन्ध</td>
+              <td>सीमान्तकृत, दलित, महिला र श्रमजीवी वर्गको भूमिका</td>
+            </tr>
+            <tr>
+              <td>केन्द्रविन्दु</td>
+              <td>साम्राज्यवादी शासक र विजेताहरू</td>
+              <td>राष्ट्रिय नायक, राजा र विजेताहरू</td>
+              <td>आर्थिक संरचना र वर्गीय विभाजन</td>
+              <td>ओझेलमा पारिएका सर्वसाधारण मानिसहरू</td>
+            </tr>
+            <tr>
+              <td>प्रमुख विचारक/लेखक</td>
+              <td>जेम्स मिल, भिन्सेन्ट स्मिथ</td>
+              <td>बङ्किमचन्द्र, जे.एन. सरकार, नेपाली इतिहासकारहरू</td>
+              <td>कार्ल माक्र्स, एरिक हब्सबम</td>
+              <td>रणजित गुहा, गायत्री स्पिभाक</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- तालिका २ -->
+    <div id="table2">
+      <h3>२. प्रथम विश्वयुद्ध र दोस्रो विश्वयुद्धबिचको तुलनात्मक तालिका</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>तुलनाको आधार</th>
+              <th>प्रथम विश्वयुद्ध (First World War)</th>
+              <th>दोस्रो विश्वयुद्ध (Second World War)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>समयावधि</td>
+              <td>सन् १९१४ जुलाई २८ – १९१८ नोभेम्बर ११ (४ वर्ष ३ महिना)</td>
+              <td>सन् १९३९ सेप्टेम्बर १ – १९४५ अगस्ट १५/सेप्टेम्बर २ (६ वर्ष)</td>
+            </tr>
+            <tr>
+              <td>मुख्य तात्कालिक कारण</td>
+              <td>अस्ट्रियाका राजकुमार फ्रान्सिस फर्डिनान्डको हत्या</td>
+              <td>जर्मनीद्वारा पोल्यान्डमाथि सैन्य आक्रमण</td>
+            </tr>
+            <tr>
+              <td>मुख्य गुटहरू</td>
+              <td>मित्रराष्ट्र (बेलायत, फ्रान्स, रुस) Vs धुरीराष्ट्र (जर्मनी, अस्ट्रिया)</td>
+              <td>मित्रराष्ट्र (बेलायत, रुस, अमेरिका) Vs धुरीराष्ट्र (जर्मनी, इटाली, जापान)</td>
+            </tr>
+            <tr>
+              <td>हतियार र विनाश</td>
+              <td>तोप, विषालु ग्याँस, ट्याङ्क (करिब २ करोडको मृत्यु)</td>
+              <td>अणुबम, हवाई बमबारी, ट्याङ्क (करिब ७–८ करोडको मृत्यु)</td>
+            </tr>
+            <tr>
+              <td>अन्तर्राष्ट्रिय संस्थाको जन्म</td>
+              <td>राष्ट्रसङ्घ (League of Nations – 1920)</td>
+              <td>संयुक्त राष्ट्रसङ्घ (United Nations – 1945)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= खण्ड ३ ================= -->
+  <section class="section s3" id="khand3">
+    <h2>खण्ड ३: विषयगत पारिभाषिक शब्दावली (Academic Glossary)</h2>
+
+    <div class="gloss">
+      <div class="gloss-item">
+        <span class="num">१</span><span class="term">इतिहास लेखन (Historiography):</span>
+        इतिहासका स्रोतहरूको आलोचनात्मक अध्ययन, ऐतिहासिक दृष्टिकोण, र इतिहास लेख्ने प्रविधि तथा सिद्धान्तको प्राज्ञिक अध्ययन।
+      </div>
+      <div class="gloss-item">
+        <span class="num">२</span><span class="term">रेसम मार्ग (Silk Road):</span>
+        प्राचीन तथा मध्यकालमा एसिया, युरोप र अफ्रिकालाई जोड्ने ऐतिहासिक व्यापारिक स्थलगत मार्ग।
+      </div>
+      <div class="gloss-item">
+        <span class="num">३</span><span class="term">औद्योगिक क्रान्ति (Industrial Revolution):</span>
+        १८ औँ शताब्दीमा बेलायतबाट सुरु भई मेसिन र प्रविधिको प्रयोगद्वारा उत्पादन प्रणालीमा आएको बृहत् रूपान्तरण।
+      </div>
+      <div class="gloss-item">
+        <span class="num">४</span><span class="term">औपनिवेशिकता (Colonialism):</span>
+        एक शक्तिशाली राष्ट्रले अर्को दुर्वल राष्ट्रको भूगोल, अर्थतन्त्र र राजनीतिमाथि आफ्नो पूर्ण नियन्त्रण कायम गर्ने व्यवस्था।
+      </div>
+      <div class="gloss-item">
+        <span class="num">५</span><span class="term">सुगौली सन्धि (Treaty of Sugauli):</span>
+        सन् १८१६ मा नेपाल र इस्ट इन्डिया कम्पनीबिच भएको सन्धि, जसले नेपालको एक-तिहाइ भूभाग कटौती गर्‍यो।
+      </div>
+      <div class="gloss-item">
+        <span class="num">६</span><span class="term">लोकतन्त्र (Democracy):</span>
+        जनताद्वारा, जनताका लागि र जनताको शासन हुने लोकतान्त्रिक तथा कानुनी राजनीतिक व्यवस्था।
+      </div>
+      <div class="gloss-item">
+        <span class="num">७</span><span class="term">म्याग्नाकार्टा (Magna Carta):</span>
+        सन् १२१५ मा बेलायतका राजा जोनसँग गरिएको ऐतिहासिक सम्झौता, जसले कानुनको सर्वोच्चताको जग बसाल्यो।
+      </div>
+      <div class="gloss-item">
+        <span class="num">८</span><span class="term">भर्साइल्सको सन्धि (Treaty of Versailles):</span>
+        सन् १९१९ मा प्रथम विश्वयुद्धको अन्त्यपछि जर्मनीमाथि कठोर सर्तहरू थोपरेर गरिएको शान्ति सम्झौता।
+      </div>
+      <div class="gloss-item">
+        <span class="num">९</span><span class="term">राष्ट्रसङ्घ (League of Nations):</span>
+        प्रथम विश्वयुद्धपछि विश्वमा शान्ति स्थापनाका लागि सन् १९२० मा गठित पहिलो अन्तर्राष्ट्रिय संस्था।
+      </div>
+      <div class="gloss-item">
+        <span class="num">१०</span><span class="term">संयुक्त राष्ट्रसङ्घ (United Nations – UN):</span>
+        दोस्रो विश्वयुद्धको विनाशपछि २४ अक्टोबर १९४५ मा स्थापित विश्वकै ठुलो अन्तर्राष्ट्रिय संस्था।
+      </div>
+      <div class="gloss-item">
+        <span class="num">११</span><span class="term">भिटो अधिकार (Veto Power):</span>
+        UN सुरक्षा परिषदका ५ स्थायी सदस्य राष्ट्रहरू (अमेरिका, बेलायत, फ्रान्स, रुस, चीन) लाई प्राप्त विशेष निषेधाधिकार।
+      </div>
+      <div class="gloss-item">
+        <span class="num">१२</span><span class="term">सबाल्टर्न (Subaltern):</span>
+        समाजमा राजनीतिक, आर्थिक र सामाजिक रूपमा ओझेलमा पारिएका सीमान्तकृत वा उत्पीडित वर्ग।
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= खण्ड ४ ================= -->
+  <section class="section s4" id="khand4">
+    <h2>खण्ड ४: NEB परीक्षा विशेष प्रश्नोत्तर (Exam Practice Question-Answer Bank)</h2>
+
+    <!-- अति संक्षिप्त -->
+    <div id="short-q">
+      <h3>अति संक्षिप्त प्रश्नोत्तरहरू (Very Short Answer — १ अङ्क)</h3>
+
+      <div class="qa short">
+        <p class="q">प्रश्न १: 'इतिहासका पिता' र 'वैज्ञानिक इतिहास लेखनका पिता' कसलाई मानिन्छ?</p>
+        <span class="a-label">उत्तर</span>
+        <p>'इतिहासका पिता' <strong>हेरोडोटस (Herodotus)</strong> लाई र 'वैज्ञानिक इतिहास लेखनका पिता' <strong>थ्युसिडाइड्स (Thucydides)</strong> लाई मानिन्छ।</p>
+      </div>
+
+      <div class="qa short">
+        <p class="q">प्रश्न २: मध्यकालीन एसियाका चार महान् प्रविधिक आविष्कारहरू के-के हुन्?</p>
+        <span class="a-label">उत्तर</span>
+        <p>मध्यकालीन चीनमा भएका चार महान् आविष्कारहरू <strong>कागज, छपाई प्रविधि, कम्पास (दिशासूचक यन्त्र), र बारुद</strong> हुन्।</p>
+      </div>
+
+      <div class="qa short">
+        <p class="q">प्रश्न ३: औद्योगिक क्रान्ति कुन देशबाट र कुन शताब्दीमा सुरु भएको हो?</p>
+        <span class="a-label">उत्तर</span>
+        <p>औद्योगिक क्रान्ति १८ औँ शताब्दीको उत्तरार्ध (सन् १७६० को दशक) मा <strong>बेलायतबाट</strong> सुरु भएको हो।</p>
+      </div>
+
+      <div class="qa short">
+        <p class="q">प्रश्न ४: नेपाल र इस्ट इन्डिया कम्पनीबिच सुगौली सन्धि कहिले भएको थियो?</p>
+        <span class="a-label">उत्तर</span>
+        <p>नेपाल र इस्ट इन्डिया कम्पनीबिच सुगौली सन्धि <strong>सन् १८१६ मार्च ४ (वि.सं. १८७२)</strong> मा भएको थियो।</p>
+      </div>
+
+      <div class="qa short">
+        <p class="q">प्रश्न ५: दोस्रो विश्वयुद्धको तात्कालिक कारण के थियो?</p>
+        <span class="a-label">उत्तर</span>
+        <p>सन् १९३९ सेप्टेम्बर १ मा <strong>जर्मनीले पोल्यान्डमाथि गरेको सैन्य आक्रमण</strong> दोस्रो विश्वयुद्धको तात्कालिक कारण थियो।</p>
+      </div>
+    </div>
+
+    <!-- संक्षिप्त -->
+    <div id="medium-q">
+      <h3>संक्षिप्त प्रश्नोत्तरहरू (Short Answer — ५ अङ्क)</h3>
+
+      <div class="qa">
+        <p class="q">प्रश्न १: इतिहास लेखनका प्रमुख चार प्रवृत्तिको सङ्क्षेपमा परिचय दिनुहोस्।</p>
+        <span class="a-label">उत्तर</span>
+        <p>इतिहास लेखनका प्रमुख चार प्रवृत्तिका विशेषताहरू देहाय बमोजिम छन्:</p>
+        <ol>
+          <li><strong>साम्राज्यवादी/औपनिवेशिक प्रवृत्ति:</strong> पश्चिमा औपनिवेशिक शासकहरूको श्रेष्ठता स्थापित गर्ने र उपनिवेश बनाउने कार्यलाई न्यायोचित मान्ने दृष्टिकोण।</li>
+          <li><strong>राष्ट्रवादी प्रवृत्ति:</strong> साम्राज्यवादी दृष्टिकोणको खण्डन गर्दै राष्ट्रिय सार्वभौमसत्ता, मौलिक संस्कृति र गौरवशाली इतिहासको संरक्षण गर्ने दृष्टिकोण।</li>
+          <li><strong>माक्र्सवादी प्रवृत्ति:</strong> इतिहासलाई राजा-महाराजाको गाथा नभई उत्पादनका साधन, वर्गीय सङ्घर्ष र आर्थिक सम्बन्धको उपजका रूपमा व्याख्या गर्ने प्रवृत्ति।</li>
+          <li><strong>सबाल्टर्न प्रवृत्ति:</strong> इतिहासमा सीमान्तकृत, दलित, महिला, र श्रमिक वर्गको भूमिकालाई उजागर गर्दै इतिहासलाई तल्लो तहबाट हेर्ने आधुनिक दृष्टिकोण।</li>
+        </ol>
+      </div>
+
+      <div class="qa">
+        <p class="q">प्रश्न २: संयुक्त राष्ट्रसङ्घ (UN) को शान्ति स्थापना कार्यमा नेपालको भूमिकाको समीक्षा गर्नुहोस्।</p>
+        <span class="a-label">उत्तर</span>
+        <p>१५ डिसेम्बर १९५५ मा संयुक्त राष्ट्रसङ्घको सदस्य बनेको नेपालले विश्व शान्ति स्थापनामा ऐतिहासिक र प्रशंसनीय भूमिका निर्वाह गर्दै आएको छ:</p>
+        <ul>
+          <li><strong>शान्ति सेनामा निरन्तर योगदान:</strong> सन् १९५८ मा लेबनान (UNOGIL) बाट सुरु भएको नेपाली सेनाको शान्ति यात्रा आजसम्म निरन्तर जारी छ।</li>
+          <li><strong>दोस्रो ठुलो योगदानकर्ता राष्ट्र:</strong> विश्वका द्वन्द्वग्रस्त मुलुकहरूमा (जस्तै: कंगो, सुडान, लेबनान, हाइटी आदि) शान्ति सेना पठाउने राष्ट्रहरूमा नेपाल हाल विश्वमै दोस्रो ठुलो योगदानकर्ता राष्ट्र हो।</li>
+          <li><strong>व्यावसायिकता र तटस्थता:</strong> नेपाली शान्ति सैनिकहरूले आफ्नो अद्भूत साहस, तटस्थता, र स्थानीय जनतासँग घुलमिल हुने क्षमताका कारण अन्तर्राष्ट्रिय स्तरमा उच्च सम्मान पाएका छन्।</li>
+          <li><strong>महिला सैनिकको सहभागिता:</strong> नेपालले महिला शान्ति सैनिकहरू समेत पठाएर लैङ्गिक समावेशी शान्ति स्थापनामा महत्त्वपूर्ण योगदान दिएको छ।</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- लामो -->
+    <div id="long-q">
+      <h3>लामो उत्तरात्मक प्रश्न (Long Answer — ८ अङ्क, NEB ४-चरण ढाँचा)</h3>
+
+      <div class="qa">
+        <p class="q">प्रश्न: "औद्योगिक क्रान्ति र औपनिवेशिकताले आधुनिक विश्वलाई आर्थिक रूपमा समृद्ध बनाए तापनि यसले गम्भीर मानवीय र सामाजिक सङ्कटहरू सिर्जना गर्‍यो।" यस भनाइलाई पाठ्यपुस्तकका आधारमा विश्लेषणात्मक विवेचना गर्नुहोस्।</p>
+        <span class="a-label">उत्तर</span>
+
+        <h4>१. परिचय (Introduction)</h4>
+        <p>१८ औँ शताब्दीमा बेलायतबाट सुरु भएको <span class="hl">औद्योगिक क्रान्ति</span> र तत्पश्चात् पश्चिमा शक्तिहरूले एसिया, अफ्रिका र ल्याटिन अमेरिकामा विस्तार गरेको <span class="hl">औपनिवेशिकता</span> आधुनिक विश्व इतिहासका दुई सर्वाधिक प्रभावशाली घटना हुन्। यिनले उत्पादन प्रणाली, व्यापार र प्रविधिमा अभूतपूर्व फड्को मारेर आधुनिक विश्वको भौतिक जग बसाल्यो। तर, यस समृद्धिको पछाडि विश्वव्यापी शोषण, युद्ध, र सीमान्तकृत समुदायको उत्पीडन लुकेको थियो।</p>
+
+        <h4>२. मुख्य विश्लेषण तथा तर्क (Core Analysis &amp; Arguments)</h4>
+        <p>औद्योगिक क्रान्ति र औपनिवेशिकताको प्रभावलाई दुई विपरीत आयामबाट विश्लेषण गर्न सकिन्छ:</p>
+
+        <p><strong>आर्थिक समृद्धि र भौतिक विकासका पक्षहरू:</strong></p>
+        <ul>
+          <li><strong>उत्पादनमा वृद्धि:</strong> बाफको इन्जिन र मेसिनहरूको प्रयोगले कपडा, फलाम र खनिज उत्पादनमा तीव्र वृद्धि भयो, जसले आम मानिसका लागि वस्तुहरू सहज बनायो।</li>
+          <li><strong>यातायात र सञ्चारमा क्रान्ति:</strong> रेलमार्ग, बाफबाट चल्ने जलपोत, र टेलिफोनको विकासले सम्पूर्ण विश्वलाई आपसमा जोड्यो।</li>
+          <li><strong>पुँजी र बजारको विस्तार:</strong> अन्तर्राष्ट्रिय व्यापारको सञ्जाल फैलियो र आधुनिक बैंक तथा बजार प्रणालीको विकास भयो।</li>
+        </ul>
+
+        <p><strong>मानवीय र सामाजिक सङ्कटका पक्षहरू:</strong></p>
+        <ul>
+          <li><strong>औपनिवेशिक शोषण र भूभाग हडप्ने प्रवृत्ति:</strong> बेलायत, फ्रान्स जस्ता पश्चिमा शक्तिहरूले कच्चा पदार्थ प्राप्त गर्न र बजार कब्जा गर्न एसिया र अफ्रिकाका मुलुकहरूलाई आफ्नो उपनिवेश बनाए। नेपालले पनि सुगौली सन्धिसँगै आफ्नो ठुलो भूभाग गुमाउनु पर्‍यो।</li>
+          <li><strong>परम्परागत उद्योगको विनाश:</strong> एसिया (विशेष गरी भारत र नेपाल) का विश्वविख्यात घरेलु तथा हाते कपडा उद्योगहरू मेसिनबाट उत्पादित सस्तो सामानका कारण धराशायी भए।</li>
+          <li><strong>श्रमिक शोषण र वर्गीय खाडल:</strong> कलकारखानामा महिला र बालबालिकालाई दैनिक १४–१६ घण्टासम्म न्यून ज्यालामा खटाइयो, जसले गर्दा समाज पुँजीपति र अति विपन्न श्रमिक वर्गमा विभाजित भयो।</li>
+        </ul>
+
+        <h4>३. व्यावहारिक र ऐतिहासिक उदाहरण (Practical &amp; Historical Example)</h4>
+        <p>ऐतिहासिक रूपमा, बेलायती औपनिवेशिक नीतिले गर्दा भारतको सुती कपडा उद्योग ध्वस्त भयो र भारत कपासको कच्चा पदार्थ निर्यातक मात्र बन्यो। नेपालमा पनि राणाकालमा बेलायती निर्मित सामानको आयात बढेपछि रैथाने सीप र कुटीर उद्योगहरू लोप भए। त्यसै गरी, औपनिवेशिक प्रतिस्पर्धाकै कारण अविश्वास बढी अन्ततः प्रथम र दोस्रो विश्वयुद्ध जस्ता भयानक मानवीय विनाश निम्तिए।</p>
+
+        <h4>४. निष्कर्ष (Conclusion)</h4>
+        <p>निष्कर्षमा, औद्योगिक क्रान्ति र औपनिवेशिकताले आधुनिक विश्वलाई प्रविधि, यातायात र सञ्चारका दृष्टिले अभूतपूर्व समृद्धि र सुविधा प्रदान गर्‍यो। तर, यसले निष्पक्ष विकासको सट्टा औपनिवेशिक शोषण, वर्गीय असमानता र वातावरणीय विनाश जस्ता गम्भीर सङ्कटहरू जन्मायो। आजको २१ औँ शताब्दीमा दिगो विकास, न्यायोचित व्यापार, र मानव अधिकारको संरक्षणमार्फत मात्र औद्योगिक समृद्धि र सामाजिक न्यायबिच सन्तुलन कायम गर्न सकिन्छ।</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer">
+    ✦ कक्षा ११ · एकाई ६ · विश्वको इतिहास — मास्टर रिभिजन गाइड ✦
+  </div>
+
+</main>
+
+<!-- ================= SCROLL TOP ================= -->
+<button id="scrollTop" aria-label="माथि जानुहोस्" title="माथि जानुहोस्">▲</button>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+(function () {
+  "use strict";
+
+  const menuBtn   = document.getElementById('menuBtn');
+  const drawer    = document.getElementById('drawer');
+  const overlay   = document.getElementById('overlay');
+  const scrollTop = document.getElementById('scrollTop');
+  const tocLinks  = document.querySelectorAll('.toc-link');
+
+  /* ---------- Drawer ---------- */
+  function openDrawer(){
+    drawer.classList.add('open');
+    overlay.classList.add('show');
+    menuBtn.classList.add('active');
+    menuBtn.setAttribute('aria-expanded','true');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeDrawer(){
+    drawer.classList.remove('open');
+    overlay.classList.remove('show');
+    menuBtn.classList.remove('active');
+    menuBtn.setAttribute('aria-expanded','false');
+    document.body.style.overflow = '';
+  }
+  function toggleDrawer(){
+    drawer.classList.contains('open') ? closeDrawer() : openDrawer();
+  }
+
+  menuBtn.addEventListener('click', toggleDrawer);
+  overlay.addEventListener('click', closeDrawer);
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && drawer.classList.contains('open')) closeDrawer();
+  });
+
+  /* ---------- TOC smooth jump ---------- */
+  tocLinks.forEach(function(link){
+    link.addEventListener('click', function(e){
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (!target) return;
+
+      closeDrawer();
+
+      setTimeout(function(){
+        const y = target.getBoundingClientRect().top + window.pageYOffset - 84;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }, 220);
+    });
+  });
+
+  /* ---------- Scroll-top button ---------- */
+  function handleScroll(){
+    if (window.pageYOffset > 320) {
+      scrollTop.classList.add('show');
+    } else {
+      scrollTop.classList.remove('show');
+    }
+  }
+  window.addEventListener('scroll', handleScroll, { passive:true });
+  handleScroll();
+
+  scrollTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+
+</body>
+</html>
