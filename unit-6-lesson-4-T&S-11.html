@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>एकाइ ६, पाठ ४ – विश्वयुद्ध र शान्ति प्रयास (कक्षा ११)</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --indigo: #4338CA;
+            --indigo-deep: #312E81;
+            --indigo-light: #EEF2FF;
+            --teal: #0D9488;
+            --teal-deep: #134E4A;
+            --teal-light: #F0FDFA;
+            --coral: #F43F5E;
+            --coral-deep: #881337;
+            --coral-light: #FFF1F2;
+            --sky: #0284C7;
+            --sky-deep: #0C4A6E;
+            --sky-light: #F0F9FF;
+            --emerald: #059669;
+            --emerald-deep: #064E3B;
+            --emerald-light: #ECFDF5;
+            --purple: #8B5CF6;
+            --purple-deep: #5B21B6;
+            --purple-light: #F5F3FF;
+            --amber: #F59E0B;
+            --amber-deep: #78350F;
+            --amber-light: #FFFBEB;
+            --ink: #0F172A;
+            --soft: #475569;
+            --paper: #ffffff;
+            --line: #E2E8F0;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background:
+                radial-gradient(1200px 600px at 5% 0%, #E0F2FE 0%, transparent 55%),
+                radial-gradient(1100px 550px at 95% 3%, #EDE9FE 0%, transparent 55%),
+                radial-gradient(1200px 700px at 50% 100%, #CCFBF1 0%, transparent 55%),
+                linear-gradient(180deg, #F0F9FF 0%, #EEF2FF 45%, #F0FDFA 100%);
+            color: var(--ink);
+            padding: 16px 12px 30px;
+            line-height: 2;
+            scroll-behavior: smooth;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 32px;
+            box-shadow: 0 20px 60px rgba(67, 56, 202, 0.14);
+            padding: 28px 22px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        .container::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #4338CA 0%, #0D9488 25%, #0284C7 50%, #8B5CF6 75%, #F43F5E 100%);
+        }
+
+        /* ----- HEADER ----- */
+        .main-header {
+            border-bottom: 4px solid #E0E7FF;
+            padding-bottom: 16px;
+            margin-bottom: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .main-header h1 {
+            font-size: 2rem;
+            font-weight: 900;
+            line-height: 1.25;
+            background: linear-gradient(90deg, #312E81 0%, #0D9488 50%, #F43F5E 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: #4338CA;
+        }
+        .main-header h1 i {
+            -webkit-text-fill-color: #F43F5E;
+            color: #F43F5E;
+            margin-right: 10px;
+        }
+        .main-header .subtitle {
+            font-size: 1.16rem;
+            color: var(--soft);
+            font-weight: 600;
+            margin-top: 4px;
+        }
+        .badge-class {
+            background: linear-gradient(90deg, #4338CA, #0D9488);
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: 800;
+            padding: 4px 18px;
+            border-radius: 40px;
+            letter-spacing: 0.5px;
+            display: inline-block;
+            margin-left: 6px;
+            box-shadow: 0 3px 12px rgba(67, 56, 202, 0.35);
+        }
+
+        .credit-bar {
+            background: linear-gradient(90deg, #EEF2FF, #F0FDFA, #E0F2FE);
+            border-radius: 60px;
+            padding: 14px 28px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px 20px;
+            margin: 6px 0 24px;
+            border: 2px solid #C7D2FE;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .credit-bar .name {
+            color: var(--indigo-deep);
+            font-weight: 800;
+            font-size: 1.15rem;
+        }
+        .credit-bar .email { color: var(--teal-deep); font-weight: 700; }
+        .credit-bar i { color: var(--teal); margin-right: 6px; }
+
+        /* ----- TABLE OF CONTENTS ----- */
+        .toc-section {
+            background: linear-gradient(135deg, #312E81 0%, #0D9488 50%, #0284C7 100%);
+            border-radius: 20px;
+            padding: 18px 24px;
+            margin: 6px 0 28px;
+            box-shadow: 0 8px 24px rgba(67, 56, 202, 0.25);
+        }
+        .toc-section h3 {
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.36rem;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .toc-section h3 i { color: #FDE68A; font-size: 1.3rem; }
+        .toc-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 4px 16px;
+        }
+        .toc-grid a {
+            color: #EEF2FF;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16.5px;
+            padding: 4px 0 4px 6px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .toc-grid a:hover {
+            color: #FDE68A;
+            border-bottom-color: #FDE68A;
+            transform: translateX(4px);
+        }
+        .toc-grid a i { color: #FDE68A; font-size: 0.6rem; min-width: 14px; }
+
+        @media (max-width: 700px) {
+            .toc-grid { grid-template-columns: 1fr 1fr; }
+            .toc-grid a { font-size: 15px; }
+        }
+        @media (max-width: 480px) {
+            .toc-grid { grid-template-columns: 1fr; }
+            .toc-grid a { font-size: 14px; }
+        }
+
+        /* ----- SECTION HEADERS ----- */
+        .section-head {
+            font-size: 1.7rem;
+            font-weight: 900;
+            color: #ffffff;
+            background: linear-gradient(135deg, #312E81 0%, #4338CA 50%, #0284C7 100%);
+            margin: 42px 0 16px;
+            padding: 12px 22px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            scroll-margin-top: 80px;
+            box-shadow: 0 6px 20px rgba(67, 56, 202, 0.30);
+        }
+        .section-head:nth-of-type(2n) {
+            background: linear-gradient(135deg, #0D9488 0%, #0284C7 100%);
+            box-shadow: 0 6px 20px rgba(13, 148, 136, 0.30);
+        }
+        .section-head:nth-of-type(3n) {
+            background: linear-gradient(135deg, #F43F5E 0%, #8B5CF6 100%);
+            box-shadow: 0 6px 20px rgba(244, 63, 94, 0.30);
+        }
+        .section-head:nth-of-type(5n) {
+            background: linear-gradient(135deg, #8B5CF6 0%, #0D9488 100%);
+            box-shadow: 0 6px 20px rgba(139, 92, 246, 0.30);
+        }
+        .section-head i { font-size: 1.5rem; color: #FDE68A; }
+        .section-head .mark-badge {
+            color: var(--indigo-deep);
+            font-size: 0.7rem;
+            font-weight: 800;
+            padding: 3px 14px;
+            border-radius: 40px;
+            margin-left: 4px;
+            background: #ffffff;
+        }
+        .section-head .mark-badge.gold { background: #FDE68A; color: #78350F; }
+        .section-head .mark-badge.green { background: #A7F3D0; color: #064E3B; }
+        .section-head .mark-badge.purple { background: #DDD6FE; color: #3B0764; }
+        .section-head .mark-badge.blue { background: #BAE6FD; color: #0C4A6E; }
+        .section-head .mark-badge.pink { background: #FECDD3; color: #881337; }
+
+        .sub-head {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--indigo-deep);
+            margin: 28px 0 12px;
+            padding-left: 14px;
+            border-left: 6px solid var(--teal);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            scroll-margin-top: 80px;
+        }
+        .sub-head i { color: var(--teal); font-size: 1.1rem; }
+
+        .sub-head-sm {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--indigo-deep);
+            margin: 18px 0 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sub-head-sm i { color: var(--teal); }
+
+        /* ----- CONTENT BOXES ----- */
+        .content-box {
+            border-radius: 16px;
+            padding: 20px 26px;
+            margin: 14px 0 18px;
+            border-left: 6px solid var(--indigo);
+            font-weight: 500;
+            line-height: 2;
+        }
+        .content-box p,
+        .content-box ul,
+        .content-box ol,
+        .content-box li {
+            font-size: 1.19rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .content-box ul,
+        .content-box ol { padding-left: 28px; margin: 8px 0 8px; }
+        .content-box li { margin-bottom: 6px; }
+        .content-box strong { color: var(--indigo-deep); font-weight: 900; }
+
+        .content-box.brown-light   { border-left-color: var(--indigo);  background: #EEF2FF; }
+        .content-box.amber-light   { border-left-color: var(--amber);   background: #FFFBEB; }
+        .content-box.blue-light    { border-left-color: var(--sky);     background: #F0F9FF; }
+        .content-box.green-light   { border-left-color: var(--emerald); background: #ECFDF5; }
+        .content-box.purple-light  { border-left-color: var(--purple);  background: #F5F3FF; }
+        .content-box.teal-light    { border-left-color: var(--teal);    background: #F0FDFA; }
+        .content-box.pink-light    { border-left-color: var(--coral);   background: #FFF1F2; }
+        .content-box.gold-light    { border-left-color: var(--amber);   background: #FFFBEB; }
+
+        /* ----- TABLES ----- */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 16px 0 14px;
+            border-radius: 14px;
+            border: 2px solid #C7D2FE;
+            box-shadow: 0 4px 16px rgba(67, 56, 202, 0.08);
+        }
+        table { width: 100%; border-collapse: collapse; font-size: 1.05rem; min-width: 320px; }
+        th, td {
+            padding: 12px 16px;
+            border: 1px solid #C7D2FE;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background: linear-gradient(135deg, #312E81 0%, #4338CA 100%);
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.08rem;
+        }
+        td { font-weight: 500; font-size: 1.05rem; }
+        tbody tr:nth-child(even) { background: #EEF2FF; }
+        tbody tr:hover { background: #E0E7FF; }
+        .table-caption {
+            background: linear-gradient(90deg, #EEF2FF, #F0FDFA);
+            padding: 10px 18px;
+            font-weight: 700;
+            font-size: 1.08rem;
+            color: var(--indigo-deep);
+            border-bottom: 2px solid #C7D2FE;
+        }
+
+        /* ----- Q&A BLOCKS ----- */
+        .qa-block {
+            border-radius: 16px;
+            padding: 18px 24px;
+            margin: 14px 0 18px;
+            border-left: 6px solid var(--indigo);
+        }
+        .qa-block.color1 { border-left-color: var(--indigo);  background: #EEF2FF; }
+        .qa-block.color2 { border-left-color: var(--sky);     background: #F0F9FF; }
+        .qa-block.color3 { border-left-color: var(--emerald); background: #ECFDF5; }
+        .qa-block.color4 { border-left-color: var(--purple);  background: #F5F3FF; }
+        .qa-block.color5 { border-left-color: var(--amber);   background: #FFFBEB; }
+        .qa-block.color6 { border-left-color: var(--teal);    background: #F0FDFA; }
+        .qa-block.color7 { border-left-color: var(--coral);   background: #FFF1F2; }
+        .qa-block.color8 { border-left-color: #9333EA;        background: #FAF5FF; }
+
+        .qa-block .q {
+            font-weight: 900;
+            color: var(--indigo-deep);
+            display: flex;
+            gap: 10px;
+            align-items: baseline;
+            font-size: 1.22rem;
+        }
+        .qa-block .q .qnum {
+            color: var(--teal);
+            font-weight: 900;
+            min-width: 30px;
+        }
+        .qa-block .a {
+            margin-top: 6px;
+            padding-left: 46px;
+            color: #1e2a3a;
+            font-weight: 500;
+            font-size: 1.19rem;
+        }
+        .qa-block .a ul,
+        .qa-block .a ol { padding-left: 24px; margin: 6px 0 6px; }
+        .qa-block .a li { margin-bottom: 5px; font-weight: 500; }
+        .qa-block .a strong { color: var(--indigo-deep); font-weight: 900; }
+        .qa-block .a .step-title {
+            font-weight: 700;
+            color: var(--teal-deep);
+            font-size: 1.1rem;
+        }
+
+        /* ----- GLOSSARY GRID ----- */
+        .glossary-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin: 16px 0 8px;
+        }
+        .glossary-item {
+            background: #F8FAFC;
+            border-radius: 12px;
+            padding: 14px 18px;
+            border-left: 5px solid var(--indigo);
+            transition: transform .2s;
+        }
+        .glossary-item:nth-child(4n+1) { border-left-color: var(--indigo); }
+        .glossary-item:nth-child(4n+2) { border-left-color: var(--teal); }
+        .glossary-item:nth-child(4n+3) { border-left-color: var(--coral); }
+        .glossary-item:nth-child(4n)   { border-left-color: var(--sky); }
+        .glossary-item:hover { transform: translateY(-2px); }
+        .glossary-item strong {
+            color: var(--indigo-deep);
+            font-size: 1.15rem;
+            font-weight: 900;
+        }
+        .glossary-item p {
+            margin-top: 3px;
+            font-size: 1.125rem;
+            color: #2d3a4a;
+            font-weight: 500;
+        }
+
+        /* ----- FLOW CHART (CSS) ----- */
+        .mermaid-flow {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            margin: 16px 0;
+            padding: 18px 12px;
+            background: linear-gradient(135deg, #EEF2FF, #F0FDFA, #F0F9FF);
+            border-radius: 20px;
+            border: 2px dashed var(--teal);
+        }
+        .mermaid-step {
+            background: #ffffff;
+            padding: 8px 22px;
+            border-radius: 40px;
+            font-weight: 800;
+            font-size: 1rem;
+            color: var(--indigo-deep);
+            box-shadow: 0 3px 10px rgba(67, 56, 202, 0.15);
+            border: 2px solid var(--indigo);
+            text-align: center;
+            min-width: 160px;
+        }
+        .mermaid-step.root {
+            background: linear-gradient(135deg, #312E81, #0D9488);
+            color: #ffffff;
+            border-color: transparent;
+            box-shadow: 0 6px 18px rgba(67, 56, 202, 0.35);
+        }
+        .mermaid-step.rise { border-color: var(--emerald); color: var(--emerald-deep); }
+        .mermaid-step.decline { border-color: var(--coral); color: var(--coral-deep); }
+        .mermaid-arrow {
+            font-size: 1.6rem;
+            color: var(--teal);
+            line-height: 1;
+            font-weight: 800;
+        }
+        @media (max-width: 600px) {
+            .mermaid-step { font-size: 0.85rem; padding: 6px 14px; min-width: 120px; }
+        }
+        @media (min-width: 768px) {
+            .mermaid-flow {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 4px 14px;
+            }
+        }
+
+        /* ----- MNEMONIC CARD ----- */
+        .mnemonic-card {
+            background: linear-gradient(135deg, #FFFBEB, #FEF3C7);
+            border-radius: 14px;
+            padding: 16px 22px;
+            border: 2px solid #FDE68A;
+            border-left: 6px solid var(--amber);
+            margin: 12px 0;
+            box-shadow: 0 4px 14px rgba(245, 158, 11, 0.10);
+        }
+        .mnemonic-card .mn-title {
+            font-weight: 900;
+            color: var(--amber-deep);
+            font-size: 1.12rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+        .mnemonic-card .mn-title i { color: var(--amber); }
+        .mnemonic-card .mn-code {
+            display: inline-block;
+            background: linear-gradient(90deg, #F59E0B, #F43F5E);
+            color: #ffffff;
+            font-weight: 900;
+            padding: 2px 14px;
+            border-radius: 30px;
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+        .mnemonic-card p,
+        .mnemonic-card li {
+            font-weight: 500;
+            font-size: 1.08rem;
+            margin-bottom: 4px;
+        }
+        .mnemonic-card ul { padding-left: 24px; }
+        .mnemonic-card strong { color: var(--indigo-deep); font-weight: 900; }
+
+        /* ----- ACTIVITY BOX ----- */
+        .activity-box {
+            background: linear-gradient(135deg, #ECFDF5, #F0FDFA);
+            border-radius: 16px;
+            padding: 18px 22px;
+            border: 2px solid #A7F3D0;
+            margin: 12px 0;
+            border-left: 6px solid var(--emerald);
+        }
+        .activity-box .act-title {
+            font-weight: 900;
+            color: var(--emerald-deep);
+            font-size: 1.1rem;
+        }
+        .activity-box p,
+        .activity-box li {
+            font-weight: 500;
+            font-size: 1.12rem;
+        }
+        .activity-box ul,
+        .activity-box ol { padding-left: 24px; }
+
+        /* ----- DIALOGUE BOX (for संवाद) ----- */
+        .dialogue-box {
+            background: linear-gradient(135deg, #F0F9FF, #EEF2FF);
+            border-radius: 16px;
+            padding: 20px 24px;
+            margin: 14px 0;
+            border: 2px solid #BAE6FD;
+            border-left: 6px solid var(--sky);
+        }
+        .dialogue-box .speaker {
+            font-weight: 900;
+            color: var(--sky-deep);
+            font-size: 1.12rem;
+            margin-bottom: 2px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .dialogue-box .speaker i {
+            color: var(--sky);
+            font-size: 1rem;
+        }
+        .dialogue-box .line {
+            font-size: 1.12rem;
+            font-weight: 500;
+            color: #2d3a4a;
+            margin: 0 0 12px 0;
+            padding-left: 26px;
+            line-height: 1.85;
+        }
+
+        /* ----- SCROLL UP BUTTON ----- */
+        #scrollUpBtn {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            background: linear-gradient(135deg, #312E81, #0D9488);
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            box-shadow: 0 6px 24px rgba(67, 56, 202, 0.45);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            font-weight: 800;
+        }
+        #scrollUpBtn.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        #scrollUpBtn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 8px 30px rgba(13, 148, 136, 0.55);
+        }
+
+        /* ----- FOOTER ----- */
+        .footer-copy {
+            margin-top: 40px;
+            padding: 22px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #312E81 0%, #0D9488 50%, #0284C7 100%);
+            color: #ffffff;
+            text-align: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 28px;
+            font-weight: 700;
+            font-size: 0.98rem;
+        }
+        .footer-copy i { color: #FDE68A; margin-right: 6px; }
+        .footer-copy .highlight { font-weight: 800; color: #FDE68A; }
+
+        hr {
+            border: none;
+            border-top: 3px dotted #C7D2FE;
+            margin: 28px 0 10px;
+        }
+
+        .tip-box {
+            background: linear-gradient(135deg, #312E81 0%, #0D9488 100%);
+            color: #ffffff;
+            border-radius: 14px;
+            padding: 16px 22px;
+            margin: 12px 0;
+            font-weight: 500;
+            font-size: 1.1rem;
+            box-shadow: 0 6px 20px rgba(49, 46, 129, 0.30);
+        }
+        .tip-box i { margin-right: 8px; color: #FDE68A; }
+        .tip-box strong { color: #FDE68A; }
+
+        /* ----- RESPONSIVE ----- */
+        @media (max-width: 600px) {
+            .container { padding: 16px 12px 24px; border-radius: 20px; }
+            .main-header h1 { font-size: 1.5rem; }
+            .section-head { font-size: 1.35rem; padding: 10px 16px; }
+            .sub-head { font-size: 1.15rem; }
+            .qa-block .a { padding-left: 12px; }
+            .qa-block .q { font-size: 1.05rem; flex-wrap: wrap; }
+            .credit-bar {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+                font-size: 0.9rem;
+                padding: 10px 16px;
+            }
+            .glossary-grid { grid-template-columns: 1fr; }
+            #scrollUpBtn {
+                width: 50px; height: 50px; font-size: 1.3rem;
+                bottom: 18px; right: 18px;
+            }
+            .toc-section { padding: 14px 16px; }
+            .content-box { padding: 14px 16px; }
+            .content-box p,
+            .content-box ul,
+            .content-box ol,
+            .content-box li { font-size: 1.02rem; }
+            .qa-block .a { font-size: 1.02rem; }
+            table { font-size: 0.9rem; }
+            th, td { font-size: 0.9rem; padding: 6px 8px; }
+            .glossary-item strong { font-size: 1.05rem; }
+            .glossary-item p { font-size: 0.98rem; }
+            .activity-box p,
+            .activity-box li { font-size: 1.02rem; }
+            .mnemonic-card p,
+            .mnemonic-card li { font-size: 1.0rem; }
+            .mermaid-step { font-size: 0.8rem; padding: 4px 12px; min-width: 100px; }
+            .toc-grid a { font-size: 15px; }
+            .dialogue-box .speaker { font-size: 1.02rem; }
+            .dialogue-box .line { font-size: 1.02rem; padding-left: 20px; }
+        }
+        @media (min-width: 768px) {
+            .container { padding: 36px 46px 50px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===== HEADER ===== -->
+        <div class="main-header">
+            <div>
+                <h1>
+                    <i class="fas fa-dove"></i>
+                    एकाइ ६, पाठ ४: विश्वयुद्ध र शान्ति प्रयास
+                </h1>
+                <div class="subtitle">
+                    कक्षा ११ · सामाजिक अध्ययन तथा जीवनोपयोगी शिक्षा
+                    <span class="badge-class"><i class="fas fa-check-circle"></i> परीक्षा विशेष क्याप्सुल</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== CREDIT BAR ===== -->
+        <div class="credit-bar">
+            <span>
+                <i class="fas fa-user-edit"></i>
+                <span class="name">Prepared by: Narayan Sir</span>
+            </span>
+            <span>
+                <i class="fas fa-envelope"></i>
+                <span class="email">nregmi511@gmail.com</span>
+            </span>
+            <span>
+                <i class="fas fa-copyright"></i>
+                कक्षा ११ – एकाइ ६, पाठ ४
+            </span>
+        </div>
+
+        <!-- ===== TABLE OF CONTENTS ===== -->
+        <div class="toc-section" id="toc">
+            <h3><i class="fas fa-list-ul"></i> विषयसूची</h3>
+            <div class="toc-grid">
+                <a href="#section1"><i class="fas fa-chevron-right"></i> पारिभाषिक शब्दावली</a>
+                <a href="#section2"><i class="fas fa-chevron-right"></i> विस्तृत प्राज्ञिक नोट</a>
+                <a href="#section3"><i class="fas fa-chevron-right"></i> क्रियाकलाप समाधान</a>
+                <a href="#section4"><i class="fas fa-chevron-right"></i> अभ्यास समाधान</a>
+                <a href="#section5"><i class="fas fa-chevron-right"></i> परीक्षा उपयोगी Q&amp;A</a>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== १. पारिभाषिक शब्दावली ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section1">
+            <i class="fas fa-book-open"></i>
+            १. विषयगत पारिभाषिक शब्दावली
+            <span class="mark-badge blue">Glossary</span>
+        </div>
+
+        <div class="glossary-grid">
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#0D9488; margin-right:4px;"></i> प्रथम विश्वयुद्ध (First World War)</strong>
+                <p>मित्रराष्ट्र (Allies) र धुरीराष्ट्र (Central Powers) बिच सन् १९१४–१९१८ सम्म ४ वर्ष ३ महिनासम्म चलेको पहिलो विश्वव्यापी विनाशकारी महायुद्ध।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#0D9488; margin-right:4px;"></i> दोस्रो विश्वयुद्ध (Second World War)</strong>
+                <p>मित्रराष्ट्र र धुरीराष्ट्र (इटाली, जर्मनी, जापान) बिच सन् १९३९–१९४५ मा परमाणु हतियारको प्रयोगसमेत भई अकल्पनीय जनधनको क्षति गराउने मानव इतिहासको सबैभन्दा ठुलो महायुद्ध।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#0D9488; margin-right:4px;"></i> मित्रराष्ट्र समूह (Allied Powers)</strong>
+                <p>दुवै विश्वयुद्धमा विजेता बनेका प्रमुख शक्ति राष्ट्रहरूको गठबन्धन (जस्तै: बेलायत, फ्रान्स, रुस/सोभियत सङ्घ, अमेरिका आदि)।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#0D9488; margin-right:4px;"></i> धुरीराष्ट्र समूह (Axis/Central Powers)</strong>
+                <p>प्रथम विश्वयुद्धमा जर्मनी, अस्ट्रिया-हङ्गेरी, ओटोमन साम्राज्य र दोस्रो विश्वयुद्धमा जर्मनी, इटाली र जापानको नेतृत्वमा रहेको विरोधी सैनिक गठबन्धन।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#0D9488; margin-right:4px;"></i> भर्साइल्सको सन्धि (Treaty of Versailles)</strong>
+                <p>प्रथम विश्वयुद्धपछि सन् १९१९ मा फ्रान्सको पेरिस (भर्साइल्स दरबार) मा विजेता मित्रराष्ट्रहरूद्वारा पराजित जर्मनीमाथि लादिएको अत्यन्तै अपमानजनक र कठोर शान्ति सम्झौता।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#0D9488; margin-right:4px;"></i> राष्ट्रसङ्घ (League of Nations)</strong>
+                <p>प्रथम विश्वयुद्धपछि सन् १९२० मा भावी युद्ध रोक्न र विश्व शान्ति कायम गर्न अमेरिकी राष्ट्रपति वुड्रो विल्सनको पहलमा स्थापित पहिलो अन्तर्राष्ट्रिय संस्था।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#0D9488; margin-right:4px;"></i> संयुक्त राष्ट्रसङ्घ (United Nations)</strong>
+                <p>दोस्रो विश्वयुद्धको विनाशपछि विश्वमा दिगो शान्ति, सुरक्षा, र अन्तर्राष्ट्रिय सहकार्य प्रवर्द्धन गर्न सन् १९४५ अक्टोबर २४ मा स्थापित अन्तर्राष्ट्रिय संस्था।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#0D9488; margin-right:4px;"></i> शीतयुद्ध (Cold War)</strong>
+                <p>दोस्रो विश्वयुद्धपछि अमेरिका (पुँजीवादी) र सोभियत सङ्घ (साम्यवादी) बिच प्रत्यक्ष युद्ध नभई वैचारिक, राजनीतिक र सैन्य तनावका रूपमा चलेको प्रतिस्पर्धात्मक अवस्था।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#0D9488; margin-right:4px;"></i> गुटनिरपेक्ष आन्दोलन (NAM)</strong>
+                <p>शीतयुद्धको समयमा कुनै पनि महाशक्ति सैन्य गुटमा संलग्न नभई स्वतन्त्र र असंलग्न परराष्ट्र नीति अपनाउने राष्ट्रहरूको अन्तर्राष्ट्रिय अभियान।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#0D9488; margin-right:4px;"></i> निशस्त्रीकरण (Disarmament)</strong>
+                <p>विश्वमा युद्धको जोखिम न्यूनीकरण गर्न घातक तथा आणविक हतियारहरूको उत्पादन, भण्डारण र प्रयोगमा नियन्त्रण वा कटौती गर्ने प्रक्रिया।</p>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== २. विस्तृत प्राज्ञिक नोट ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section2">
+            <i class="fas fa-book"></i>
+            २. विस्तृत प्राज्ञिक नोट
+            <span class="mark-badge gold">Detailed Notes</span>
+        </div>
+
+        <!-- २.१ WWI -->
+        <div class="sub-head">
+            <i class="fas fa-shield-halved"></i>
+            २.१ प्रथम विश्वयुद्ध (१९१४ जुलाई २८ – १९१८ नोभेम्बर ११)
+        </div>
+
+        <div class="content-box amber-light">
+            <p><strong>प्रमुख कारणहरू:</strong></p>
+            <ul>
+                <li><strong>युरोपेली राष्ट्रहरूबिच गुटबन्दी:</strong> Triple Alliance (जर्मनी, अस्ट्रिया-हङ्गेरी, इटाली) र Triple Entente (बेलायत, फ्रान्स, रुस) बिचको प्रतिशोध।</li>
+                <li><strong>साम्राज्यवाद र औपनिवेशिक प्रतिस्पर्धा:</strong> नयाँ बजार र कच्चा पदार्थ कब्जा गर्ने होडबाजी।</li>
+                <li><strong>उग्र राष्ट्रवाद र सैन्यीकरण:</strong> हतियारको होडबाजी र आफ्नै राष्ट्र श्रेष्ठ रहेको अटोक्रेटिक सोच।</li>
+                <li><strong>तत्कालिक कारण:</strong> सन् १९१४ जुन २८ मा अस्ट्रियाका राजकुमार फ्रान्सिस फर्डिनान्ड र उनकी पत्नी सोफीको बोस्नियाको राजधानी सेराजेभोमा सर्बियन युवा ग्याभ्रिलो प्रिन्सिपद्वारा हत्या।</li>
+            </ul>
+        </div>
+
+        <div class="content-box pink-light">
+            <p><strong>प्रमुख परिणामहरू:</strong></p>
+            <ul>
+                <li>अकल्पनीय जनधनको क्षति (करिब २ करोड मानिसको मृत्यु र २ करोडभन्दा बढी घाइते)।</li>
+                <li>युरोपका चार महान् साम्राज्यहरू/राजतन्त्रहरूको पतन (जर्मनी, रुस, अस्ट्रिया-हङ्गेरी, र ओटोमन साम्राज्य)।</li>
+                <li>भर्साइल्सको अपमानजनक सन्धि (१९१९) र युरोपको राजनीतिक भूगोलमा व्यापक फेरबदल।</li>
+                <li>अन्तर्राष्ट्रिय शान्ति संस्था राष्ट्रसङ्घ (League of Nations) को स्थापना (१९२०)।</li>
+            </ul>
+        </div>
+
+        <div class="content-box green-light">
+            <p><strong>नेपालको भूमिका:</strong></p>
+            <p>तत्कालिक राणा प्रधानमन्त्री चन्द्र शमशेरको नेतृत्वमा नेपालले बेलायतलाई गोर्खाली सैनिक (करिब २ लाख) र आर्थिक सहायता उपलब्ध गराई मित्रराष्ट्रहरूको विजयमा अभूतपूर्व योगदान पुर्‍याएको थियो।</p>
+        </div>
+
+        <!-- २.२ WWII -->
+        <div class="sub-head">
+            <i class="fas fa-bomb"></i>
+            २.२ दोस्रो विश्वयुद्ध (१९३९ सेप्टेम्बर १ – १९४५ सेप्टेम्बर २)
+        </div>
+
+        <div class="content-box amber-light">
+            <p><strong>प्रमुख कारणहरू:</strong></p>
+            <ul>
+                <li><strong>भर्साइल्स सन्धिको असन्तोष:</strong> जर्मनीमाथि लादिएको अपमानजनक सर्तले प्रतिशोधको भावना जन्माउनु।</li>
+                <li><strong>फासीवाद र नाजीवादको उदय:</strong> इटालीमा मुसोलिनी र जर्मनीमा हिटलरको उग्र तानाशाही र विस्तारवादी नीति।</li>
+                <li><strong>राष्ट्रसङ्घको असफलता:</strong> शक्तिशाली राष्ट्रहरूको मिचाह प्रवृत्ति रोक्न नसक्नु।</li>
+                <li><strong>तत्कालिक कारण:</strong> सन् १९३९ सेप्टेम्बर १ मा जर्मनीले पोल्यान्डमाथि गरेको अचानक सैनिक आक्रमण।</li>
+            </ul>
+        </div>
+
+        <div class="content-box pink-light">
+            <p><strong>प्रमुख परिणामहरू:</strong></p>
+            <ul>
+                <li>मानव इतिहासकै भयानक विनाश (करिब ६ देखि ८ करोड मानिसको मृत्यु, हिरोसिमा र नागासाकीमा एटम बमको विनाश)।</li>
+                <li>युरोपेली साम्राज्यवादी शक्तिहरूको पतन र अमेरिका तथा सोभियत सङ्घ (USSR) को महाशक्तिका रूपमा उदय।</li>
+                <li>संयुक्त राष्ट्रसङ्घ (United Nations) को स्थापना (१९४५ अक्टोबर २४)।</li>
+                <li>विश्वव्यापी औपनिवेशिकताको अन्त्य र एसिया-अफ्रिकामा नयाँ सार्वभौम राष्ट्रहरूको उदय।</li>
+                <li>अमेरिका र सोभियत सङ्घबिच 'शीतयुद्ध' (Cold War) को सुरुवात।</li>
+            </ul>
+        </div>
+
+        <div class="content-box green-light">
+            <p><strong>नेपालको भूमिका:</strong></p>
+            <p>प्रधानमन्त्री जुद्ध शमशेरको समयमा नेपालले पुनः बेलायतलाई सैनिक सहयोग (बर्मा, असम लगायतका क्षेत्रमा गोर्खाली सैनिक परिचालन) पठायो। गोर्खाली सैनिकहरूले अदम्य साहस प्रदर्शन गरी भिक्टोरिया क्रस लगायतका उच्च सैनिक पदक प्राप्त गरे।</p>
+        </div>
+
+        <!-- २.३ Comparison Table -->
+        <div class="sub-head">
+            <i class="fas fa-scale-balanced"></i>
+            २.३ प्रथम र दोस्रो विश्वयुद्धबिचको तुलनात्मक तालिका
+        </div>
+
+        <div class="table-wrap">
+            <div class="table-caption"><i class="fas fa-table"></i> दुई विश्वयुद्धको तुलना</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width:24%;">तुलनाको आधार</th>
+                        <th style="width:38%;">प्रथम विश्वयुद्ध (WW I)</th>
+                        <th style="width:38%;">दोस्रो विश्वयुद्ध (WW II)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>अवधि</strong></td>
+                        <td>सन् १९१४ देखि १९१८ (४ वर्ष ३ महिना)</td>
+                        <td>सन् १९३९ देखि १९४५ (६ वर्ष)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>मुख्य विरोधी गुटहरू</strong></td>
+                        <td>मित्रराष्ट्र vs. धुरीराष्ट्र (Central Powers)</td>
+                        <td>मित्रराष्ट्र vs. धुरीराष्ट्र (Axis Powers — इटाली, जर्मनी, जापान)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>तत्कालिक कारण</strong></td>
+                        <td>सेराजेभो हत्याकाण्ड (१९१४ जुन २८)</td>
+                        <td>जर्मनीद्वारा पोल्यान्डमाथि आक्रमण (१९३९ सेप्टेम्बर १)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>हतियारको प्रयोग</strong></td>
+                        <td>ट्याङ्क, विषालु ग्यास, र हवाईजहाजको सुरुवात</td>
+                        <td>एटम बम (आणविक हतियार), अत्याधुनिक फाइटर जेट र रडार</td>
+                    </tr>
+                    <tr>
+                        <td><strong>स्थापित शान्ति संस्था</strong></td>
+                        <td>राष्ट्रसङ्घ (League of Nations — १९२०)</td>
+                        <td>संयुक्त राष्ट्रसङ्घ (United Nations — १९४५)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="mnemonic-card">
+            <div class="mn-title"><i class="fas fa-lightbulb"></i> घोक्ने सुत्र — दुई विश्वयुद्धको स्मरण</div>
+            <div class="mn-code">सेराजेभो → १९१४ → भर्साइल्स → राष्ट्रसङ्घ → पोल्यान्ड → १९३९ → एटम → UN</div>
+            <ul>
+                <li><strong>सेराजेभो (१९१४):</strong> WWI को तत्कालिक कारण</li>
+                <li><strong>भर्साइल्स (१९१९):</strong> WWI पछिको अपमानजनक सन्धि</li>
+                <li><strong>राष्ट्रसङ्घ (१९२०):</strong> पहिलो अन्तर्राष्ट्रिय शान्ति संस्था</li>
+                <li><strong>पोल्यान्ड (१९३९):</strong> WWII को तत्कालिक कारण</li>
+                <li><strong>एटम (१९४५):</strong> हिरोसिमा-नागासाकी</li>
+                <li><strong>UN (१९४५):</strong> संयुक्त राष्ट्रसङ्घको स्थापना</li>
+            </ul>
+        </div>
+
+        <!-- २.४ UN -->
+        <div class="sub-head">
+            <i class="fas fa-handshake-angle"></i>
+            २.४ अन्तर्राष्ट्रिय शान्ति प्रयास र संयुक्त राष्ट्रसङ्घ (UN)
+        </div>
+
+        <div class="content-box blue-light">
+            <p><strong>राष्ट्रसङ्घ (League of Nations):</strong> सन् १९२० जनवरी १० मा स्थापना भए तापनि अमेरिका सदस्य नबन्नु, आफ्नै स्थायी सेना नहुनु र शक्तिशाली राष्ट्रहरूको आक्रमण रोक्न नसक्दा दोस्रो विश्वयुद्ध रोक्न असफल भयो।</p>
+        </div>
+
+        <div class="content-box teal-light">
+            <p><strong>संयुक्त राष्ट्रसङ्घ (UN):</strong> सन् १९४५ अक्टोबर २४ मा ५१ संस्थापक सदस्य राष्ट्रहरूमार्फत स्थापना।</p>
+            <ul>
+                <li><strong>प्रमुख ६ अङ्गहरू:</strong> महासभा, सुरक्षा परिषद्, आर्थिक तथा सामाजिक परिषद्, ट्रष्टीसिप काउन्सिल, अन्तर्राष्ट्रिय न्यायालय, र सचिवालय।</li>
+                <li><strong>मुख्य उद्देश्यहरू:</strong> अन्तर्राष्ट्रिय शान्ति र सुरक्षा कायम गर्ने, राष्ट्रहरूबिच मैत्रीपूर्ण सम्बन्ध विकास गर्ने, र मानव अधिकारको संरक्षण गर्ने।</li>
+            </ul>
+        </div>
+
+        <div class="content-box purple-light">
+            <p><strong>नेपाल र संयुक्त राष्ट्रसङ्घ:</strong></p>
+            <ul>
+                <li>नेपाल सन् १९५५ डिसेम्बर १४ मा 'प्याकेज डिल' (Package Deal) अन्तर्गत संयुक्त राष्ट्रसङ्घको सदस्य बनेको हो।</li>
+                <li>नेपालले सन् १९५८ देखि युएन शान्ति सेना (UN Peacekeeping Operations) मा आफ्ना सुरक्षाकर्मी पठाई विश्वका द्वन्द्वग्रस्त क्षेत्रमा नीलो हेल्मेटधारी शान्ति सैनिकका रूपमा दोस्रो ठुलो योगदानकर्ता राष्ट्र बन्न सफल भएको छ।</li>
+                <li>नेपाल असंलग्न परराष्ट्र नीति र पञ्चशीलका सिद्धान्तप्रति दृढ प्रतिबद्ध रहँदै आएको छ।</li>
+            </ul>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ३. क्रियाकलाप समाधान ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section3">
+            <i class="fas fa-pen-to-square"></i>
+            ३. क्रियाकलापको पूर्ण समाधान
+            <span class="mark-badge green">Activities</span>
+        </div>
+
+        <!-- Activity 1 -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-clipboard-question"></i> क्रियाकलाप १: प्रथम र दोस्रो विश्वयुद्धमा नेपालको भूमिका र गोर्खाली सैनिकहरूको योगदानबारे संक्षिप्त प्रतिवेदन</p>
+            <ul>
+                <li><strong>शीर्षक:</strong> विश्वयुद्धमा नेपालको योगदान र गोर्खाली वीरता</li>
+                <li><strong>परिचय:</strong> नेपाल भूपरिवेष्ठित र सानो राष्ट्र भए तापनि प्रथम र दोस्रो विश्वयुद्धमा नेपालले खेलेको सैन्य भूमिका ऐतिहासिक र गौरवपूर्ण छ।</li>
+                <li><strong>मुख्य भूमिका र योगदान:</strong>
+                    <ol>
+                        <li><strong>सैनिक सहायता:</strong> प्रथम विश्वयुद्धमा तत्कालीन प्रधानमन्त्री चन्द्र शमशेरले र दोस्रो विश्वयुद्धमा जुद्ध शमशेरले बेलायती मित्रराष्ट्रहरूलाई हजारौँ गोर्खाली सैनिक पठाएर सहयोग गरे।</li>
+                        <li><strong>वीरताको प्रदर्शन:</strong> फ्रान्स, ग्यालिपोली, बर्मा, र सिंगापुर जस्ता कठिन मोर्चामा गोर्खाली सैनिकहरूले "काथर हुनुभन्दा मर्नु राम्रो" भन्ने मूलमन्त्रका साथ अदम्य साहस देखाए।</li>
+                        <li><strong>अन्तर्राष्ट्रिय सम्मान:</strong> दुवै विश्वयुद्धमा उत्कृष्ट वीरता प्रदर्शन गरेबापत थुप्रै गोर्खाली सैनिकहरूले बेलायतको सर्वोच्च सैनिक सम्मान 'भिक्टोरिया क्रस' र 'मिलिट्री क्रस' प्राप्त गरे।</li>
+                    </ol>
+                </li>
+                <li><strong>निष्कर्ष:</strong> विश्वयुद्धमा नेपालको प्रत्यक्ष स्वार्थ नरहे तापनि गोर्खालीहरूको निडरता र इमानदारिताले नेपाललाई विश्वभर 'वीर गोर्खालीको देश' भनेर चिनाउन सफल भयो।</li>
+            </ul>
+        </div>
+
+        <!-- Activity 2 — Dialogue -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-comments"></i> क्रियाकलाप २: संयुक्त राष्ट्रसङ्घ (UN) र विश्व शान्तिमा नेपालको भूमिकाबारे दुई साथीबिचको संवाद</p>
+            <p style="font-weight:700; color:var(--emerald-deep); margin-top:8px;">पात्रहरू: सुगम र सुप्रिया</p>
+        </div>
+
+        <div class="dialogue-box">
+            <div class="speaker"><i class="fas fa-user"></i> सुगम:</div>
+            <p class="line">नमस्ते सुप्रिया! हिजो सामाजिक कक्षामा सरले संयुक्त राष्ट्रसङ्घ (UN) को बारेमा पढाउनुभएको थियो, तिमीलाई यसको मुख्य काम के लाग्यो?</p>
+
+            <div class="speaker"><i class="fas fa-user"></i> सुप्रिया:</div>
+            <p class="line">नमस्ते सुगम! संयुक्त राष्ट्रसङ्घको सबैभन्दा ठुलो र मुख्य काम त विश्वमा तेस्रो विश्वयुद्ध हुन नदिनु र द्वन्द्वग्रस्त देशहरूमा शान्ति कायम गर्नु हो।</p>
+
+            <div class="speaker"><i class="fas fa-user"></i> सुगम:</div>
+            <p class="line">एकदम सही भन्यौ! अनि नेपालले पनि युएन शान्ति सेना (UN Peacekeeping) मा ठुलो योगदान दिएको छ नि, होइन?</p>
+
+            <div class="speaker"><i class="fas fa-user"></i> सुप्रिया:</div>
+            <p class="line">हो नि! नेपाल सन् १९५५ मा युएनको सदस्य बनेदेखि नै 'असंलग्न परराष्ट्र नीति' अपनाउँदै आएको छ। सन् १९५८ देखि लेबनान, कङ्गो, हेटी जस्ता अशान्त देशहरूमा नेपाली सेना र प्रहरीले नीलो हेल्मेट लगाएर शान्ति स्थापनामा अहम् भूमिका खेलिरहेका छन्।</p>
+
+            <div class="speaker"><i class="fas fa-user"></i> सुगम:</div>
+            <p class="line">साँच्चै, नेपाली सैनिकहरूको इमानदारिता र शान्ति स्थापनाको क्षमताले गर्दा नेपाल आज युएनमा शान्ति सैनिक पठाउने दोस्रो ठुलो देश बनेको छ। यो त हाम्रो लागि ठुलो गौरवको कुरा हो!</p>
+
+            <div class="speaker"><i class="fas fa-user"></i> सुप्रिया:</div>
+            <p class="line">हो सुगम, त्यसैले संयुक्त राष्ट्रसङ्घ र नेपालको यो साझेदारीले विश्व शान्तिमा अतुलनीय योगदान पुर्‍याएको छ।</p>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ४. अभ्यास समाधान ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section4">
+            <i class="fas fa-list-check"></i>
+            ४. अभ्यासको पूर्ण समाधान
+            <span class="mark-badge purple">Exercises</span>
+        </div>
+
+        <!-- Exercise 1 -->
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">(१)</span><span>प्रथम विश्वयुद्धका मुख्य कारण र परिणामहरूको विश्लेषणात्मक व्याख्या गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>सन् १९१४ देखि १९१८ सम्म चलेको प्रथम विश्वयुद्ध आधुनिक मानव इतिहासको पहिलो विनाशकारी विश्वव्यापी सङ्घर्ष थियो। यसका मुख्य कारण र परिणामहरू देहाय बमोजिम छन्:</p>
+                <p><strong>मुख्य कारणहरू:</strong></p>
+                <ol>
+                    <li><strong>गुटबन्दी र असन्तुलन:</strong> युरोप ट्रिपल एलायन्स र ट्रिपल एन्टेन्ट गरी दुई प्रतिस्पर्धी सैन्य गुटमा विभाजन हुनु।</li>
+                    <li><strong>साम्राज्यवाद र उपनिवेशीकरण:</strong> औद्योगिक क्रान्तिपछि युरोपेली देशहरूबिच एसिया र अफ्रिकामा बजार र कच्चा पदार्थ कब्जा गर्ने प्रतिस्पर्धा।</li>
+                    <li><strong>उग्र राष्ट्रवाद र हतियारको होडबाजी:</strong> सैनिक शक्ति बढाउने र अन्य राष्ट्रलाई थिच्ने तानाशाही प्रवृत्ति।</li>
+                    <li><strong>तत्कालिक कारण:</strong> सन् १९१४ जुन २८ मा अस्ट्रियाका राजकुमार फ्रान्सिस फर्डिनान्डको सेराजेभोमा सर्बियन राष्ट्रवादीद्वारा भएको हत्या।</li>
+                </ol>
+                <p><strong>मुख्य परिणामहरू:</strong></p>
+                <ol>
+                    <li><strong>जनधनको विनाश:</strong> करिब २ करोड मानिसको मृत्यु र खर्बौँ डलरको आर्थिक क्षति।</li>
+                    <li><strong>राजतन्त्रको अन्त्य:</strong> जर्मनी, रुस, अस्ट्रिया-हङ्गेरी र ओटोमन साम्राज्यका पुराना राजतन्त्रहरू पतन भई गणतन्त्र स्थापना हुनु।</li>
+                    <li><strong>भर्साइल्सको सन्धि (१९१९):</strong> जर्मनीमाथि अपमानजनक आर्थिक तथा सैन्य प्रतिबन्ध लादिनु, जसले दोस्रो विश्वयुद्धको बिउ रोप्यो।</li>
+                    <li><strong>राष्ट्रसङ्घको स्थापना:</strong> भावी युद्ध रोक्न सन् १९२० मा राष्ट्रसङ्घको गठन हुनु।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Exercise 2 -->
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">(२)</span><span>दोस्रो विश्वयुद्ध हुनुका कारणहरू र यसका दूरगामी प्रभावहरू स्पष्ट पार्नुहोस्।</span></div>
+            <div class="a">
+                <p>दोस्रो विश्वयुद्ध (१९३९-१९४५) मानव इतिहासकै सबैभन्दा भयावह सङ्घर्ष थियो। यसका कारण र दूरगामी प्रभावहरू निम्न अनुसार छन्:</p>
+                <p><strong>कारणहरू:</strong></p>
+                <ol>
+                    <li><strong>भर्साइल्स सन्धिको असन्तोष:</strong> प्रथम विश्वयुद्धपछि जर्मनीमाथि लादिएको अपमानले जर्मन जनतामा प्रतिशोधको ज्वाला बालेको थियो।</li>
+                    <li><strong>फासीवाद र नाजीवादको उदय:</strong> इटालीमा मुसोलिनी र जर्मनीमा हिटलरको उदय भई उग्र विस्तारवादी नीति अपनाइनु।</li>
+                    <li><strong>राष्ट्रसङ्घको असफलता:</strong> राष्ट्रसङ्घले जापान, इटाली र जर्मनीका आक्रामक कदमहरू रोक्न नसक्नु।</li>
+                    <li><strong>तत्कालिक कारण:</strong> सन् १९३९ सेप्टेम्बर १ मा जर्मनीले पोल्यान्डमाथि गरेको अचानक आक्रमण।</li>
+                </ol>
+                <p><strong>दूरगामी प्रभावहरू:</strong></p>
+                <ol>
+                    <li><strong>आणविक युगको सुरुवात:</strong> अमेरिकाद्वारा जापानको हिरोसिमा र नागासाकीमा एटम बम प्रहार गरिनु, जसले आणविक जोखिम बढायो।</li>
+                    <li><strong>विश्व शक्तिको केन्द्र रूपान्तरण:</strong> युरोपेली शक्तिहरू कमजोर बनी अमेरिका र सोभियत सङ्घ (USSR) दुई महाशक्तिका रूपमा उदाउनु र 'शीतयुद्ध' सुरु हुनु।</li>
+                    <li><strong>संयुक्त राष्ट्रसङ्घको स्थापना:</strong> सन् १९४५ अक्टोबर २४ मा प्रभावकारी अन्तर्राष्ट्रिय शान्ति संस्था UN को गठन हुनु।</li>
+                    <li><strong>औपनिवेशिकताको अन्त्य:</strong> एसिया र अफ्रिकाका दर्जनौँ देशहरू (जस्तै: भारत) युरोपेली उपनिवेशबाट मुक्त भई स्वतन्त्र हुनु।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Exercise 3 -->
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">(३)</span><span>राष्ट्रसङ्घको असफलताका कारण र संयुक्त राष्ट्रसङ्घ (UN) को स्थापनाको पृष्ठभूमि विश्लेषण गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>प्रथम विश्वयुद्धपछि सन् १९२० मा स्थापित राष्ट्रसङ्घ (League of Nations) विश्वमा शान्ति कायम गर्न असफल भयो।</p>
+                <p><strong>राष्ट्रसङ्घको असफलताका कारणहरू:</strong></p>
+                <ol>
+                    <li><strong>प्रमुख शक्तिको अनुपस्थिति:</strong> प्रस्तावकर्ता अमेरिका आफैँ राष्ट्रसङ्घको सदस्य बनेन।</li>
+                    <li><strong>आफ्नो सेनाको अभाव:</strong> निर्णयहरू कार्यान्वयन गराउने राष्ट्रसङ्घसँग आफ्नै स्थायी सैन्य बल थिएन।</li>
+                    <li><strong>सर्वसम्मति प्रणाली:</strong> निर्णय लिन सबै सदस्यको सहमति चाहिने अव्यावहारिक नियम।</li>
+                    <li><strong>तानाशाहहरूलाई रोक्न नसक्नु:</strong> इटालीको अभिसिनिया आक्रमण र जर्मनीको पोल्यान्ड आक्रमण रोक्न नसक्नु।</li>
+                </ol>
+                <p><strong>संयुक्त राष्ट्रसङ्घ (UN) को स्थापनाको पृष्ठभूमि:</strong></p>
+                <p>दोस्रो विश्वयुद्धको अकल्पनीय विनाश र एटम बमको त्रासदीले गर्दा विश्वका नेताहरूलाई बलियो र अधिकारसम्पन्न शान्ति संस्थाको महसुस भयो। सन् १९४१ को एटलान्टिक बडापत्र र सन् १९४५ को सान फ्रान्सिस्को सम्मेलनमार्फत ५१ वटा संस्थापक राष्ट्रहरूले सन् १९४५ अक्टोबर २४ मा संयुक्त राष्ट्रसङ्घ (UN) को औपचारिक स्थापना गरे।</p>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ५. परीक्षा उपयोगी Q&A ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section5">
+            <i class="fas fa-graduation-cap"></i>
+            ५. परीक्षा विशेष सम्भावित प्रश्नोत्तर
+            <span class="mark-badge pink">Practice Q&amp;A</span>
+        </div>
+
+        <!-- 1-mark -->
+        <div class="sub-head">
+            <i class="fas fa-circle-check"></i>
+            अति संक्षिप्त प्रश्नोत्तरहरू (१ अङ्क)
+        </div>
+
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">प्रश्न १:</span><span>प्रथम विश्वयुद्धको तत्कालिक कारण के थियो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> सन् १९१४ जुन २८ मा अस्ट्रियाका राजकुमार फ्रान्सिस फर्डिनान्ड र उनकी पत्नी सोफीको सेराजेभोमा भएको हत्या प्रथम विश्वयुद्धको तत्कालिक कारण थियो।</p></div>
+        </div>
+
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">प्रश्न २:</span><span>संयुक्त राष्ट्रसङ्घ (UN) को स्थापना कहिले भएको हो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> संयुक्त राष्ट्रसङ्घको स्थापना सन् १९४५ अक्टोबर २४ मा भएको हो।</p></div>
+        </div>
+
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">प्रश्न ३:</span><span>नेपाल संयुक्त राष्ट्रसङ्घको सदस्य कहिले बन्यो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> नेपाल सन् १९५५ डिसेम्बर १४ मा 'प्याकेज डिल' अन्तर्गत संयुक्त राष्ट्रसङ्घको सदस्य बन्यो।</p></div>
+        </div>
+
+        <div class="qa-block color4">
+            <div class="q"><span class="qnum">प्रश्न ४:</span><span>'शीतयुद्ध' (Cold War) भन्नाले के बुझिन्छ?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> दोस्रो विश्वयुद्धपछि अमेरिका र सोभियत सङ्घबिच प्रत्यक्ष सशस्त्र युद्ध नभई वैचारिक, राजनीतिक र सैनिक गुटबन्दीका रूपमा चलेको तनावपूर्ण अवस्थालाई शीतयुद्ध भनिन्छ।</p></div>
+        </div>
+
+        <!-- 5-mark -->
+        <div class="sub-head">
+            <i class="fas fa-pen-nib"></i>
+            संक्षिप्त प्रश्नोत्तर (५ अङ्क)
+        </div>
+
+        <div class="qa-block color5">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>विश्व शान्ति स्थापनामा नेपाल र नेपाली शान्ति सेना (UN Peacekeeping) को भूमिकाको संक्षिप्त चर्चा गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>नेपाल संयुक्त राष्ट्रसङ्घको एक जिम्मेवार र प्रतिबद्ध सदस्य राष्ट्र हो। विश्व शान्ति स्थापनामा नेपालको भूमिका देहाय बमोजिम अतुलनीय रहेको छ:</p>
+                <ol>
+                    <li><strong>असंलग्न परराष्ट्र नीति:</strong> नेपालले कुनै पनि सैन्य गुटमा नलागी संयुक्त राष्ट्रसङ्घको बडापत्र र पञ्चशीलका सिद्धान्तलाई आफ्नो परराष्ट्र नीतिको मुख्य आधार बनाएको छ।</li>
+                    <li><strong>शान्ति सेनामा योगदान:</strong> सन् १९५८ देखि नेपाली सेना र नेपाल प्रहरीका सुरक्षाकर्मीहरू संयुक्त राष्ट्रसङ्घीय शान्ति मिसन (UN Peacekeeping Operations) मा निरन्तर खटिँदै आएका छन्।</li>
+                    <li><strong>सैनिक योगदानमा अग्रस्थान:</strong> नेपाल हाल विश्वका विभिन्न द्वन्द्वग्रस्त मुलुकहरू (जस्तै: कङ्गो, दक्षिण सुडान, लेबनान आदि) मा नीलो हेल्मेटधारी शान्ति सैनिक पठाउने विश्वकै दोस्रो ठुलो योगदानकर्ता राष्ट्र हो।</li>
+                    <li><strong>व्यावसायिकता र तटस्थता:</strong> नेपाली शान्ति सैनिकहरूले आफ्नो अदम्य साहस, उच्च व्यावसायिकता र स्थानीय समुदायसँगको सुमधुर सम्बन्धका कारण विश्वभर उच्च प्रशंसा पाएका छन्।</li>
+                    <li><strong>सहादत र समर्पण:</strong> विश्व शान्ति स्थापनाका क्रममा दर्जनौँ नेपाली सैनिकहरूले आफ्नो वीरगति प्राप्त गरी नेपालको नाम उच्च राखेका छन्।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- 8-mark -->
+        <div class="sub-head">
+            <i class="fas fa-trophy"></i>
+            लामो उत्तरात्मक प्रश्न (८ अङ्क — NEB ४-चरण ढाँचा)
+        </div>
+
+        <div class="qa-block color8">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>"विश्वयुद्धहरू मानव सभ्यताका काला धब्बा हुन् भने अन्तर्राष्ट्रिय शान्ति प्रयासहरू मानव अस्तित्व रक्षाका आधार हुन्।" — यस भनाइलाई प्रथम र दोस्रो विश्वयुद्धका प्रभावहरू तथा संयुक्त राष्ट्रसङ्घ (UN) को भूमिकाका आधारमा विश्लेषणात्मक विवेचना गर्नुहोस्।</span></div>
+            <div class="a">
+
+                <p><span class="step-title">१. परिचय (Introduction):</span></p>
+                <p>२०औँ शताब्दीमा भोगिएका प्रथम (१९१४-१९१८) र दोस्रो (१९३९-१९४५) विश्वयुद्धहरू मानव इतिहासकै सबैभन्दा क्रूर, विनाशकारी र त्रासद घटनाहरू हुन्। साम्राज्यवादी महत्त्वाकांक्षा, उग्र राष्ट्रवाद र सैन्य गुटबन्दीका कारण सिर्जित यी युद्धहरूले मानव सभ्यतालाई विनाशको सङ्घारमा पुर्‍याएका थिए। तर, यिनै युद्धहरूको भयानक पाठबाट चेत पाएर मानव जातिले अन्तर्राष्ट्रिय शान्ति संस्थाहरू (विशेष गरी संयुक्त राष्ट्रसङ्घ) को स्थापना गरी अस्तित्व रक्षा र दिगो शान्तिको जग बसालेका छन्।</p>
+
+                <p><span class="step-title">२. मुख्य विश्लेषण तथा तर्क (Core Analysis & Arguments):</span></p>
+
+                <div class="content-box pink-light" style="margin:10px 0;">
+                    <p><strong>विश्वयुद्ध: मानव सभ्यताका काला धब्बा</strong></p>
+                    <ul>
+                        <li><strong>अभूतपूर्व जनधनको क्षति:</strong> दुवै विश्वयुद्धमा गरी करिब १० करोडभन्दा बढी मानिसले ज्यान गुमाए र खर्बौँ डलरको आर्थिक भौतिक संरचना ध्वस्त भयो।</li>
+                        <li><strong>आणविक विभीषिका:</strong> दोस्रो विश्वयुद्धको अन्त्यमा जापानको हिरोसिमा र नागासाकीमा प्रहार गरिएको एटम बमले लाखौँ निर्दोषको ज्यान लियो र भावी पुस्तासम्म अपाङ्गता र विकिरणको असर छाड्यो।</li>
+                        <li><strong>मानव अधिकारको धज्जी:</strong> नाजी जर्मनीद्वारा ६० लाख नश्लीय यहुदीहरूको सामूहिक हत्या (Holocaust) जस्ता अपराधहरूले मानव सभ्यतालाई लज्जित बनाए।</li>
+                    </ul>
+                </div>
+
+                <div class="content-box green-light" style="margin:10px 0;">
+                    <p><strong>शान्ति प्रयास: मानव अस्तित्व रक्षाका आधार</strong></p>
+                    <ul>
+                        <li><strong>सामूहिक सुरक्षा र कूटनीति:</strong> सन् १९४५ अक्टोबर २४ मा स्थापित संयुक्त राष्ट्रसङ्घ (UN) ले तेस्रो विश्वयुद्ध हुनबाट रोक्न सफल भएको छ।</li>
+                        <li><strong>द्वन्द्व व्यवस्थापन र निशस्त्रीकरण:</strong> युएनले आणविक हतियार नियन्त्रण, गुटनिरपेक्षता र मध्यस्थतामार्फत साना-ठुला क्षेत्रीय द्वन्द्वहरूलाई विश्वयुद्धमा रूपान्तरण हुन दिएको छैन।</li>
+                        <li><strong>मानवीय र आर्थिक विकास:</strong> युएनअन्तर्गतका निकायहरू (UNESCO, WHO, UNICEF आदि) ले गरिबी, महामारी, अज्ञानता र वातावरणीय सङ्कटविरुद्ध विश्वव्यापी सहकार्य गराइरहेका छन्।</li>
+                    </ul>
+                </div>
+
+                <p><span class="step-title">३. व्यावहारिक र ऐतिहासिक उदाहरण तथा नेपालको सन्दर्भ (Practical/Historical Context & Nepal):</span></p>
+                <p>ऐतिहासिक रूपमा, प्रथम विश्वयुद्धपछिको राष्ट्रसङ्घ (League of Nations) कमजोर भएकाले दोस्रो विश्वयुद्ध टार्न सकेन। तर, दोस्रो विश्वयुद्धपछि स्थापित संयुक्त राष्ट्रसङ्घ (UN) ले विगत ८ दशकदेखि शीतयुद्ध र हालका विभिन्न क्षेत्रीय तनावहरू (जस्तै: मध्यपूर्व र युक्रेन सङ्कट) माझ पनि विश्व शान्तिको रक्षा गरिरहेको छ। नेपालको सन्दर्भमा, नेपाल सन् १९५५ मा युएनको सदस्य बनेदेखि असंलग्न परराष्ट्र नीतिमा दृढ छ। सन् १९५८ देखि नेपाली शान्ति सैनिकहरू (UN Peacekeepers) ले विश्वका जटिल द्वन्द्वग्रस्त क्षेत्रहरूमा नीलो हेल्मेट लगाएर निष्पक्ष शान्ति स्थापनामा अहम् भूमिका खेली नेपाललाई विश्वमा 'शान्तिका अग्रदूत'का रूपमा स्थापित गरेका छन्।</p>
+
+                <p><span class="step-title">४. निष्कर्ष (Conclusion):</span></p>
+                <p>निष्कर्षमा, विश्वयुद्धहरूले मानव जातिलाई विनाश र अशान्ति बाहेक केही दिएनन्। युद्धले समस्याको स्थायी समाधान नदिई केवल नयाँ प्रतिशोध जन्माउँछ भन्ने सत्यलाई दुवै विश्वयुद्धले प्रमाणित गरिसकेका छन्। तसर्थ, संयुक्त राष्ट्रसङ्घ जस्ता अन्तर्राष्ट्रिय संस्थाहरूलाई अझ समावेशी, निष्पक्ष र अधिकारसम्पन्न बनाई हतियारको साटो कूटनीति र भाइचारा प्रवर्द्धन गर्नु नै सम्पूर्ण मानव सभ्यता र भावी पुस्ताको सुरक्षाको निर्विकल्प मार्ग हो।</p>
+
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <i class="fas fa-lightbulb"></i>
+            <strong>परीक्षा सुझाव:</strong> १ अङ्कमा सिधा १–२ वाक्य (मिति/स्थान/नाम सहित), ५ अङ्कमा परिचय + ५ बुँदा + निष्कर्ष, र ८ अङ्कमा ४-चरण ढाँचा (परिचय → विश्वयुद्धका काला धब्बा → शान्ति प्रयास → नेपालको सन्दर्भ → निष्कर्ष) अनिवार्य पालना गर्नुहोस्। सन् १९१४ (सुरु), सन् १९१८ (अन्त्य), सन् १९३९ (WWII सुरु), सन् १९४५ अक्टोबर २४ (UN), र सन् १९५५ डिसेम्बर १४ (नेपाल UN सदस्य) का मितिहरूको सही उल्लेखले अङ्क बढाउँछ।
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <div class="footer-copy">
+            <span><i class="fas fa-book"></i> कक्षा ११ · एकाइ ६ · पाठ ४ — विश्वयुद्ध र शान्ति प्रयास</span>
+            <span class="highlight"><i class="fas fa-user-edit"></i> Prepared by: Narayan Sir</span>
+            <span><i class="fas fa-envelope"></i> nregmi511@gmail.com</span>
+        </div>
+
+    </div>
+
+    <button id="scrollUpBtn" aria-label="माथि जानुहोस्">↑</button>
+
+    <script>
+        const scrollUpBtn = document.getElementById('scrollUpBtn');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 420) scrollUpBtn.classList.add('visible');
+            else scrollUpBtn.classList.remove('visible');
+        });
+        scrollUpBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>
