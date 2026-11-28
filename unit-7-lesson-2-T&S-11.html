@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>एकाइ ७, पाठ २ – दलित सवाल (कक्षा ११)</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --amethyst: #7E22CE;
+            --amethyst-deep: #581C87;
+            --amethyst-light: #F5F3FF;
+
+            --emerald: #059669;
+            --emerald-deep: #064E3B;
+            --emerald-light: #ECFDF5;
+
+            --ruby: #BE123C;
+            --ruby-deep: #881337;
+            --ruby-light: #FFF1F2;
+
+            --topaz: #CA8A04;
+            --topaz-deep: #713F12;
+            --topaz-light: #FEF9C3;
+
+            --sapphire: #1D4ED8;
+            --sapphire-deep: #1E3A8A;
+            --sapphire-light: #EFF6FF;
+
+            --teal: #0D9488;
+            --teal-deep: #115E59;
+            --teal-light: #F0FDFA;
+
+            --ink: #1A1625;
+            --soft: #52525B;
+            --paper: #ffffff;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background:
+                radial-gradient(1200px 600px at 5% 0%, #E9D5FF 0%, transparent 55%),
+                radial-gradient(1100px 550px at 95% 3%, #A7F3D0 0%, transparent 55%),
+                radial-gradient(1200px 700px at 50% 100%, #FEF3C7 0%, transparent 55%),
+                linear-gradient(180deg, #FAF5FF 0%, #ECFDF5 50%, #FFFBEB 100%);
+            color: var(--ink);
+            padding: 16px 12px 30px;
+            line-height: 2;
+            scroll-behavior: smooth;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 32px;
+            box-shadow: 0 20px 60px rgba(126, 34, 206, 0.18);
+            padding: 28px 22px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        .container::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #7E22CE 0%, #1D4ED8 25%, #059669 50%, #CA8A04 75%, #BE123C 100%);
+        }
+
+        /* ----- HEADER ----- */
+        .main-header {
+            border-bottom: 4px solid #DDD6FE;
+            padding-bottom: 16px;
+            margin-bottom: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .main-header h1 {
+            font-size: 2rem;
+            font-weight: 900;
+            line-height: 1.25;
+            background: linear-gradient(90deg, #581C87 0%, #7E22CE 40%, #1D4ED8 70%, #059669 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: #7E22CE;
+        }
+        .main-header h1 i {
+            -webkit-text-fill-color: #CA8A04;
+            color: #CA8A04;
+            margin-right: 10px;
+        }
+        .main-header .subtitle {
+            font-size: 1.16rem;
+            color: var(--soft);
+            font-weight: 600;
+            margin-top: 4px;
+        }
+        .badge-class {
+            background: linear-gradient(90deg, #7E22CE, #1D4ED8);
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: 800;
+            padding: 4px 18px;
+            border-radius: 40px;
+            letter-spacing: 0.5px;
+            display: inline-block;
+            margin-left: 6px;
+            box-shadow: 0 3px 12px rgba(29, 78, 216, 0.35);
+        }
+
+        .credit-bar {
+            background: linear-gradient(90deg, #F5F3FF, #ECFDF5, #FEF9C3);
+            border-radius: 60px;
+            padding: 14px 28px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px 20px;
+            margin: 6px 0 24px;
+            border: 2px solid #DDD6FE;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .credit-bar .name { color: var(--amethyst-deep); font-weight: 800; font-size: 1.15rem; }
+        .credit-bar .email { color: var(--emerald-deep); font-weight: 700; }
+        .credit-bar i { color: var(--amethyst); margin-right: 6px; }
+
+        /* ----- TABLE OF CONTENTS ----- */
+        .toc-section {
+            background: linear-gradient(135deg, #581C87 0%, #7E22CE 40%, #1D4ED8 100%);
+            border-radius: 20px;
+            padding: 18px 24px;
+            margin: 6px 0 28px;
+            box-shadow: 0 8px 24px rgba(126, 34, 206, 0.30);
+        }
+        .toc-section h3 {
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.36rem;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .toc-section h3 i { color: #FEF08A; font-size: 1.3rem; }
+        .toc-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 4px 16px;
+        }
+        .toc-grid a {
+            color: #EDE9FE;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16.5px;
+            padding: 4px 0 4px 6px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .toc-grid a:hover {
+            color: #FEF08A;
+            border-bottom-color: #FEF08A;
+            transform: translateX(4px);
+        }
+        .toc-grid a i { color: #FEF08A; font-size: 0.6rem; min-width: 14px; }
+
+        @media (max-width: 700px) {
+            .toc-grid { grid-template-columns: 1fr 1fr; }
+            .toc-grid a { font-size: 15px; }
+        }
+        @media (max-width: 480px) {
+            .toc-grid { grid-template-columns: 1fr; }
+            .toc-grid a { font-size: 14px; }
+        }
+
+        /* ----- SECTION HEADERS (rotating jewel-tone gradients) ----- */
+        .section-head {
+            font-size: 1.7rem;
+            font-weight: 900;
+            color: #ffffff;
+            background: linear-gradient(135deg, #581C87 0%, #7E22CE 50%, #1D4ED8 100%);
+            margin: 42px 0 16px;
+            padding: 12px 22px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            scroll-margin-top: 80px;
+            box-shadow: 0 6px 20px rgba(126, 34, 206, 0.32);
+        }
+        .section-head:nth-of-type(2n) {
+            background: linear-gradient(135deg, #065F46 0%, #059669 50%, #0D9488 100%);
+            box-shadow: 0 6px 20px rgba(5, 150, 105, 0.32);
+        }
+        .section-head:nth-of-type(3n) {
+            background: linear-gradient(135deg, #881337 0%, #BE123C 50%, #7E22CE 100%);
+            box-shadow: 0 6px 20px rgba(190, 18, 60, 0.32);
+        }
+        .section-head:nth-of-type(5n) {
+            background: linear-gradient(135deg, #713F12 0%, #CA8A04 50%, #7E22CE 100%);
+            box-shadow: 0 6px 20px rgba(202, 138, 4, 0.32);
+        }
+        .section-head i { font-size: 1.5rem; color: #FEF08A; }
+        .section-head .mark-badge {
+            color: var(--amethyst-deep);
+            font-size: 0.7rem;
+            font-weight: 800;
+            padding: 3px 14px;
+            border-radius: 40px;
+            margin-left: 4px;
+            background: #ffffff;
+        }
+        .section-head .mark-badge.gold { background: #FEF08A; color: #713F12; }
+        .section-head .mark-badge.green { background: #A7F3D0; color: #064E3B; }
+        .section-head .mark-badge.purple { background: #DDD6FE; color: #3B0764; }
+        .section-head .mark-badge.blue { background: #BFDBFE; color: #1E3A8A; }
+        .section-head .mark-badge.pink { background: #FECDD3; color: #881337; }
+
+        .sub-head {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--amethyst-deep);
+            margin: 28px 0 12px;
+            padding-left: 14px;
+            border-left: 6px solid var(--emerald);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            scroll-margin-top: 80px;
+        }
+        .sub-head i { color: var(--emerald); font-size: 1.1rem; }
+
+        .sub-head-sm {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--amethyst-deep);
+            margin: 18px 0 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sub-head-sm i { color: var(--emerald); }
+
+        /* ----- CONTENT BOXES ----- */
+        .content-box {
+            border-radius: 16px;
+            padding: 20px 26px;
+            margin: 14px 0 18px;
+            border-left: 6px solid var(--amethyst);
+            font-weight: 500;
+            line-height: 2;
+        }
+        .content-box p,
+        .content-box ul,
+        .content-box ol,
+        .content-box li {
+            font-size: 1.19rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .content-box ul,
+        .content-box ol { padding-left: 28px; margin: 8px 0 8px; }
+        .content-box li { margin-bottom: 6px; }
+        .content-box strong { color: var(--amethyst-deep); font-weight: 900; }
+
+        .content-box.brown-light   { border-left-color: var(--amethyst); background: #F5F3FF; }
+        .content-box.amber-light   { border-left-color: var(--topaz);    background: #FEF9C3; }
+        .content-box.blue-light    { border-left-color: var(--sapphire); background: #EFF6FF; }
+        .content-box.green-light   { border-left-color: var(--emerald);  background: #ECFDF5; }
+        .content-box.purple-light  { border-left-color: #A855F7;         background: #FAF5FF; }
+        .content-box.teal-light    { border-left-color: var(--teal);     background: #F0FDFA; }
+        .content-box.pink-light    { border-left-color: var(--ruby);     background: #FFF1F2; }
+        .content-box.gold-light    { border-left-color: var(--topaz);    background: #FEFCE8; }
+
+        /* ----- TABLES ----- */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 16px 0 14px;
+            border-radius: 14px;
+            border: 2px solid #DDD6FE;
+            box-shadow: 0 4px 16px rgba(126, 34, 206, 0.08);
+        }
+        table { width: 100%; border-collapse: collapse; font-size: 1.05rem; min-width: 320px; }
+        th, td {
+            padding: 12px 16px;
+            border: 1px solid #DDD6FE;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background: linear-gradient(135deg, #581C87 0%, #7E22CE 100%);
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.08rem;
+        }
+        td { font-weight: 500; font-size: 1.05rem; }
+        tbody tr:nth-child(even) { background: #FAF5FF; }
+        tbody tr:hover { background: #F5F3FF; }
+        .table-caption {
+            background: linear-gradient(90deg, #F5F3FF, #ECFDF5);
+            padding: 10px 18px;
+            font-weight: 700;
+            font-size: 1.08rem;
+            color: var(--amethyst-deep);
+            border-bottom: 2px solid #DDD6FE;
+        }
+
+        /* ----- Q&A BLOCKS ----- */
+        .qa-block {
+            border-radius: 16px;
+            padding: 18px 24px;
+            margin: 14px 0 18px;
+            border-left: 6px solid var(--amethyst);
+        }
+        .qa-block.color1 { border-left-color: var(--amethyst); background: #F5F3FF; }
+        .qa-block.color2 { border-left-color: var(--sapphire); background: #EFF6FF; }
+        .qa-block.color3 { border-left-color: var(--emerald);  background: #ECFDF5; }
+        .qa-block.color4 { border-left-color: var(--teal);     background: #F0FDFA; }
+        .qa-block.color5 { border-left-color: var(--topaz);    background: #FEF9C3; }
+        .qa-block.color6 { border-left-color: var(--ruby);     background: #FFF1F2; }
+        .qa-block.color7 { border-left-color: #A855F7;         background: #FAF5FF; }
+        .qa-block.color8 { border-left-color: #CA8A04;         background: #FEFCE8; }
+
+        .qa-block .q {
+            font-weight: 900;
+            color: var(--amethyst-deep);
+            display: flex;
+            gap: 10px;
+            align-items: baseline;
+            font-size: 1.22rem;
+        }
+        .qa-block .q .qnum {
+            color: var(--emerald);
+            font-weight: 900;
+            min-width: 30px;
+        }
+        .qa-block .a {
+            margin-top: 6px;
+            padding-left: 46px;
+            color: #1a1625;
+            font-weight: 500;
+            font-size: 1.19rem;
+        }
+        .qa-block .a ul,
+        .qa-block .a ol { padding-left: 24px; margin: 6px 0 6px; }
+        .qa-block .a li { margin-bottom: 5px; font-weight: 500; }
+        .qa-block .a strong { color: var(--amethyst-deep); font-weight: 900; }
+        .qa-block .a .step-title {
+            font-weight: 700;
+            color: var(--sapphire-deep);
+            font-size: 1.1rem;
+        }
+
+        /* ----- GLOSSARY GRID ----- */
+        .glossary-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin: 16px 0 8px;
+        }
+        .glossary-item {
+            background: #FAF5FF;
+            border-radius: 12px;
+            padding: 14px 18px;
+            border-left: 5px solid var(--amethyst);
+            transition: transform .2s;
+        }
+        .glossary-item:nth-child(5n+1) { border-left-color: var(--amethyst); background: #F5F3FF; }
+        .glossary-item:nth-child(5n+2) { border-left-color: var(--sapphire); background: #EFF6FF; }
+        .glossary-item:nth-child(5n+3) { border-left-color: var(--emerald);  background: #ECFDF5; }
+        .glossary-item:nth-child(5n+4) { border-left-color: var(--topaz);    background: #FEF9C3; }
+        .glossary-item:nth-child(5n)   { border-left-color: var(--ruby);     background: #FFF1F2; }
+        .glossary-item:hover { transform: translateY(-2px); }
+        .glossary-item strong {
+            color: var(--amethyst-deep);
+            font-size: 1.15rem;
+            font-weight: 900;
+        }
+        .glossary-item p {
+            margin-top: 3px;
+            font-size: 1.125rem;
+            color: #2d2537;
+            font-weight: 500;
+        }
+
+        /* ----- FLOW CHART (CSS) ----- */
+        .mermaid-flow {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            margin: 16px 0;
+            padding: 18px 12px;
+            background: linear-gradient(135deg, #F5F3FF, #ECFDF5, #FEF9C3);
+            border-radius: 20px;
+            border: 2px dashed var(--sapphire);
+        }
+        .mermaid-step {
+            background: #ffffff;
+            padding: 8px 22px;
+            border-radius: 40px;
+            font-weight: 800;
+            font-size: 1rem;
+            color: var(--amethyst-deep);
+            box-shadow: 0 3px 10px rgba(126, 34, 206, 0.15);
+            border: 2px solid var(--amethyst);
+            text-align: center;
+            min-width: 160px;
+        }
+        .mermaid-step.root {
+            background: linear-gradient(135deg, #581C87, #1D4ED8);
+            color: #ffffff;
+            border-color: transparent;
+            box-shadow: 0 6px 18px rgba(126, 34, 206, 0.40);
+        }
+        .mermaid-step.rise    { border-color: var(--emerald); color: var(--emerald-deep); }
+        .mermaid-step.decline { border-color: var(--ruby);    color: var(--ruby-deep); }
+        .mermaid-arrow {
+            font-size: 1.6rem;
+            color: var(--sapphire);
+            line-height: 1;
+            font-weight: 800;
+        }
+        @media (max-width: 600px) {
+            .mermaid-step { font-size: 0.85rem; padding: 6px 14px; min-width: 120px; }
+        }
+        @media (min-width: 768px) {
+            .mermaid-flow {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 4px 14px;
+            }
+        }
+
+        /* ----- MNEMONIC CARD ----- */
+        .mnemonic-card {
+            background: linear-gradient(135deg, #FEF9C3, #FEFCE8);
+            border-radius: 14px;
+            padding: 16px 22px;
+            border: 2px solid #FDE047;
+            border-left: 6px solid var(--topaz);
+            margin: 12px 0;
+            box-shadow: 0 4px 14px rgba(202, 138, 4, 0.12);
+        }
+        .mnemonic-card .mn-title {
+            font-weight: 900;
+            color: var(--topaz-deep);
+            font-size: 1.12rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+        .mnemonic-card .mn-title i { color: var(--topaz); }
+        .mnemonic-card .mn-code {
+            display: inline-block;
+            background: linear-gradient(90deg, #CA8A04, #7E22CE);
+            color: #ffffff;
+            font-weight: 900;
+            padding: 2px 14px;
+            border-radius: 30px;
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+        .mnemonic-card p,
+        .mnemonic-card li {
+            font-weight: 500;
+            font-size: 1.08rem;
+            margin-bottom: 4px;
+        }
+        .mnemonic-card ul { padding-left: 24px; }
+        .mnemonic-card strong { color: var(--amethyst-deep); font-weight: 900; }
+
+        /* ----- ACTIVITY BOX ----- */
+        .activity-box {
+            background: linear-gradient(135deg, #ECFDF5, #F0FDFA);
+            border-radius: 16px;
+            padding: 18px 22px;
+            border: 2px solid #A7F3D0;
+            margin: 12px 0;
+            border-left: 6px solid var(--emerald);
+        }
+        .activity-box .act-title {
+            font-weight: 900;
+            color: var(--emerald-deep);
+            font-size: 1.1rem;
+        }
+        .activity-box p,
+        .activity-box li {
+            font-weight: 500;
+            font-size: 1.12rem;
+        }
+        .activity-box ul,
+        .activity-box ol { padding-left: 24px; }
+
+        /* ----- SEMINAR BOX (कार्यपत्र) ----- */
+        .seminar-box {
+            background: #FFFEF8;
+            border-radius: 18px;
+            padding: 26px 30px;
+            margin: 20px 0;
+            border: 2px solid #FDE047;
+            border-top: 8px solid var(--topaz);
+            box-shadow: 0 8px 24px rgba(202, 138, 4, 0.12);
+            position: relative;
+        }
+        .seminar-box::before {
+            content: "📄";
+            position: absolute;
+            top: 14px;
+            right: 20px;
+            font-size: 1.8rem;
+            opacity: 0.5;
+        }
+        .seminar-box .seminar-head {
+            text-align: center;
+            border-bottom: 3px double #FDE047;
+            padding-bottom: 14px;
+            margin-bottom: 18px;
+        }
+        .seminar-box .seminar-label {
+            display: inline-block;
+            background: linear-gradient(90deg, #CA8A04, #7E22CE);
+            color: #fff;
+            font-weight: 800;
+            font-size: 0.85rem;
+            padding: 3px 18px;
+            border-radius: 20px;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+        .seminar-box .seminar-title {
+            font-size: 1.35rem;
+            font-weight: 900;
+            color: var(--topaz-deep);
+            line-height: 1.4;
+            margin-bottom: 4px;
+        }
+        .seminar-box .seminar-author {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--soft);
+            font-style: italic;
+        }
+        .seminar-box h4 {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--topaz-deep);
+            margin: 16px 0 8px;
+            padding-left: 10px;
+            border-left: 4px solid var(--topaz);
+        }
+        .seminar-box h5 {
+            font-size: 1.05rem;
+            font-weight: 800;
+            color: var(--amethyst-deep);
+            margin: 12px 0 6px;
+        }
+        .seminar-box p {
+            font-size: 1.12rem;
+            font-weight: 500;
+            line-height: 1.9;
+            color: #2d2537;
+            margin-bottom: 10px;
+        }
+        .seminar-box ul {
+            padding-left: 24px;
+            margin: 6px 0 10px;
+        }
+        .seminar-box li {
+            font-size: 1.1rem;
+            font-weight: 500;
+            line-height: 1.85;
+            margin-bottom: 5px;
+            color: #2d2537;
+        }
+        .seminar-box strong { color: var(--amethyst-deep); font-weight: 800; }
+
+        /* ----- APPEAL BOX (सार्वजनिक पत्र) ----- */
+        .appeal-box {
+            background: linear-gradient(135deg, #FFF1F2, #FDF2F8);
+            border-radius: 18px;
+            padding: 28px 32px;
+            margin: 20px 0;
+            border: 2px solid #FECDD3;
+            border-left: 8px solid var(--ruby);
+            box-shadow: 0 8px 24px rgba(190, 18, 60, 0.12);
+            position: relative;
+            font-family: 'Noto Sans Devanagari', serif;
+        }
+        .appeal-box::before {
+            content: "✉";
+            position: absolute;
+            top: -16px;
+            left: 24px;
+            background: var(--ruby);
+            color: #fff;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            box-shadow: 0 4px 12px rgba(190, 18, 60, 0.30);
+        }
+        .appeal-box .appeal-meta {
+            border-bottom: 2px dashed #FECDD3;
+            padding-bottom: 12px;
+            margin-bottom: 16px;
+            margin-top: 8px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 20px;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--ruby-deep);
+        }
+        .appeal-box .appeal-meta span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .appeal-box .appeal-meta i { color: var(--ruby); }
+        .appeal-box .appeal-subject {
+            background: #fff;
+            border: 1px solid #FECDD3;
+            border-radius: 10px;
+            padding: 10px 16px;
+            margin-bottom: 16px;
+            font-size: 1.08rem;
+            font-weight: 800;
+            color: var(--ruby-deep);
+        }
+        .appeal-box .appeal-salutation {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--ruby-deep);
+            margin-bottom: 12px;
+        }
+        .appeal-box p {
+            font-size: 1.13rem;
+            font-weight: 500;
+            line-height: 2;
+            color: #2d1a1e;
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+        .appeal-box p::first-letter { font-weight: 800; }
+        .appeal-box .appeal-sign {
+            margin-top: 20px;
+            text-align: right;
+            border-top: 2px dashed #FECDD3;
+            padding-top: 14px;
+        }
+        .appeal-box .appeal-sign .sign-name {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--ruby-deep);
+        }
+        .appeal-box .appeal-sign .sign-note {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--soft);
+            font-style: italic;
+            margin-top: 4px;
+        }
+
+        /* ----- REPORT BOX (अध्ययन प्रतिवेदन) ----- */
+        .report-box {
+            background: #F8FAFC;
+            border-radius: 18px;
+            padding: 26px 30px;
+            margin: 20px 0;
+            border: 2px solid #A7F3D0;
+            border-left: 8px solid var(--emerald);
+            box-shadow: 0 8px 24px rgba(5, 150, 105, 0.12);
+            position: relative;
+        }
+        .report-box::before {
+            content: "📊";
+            position: absolute;
+            top: -16px;
+            left: 24px;
+            background: var(--emerald);
+            color: #fff;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 12px rgba(5, 150, 105, 0.30);
+        }
+        .report-box .report-meta {
+            border-bottom: 2px solid #A7F3D0;
+            padding-bottom: 12px;
+            margin-bottom: 16px;
+            margin-top: 8px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 20px;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--emerald-deep);
+        }
+        .report-box .report-meta span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .report-box .report-meta i { color: var(--emerald); }
+        .report-box h4 {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--emerald-deep);
+            margin: 16px 0 8px;
+            padding-left: 10px;
+            border-left: 4px solid var(--emerald);
+        }
+        .report-box h4:first-of-type { margin-top: 4px; }
+        .report-box p {
+            font-size: 1.12rem;
+            font-weight: 500;
+            line-height: 1.9;
+            color: #1a2530;
+            margin-bottom: 10px;
+        }
+        .report-box ul, .report-box ol {
+            padding-left: 24px;
+            margin: 6px 0 10px;
+        }
+        .report-box li {
+            font-size: 1.1rem;
+            font-weight: 500;
+            line-height: 1.85;
+            margin-bottom: 5px;
+            color: #1a2530;
+        }
+        .report-box strong { color: var(--emerald-deep); font-weight: 800; }
+
+        /* ----- SCROLL UP BUTTON ----- */
+        #scrollUpBtn {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            background: linear-gradient(135deg, #581C87, #1D4ED8);
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            box-shadow: 0 6px 24px rgba(126, 34, 206, 0.5);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            font-weight: 800;
+        }
+        #scrollUpBtn.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        #scrollUpBtn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 8px 30px rgba(29, 78, 216, 0.6);
+        }
+
+        /* ----- FOOTER ----- */
+        .footer-copy {
+            margin-top: 40px;
+            padding: 22px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #581C87 0%, #7E22CE 30%, #1D4ED8 60%, #059669 100%);
+            color: #ffffff;
+            text-align: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 28px;
+            font-weight: 700;
+            font-size: 0.98rem;
+        }
+        .footer-copy i { color: #FEF08A; margin-right: 6px; }
+        .footer-copy .highlight { font-weight: 800; color: #FEF08A; }
+
+        hr {
+            border: none;
+            border-top: 3px dotted #DDD6FE;
+            margin: 28px 0 10px;
+        }
+
+        .tip-box {
+            background: linear-gradient(135deg, #581C87 0%, #1D4ED8 100%);
+            color: #ffffff;
+            border-radius: 14px;
+            padding: 16px 22px;
+            margin: 12px 0;
+            font-weight: 500;
+            font-size: 1.1rem;
+            box-shadow: 0 6px 20px rgba(88, 28, 135, 0.30);
+        }
+        .tip-box i { margin-right: 8px; color: #FEF08A; }
+        .tip-box strong { color: #FEF08A; }
+
+        /* ----- RESPONSIVE ----- */
+        @media (max-width: 600px) {
+            .container { padding: 16px 12px 24px; border-radius: 20px; }
+            .main-header h1 { font-size: 1.5rem; }
+            .section-head { font-size: 1.35rem; padding: 10px 16px; }
+            .sub-head { font-size: 1.15rem; }
+            .qa-block .a { padding-left: 12px; }
+            .qa-block .q { font-size: 1.05rem; flex-wrap: wrap; }
+            .credit-bar {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+                font-size: 0.9rem;
+                padding: 10px 16px;
+            }
+            .glossary-grid { grid-template-columns: 1fr; }
+            #scrollUpBtn {
+                width: 50px; height: 50px; font-size: 1.3rem;
+                bottom: 18px; right: 18px;
+            }
+            .toc-section { padding: 14px 16px; }
+            .content-box { padding: 14px 16px; }
+            .content-box p,
+            .content-box ul,
+            .content-box ol,
+            .content-box li { font-size: 1.02rem; }
+            .qa-block .a { font-size: 1.02rem; }
+            table { font-size: 0.9rem; }
+            th, td { font-size: 0.9rem; padding: 6px 8px; }
+            .glossary-item strong { font-size: 1.05rem; }
+            .glossary-item p { font-size: 0.98rem; }
+            .activity-box p,
+            .activity-box li { font-size: 1.02rem; }
+            .mnemonic-card p,
+            .mnemonic-card li { font-size: 1.0rem; }
+            .mermaid-step { font-size: 0.8rem; padding: 4px 12px; min-width: 100px; }
+            .toc-grid a { font-size: 15px; }
+            .seminar-box { padding: 20px 16px; }
+            .seminar-box .seminar-title { font-size: 1.1rem; }
+            .seminar-box p, .seminar-box li { font-size: 1.02rem; }
+            .appeal-box { padding: 24px 18px; }
+            .appeal-box p { font-size: 1.02rem; }
+            .report-box { padding: 22px 16px; }
+            .report-box p, .report-box li { font-size: 1.02rem; }
+        }
+        @media (min-width: 768px) {
+            .container { padding: 36px 46px 50px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===== HEADER ===== -->
+        <div class="main-header">
+            <div>
+                <h1>
+                    <i class="fas fa-hand-fist"></i>
+                    एकाइ ७, पाठ २: दलित सवाल
+                </h1>
+                <div class="subtitle">
+                    कक्षा ११ · सामाजिक अध्ययन तथा जीवनोपयोगी शिक्षा
+                    <span class="badge-class"><i class="fas fa-check-circle"></i> परीक्षा विशेष क्याप्सुल</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== CREDIT BAR ===== -->
+        <div class="credit-bar">
+            <span>
+                <i class="fas fa-user-edit"></i>
+                <span class="name">Prepared by: Narayan Sir</span>
+            </span>
+            <span>
+                <i class="fas fa-envelope"></i>
+                <span class="email">nregmi511@gmail.com</span>
+            </span>
+            <span>
+                <i class="fas fa-copyright"></i>
+                कक्षा ११ – एकाइ ७, पाठ २
+            </span>
+        </div>
+
+        <!-- ===== TABLE OF CONTENTS ===== -->
+        <div class="toc-section" id="toc">
+            <h3><i class="fas fa-list-ul"></i> विषयसूची</h3>
+            <div class="toc-grid">
+                <a href="#section1"><i class="fas fa-chevron-right"></i> पारिभाषिक शब्दावली</a>
+                <a href="#section2"><i class="fas fa-chevron-right"></i> विस्तृत प्राज्ञिक नोट</a>
+                <a href="#section3"><i class="fas fa-chevron-right"></i> क्रियाकलाप समाधान</a>
+                <a href="#section4"><i class="fas fa-chevron-right"></i> अभ्यास समाधान</a>
+                <a href="#section5"><i class="fas fa-chevron-right"></i> परीक्षा उपयोगी Q&amp;A</a>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== १. पारिभाषिक शब्दावली ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section1">
+            <i class="fas fa-book-open"></i>
+            १. विषयगत पारिभाषिक शब्दावली
+            <span class="mark-badge blue">Glossary</span>
+        </div>
+
+        <div class="glossary-grid">
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#7E22CE; margin-right:4px;"></i> दलित (Dalit)</strong>
+                <p>वर्णश्रम जात व्यवस्था, वि.सं. १९१० को मुलुकी ऐन र परम्परागत छुवाछुतका कारण सामाजिक, आर्थिक, राजनीतिक, शैक्षिक र धार्मिक रूपमा राज्यको मूल प्रवाहबाट पछाडि पारिएका र उत्पीडनमा परेका जातजातिको समग्र समुदाय।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#7E22CE; margin-right:4px;"></i> वर्णश्रम व्यवस्था (Varnashrama System)</strong>
+                <p>प्राचीन कालमा श्रम र सीपका आधारमा समाजलाई चार वर्ण (ब्राह्मण, क्षत्री, वैश्य र शूद्र) मा विभाजन गरिएको र पछि जन्मका आधारमा जातमा रूपान्तरित भएको परम्परागत सामाजिक व्यवस्था।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#7E22CE; margin-right:4px;"></i> बालीघरे प्रथा (Balighare Pradhan)</strong>
+                <p>दलित समुदायका मानिसहरूले गैर-दलितहरूको घरमा सेवा (जस्तै: कपडा सिलाउने, औजार बनाउने, जुत्ता बनाउने आदि) पुर्‍याएबापत अन्न वा बालीका रूपमा वर्षभरिको श्रमको मूल्य पाउने परम्परागत श्रम-शोषणकारी प्रथा।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#7E22CE; margin-right:4px;"></i> सामाजिक इन्जिनियर (Social Engineers)</strong>
+                <p>आफ्नो श्रम, सीप, प्रविधि, धातुकला, वस्त्र निर्माण, सङ्गीत, नृत्य र स्थापत्यकलाद्वारा समाजलाई समृद्ध र आधुनिक बनाउन जग बसाल्ने श्रमजीवी दलित समुदायका कालीगडहरू।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#7E22CE; margin-right:4px;"></i> छुवाछुत तथा भेदभाव (Untouchability)</strong>
+                <p>जात, वंश वा परम्पराका आधारमा कुनै व्यक्ति वा समुदायलाई सार्वजनिक वा निजी स्थानमा प्रवेश गर्न, पानी वा खाना उपभोग गर्न, वा सेवासुविधा प्रयोग गर्नबाट वञ्चित गरिने अमानवीय र गैरकानुनी व्यवहार।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#7E22CE; margin-right:4px;"></i> राष्ट्रिय दलित आयोग (National Dalit Commission)</strong>
+                <p>नेपालको संविधानको धारा २५२ अनुसार स्थापित दलित समुदायको हक, हितको संरक्षण, सशक्तीकरण र नीतिगत सिफारिस गर्ने संवैधानिक निकाय।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#7E22CE; margin-right:4px;"></i> समानुपातिक समावेशीकरण (Proportional Inclusion)</strong>
+                <p>राज्यका सम्पूर्ण संरचना, प्रशासनिक निकाय, नीति निर्माण र निर्णय प्रक्रियामा दलित लगायत पछाडि पारिएका समुदायलाई जनसङ्ख्याको अनुपातका आधारमा सहभागिता गराउने सिद्धान्त।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#7E22CE; margin-right:4px;"></i> सकारात्मक विभेद / आरक्षण (Affirmative Action)</strong>
+                <p>ऐतिहासिक रूपमा पछाडि पारिएका दलित समुदायलाई राज्यको मूल प्रवाहमा ल्याउनका लागि शिक्षा, रोजगारी र राजनीतिमा दिइने विशेष सहुलियत र सिट आरक्षणको व्यवस्था।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#7E22CE; margin-right:4px;"></i> ऐन, २०६८</strong>
+                <p>जातीय तथा अन्य सामाजिक छुवाछुत र भेदभाव (कसुर र सजाय) ऐन, २०६८ — नेपालमा छुवाछुत र जातीय भेदभावलाई पूर्ण रूपमा कसुर ठहर गर्दै कसुरदारलाई कैद र जरिवानाको कानुनी व्यवस्था गर्ने ऐतिहासिक ऐन।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#7E22CE; margin-right:4px;"></i> सामाजिक न्याय (Social Justice)</strong>
+                <p>समाजमा विद्यमान विभेद, असमानता र उत्पीडनको अन्त्य गरी सबै नागरिकलाई समान अधिकार, अवसर, सम्मान र राज्यका स्रोतसाधनमा समतामूलक पहुँच सुनिश्चित गर्ने अवस्था।</p>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== २. विस्तृत प्राज्ञिक नोट ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section2">
+            <i class="fas fa-book"></i>
+            २. विस्तृत प्राज्ञिक नोट
+            <span class="mark-badge gold">Detailed Notes</span>
+        </div>
+
+        <!-- २.१ Concept & History -->
+        <div class="sub-head">
+            <i class="fas fa-clock-rotate-left"></i>
+            २.१ दलितको अवधारणा र ऐतिहासिक पृष्ठभूमि
+        </div>
+
+        <div class="content-box amber-light">
+            <ul>
+                <li><strong>शाब्दिक अर्थ:</strong> 'दलित' शब्दको अर्थ दमन गरिएको, थिचिएको, पछाडि पारिएको वा अधिकारबाट वञ्चित गराइएको भन्ने हुन्छ।</li>
+                <li><strong>दलित आयोगको परिभाषा:</strong> वर्णश्रम जात व्यवस्था, वि.सं. १९१० को मुलुकी ऐनबाट 'पानी नचल्ने र छोइछिटो हाल्नुपर्ने' भनी सामाजिक, आर्थिक, राजनीतिक, शैक्षिक र धार्मिक रूपमा राज्यको मूल प्रवाहबाट पछाडि पारिएका जातजाति।</li>
+                <li><strong>डा. भीमराव अम्बेडकर:</strong> भारतमा सन् १९२७ तिर वर्णव्यवस्था अनुसार अछुत बनाइएका अनगिन्ती जातहरूलाई सम्बोधन गर्न 'दलित' शब्दको प्रयोग गरेका थिए।</li>
+                <li><strong>नेपालमा संस्थागत प्रयोग:</strong> वि.सं. २०२४ मा गठित <strong>नेपाल राष्ट्रिय दलित जनविकास परिषद्</strong>को गठनसँगै 'दलित' शब्दको संस्थागत प्रयोग सुरु भयो।</li>
+                <li><strong>जनसङ्ख्या (जनगणना २०६८):</strong> राष्ट्रिय जनसङ्ख्यामा दलितको कुल योगदान <strong>१२.६%</strong> (३३,८४,०४३ जनसङ्ख्या)।</li>
+            </ul>
+        </div>
+
+        <!-- २.२ Four Problems + Population Table -->
+        <div class="sub-head">
+            <i class="fas fa-triangle-exclamation"></i>
+            २.२ दलित समुदायका मुख्य ४ समस्याहरू
+        </div>
+
+        <div class="content-box pink-light">
+            <ul>
+                <li><strong>(क) आर्थिक समस्या:</strong> भूमिहीनता, बेरोजगारी, परम्परागत पेसा (बालीघरे प्रथा) मा सीमित हुनु, आधुनिक प्रविधि र पुँजीको अभाव, र गरिबी।</li>
+                <li><strong>(ख) राजनीतिक तथा प्रशासनिक समस्या:</strong> नीति निर्माण, विधायिका, कार्यपालिका, न्यायपालिका र प्रशासनिक संयन्त्रमा समानुपातिक र सार्थक उपस्थितिको कमी।</li>
+                <li><strong>(ग) सामाजिक-सांस्कृतिक समस्या:</strong> छुवाछुत र जातीय भेदभाव, शिक्षामा न्यून पहुँच, सामाजिक अपमान, आत्मसम्मानमा ठेस र सार्वजनिक थलोहरूमा विभेद।</li>
+                <li><strong>(घ) व्यक्तिगत र क्षमता सम्बन्धी समस्या:</strong> व्यक्तिगत स्वतन्त्रता र मौलिक क्षमताको उपयोगबाट वञ्चित हुनु, व्यावसायिक अभिवृद्धि र सीप प्रवर्धनमा बाधा।</li>
+            </ul>
+        </div>
+
+        <div class="table-wrap">
+            <div class="table-caption"><i class="fas fa-table"></i> दलित समुदायको जनसङ्ख्यिक वर्गीकरण (जनगणना २०६८)</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width:20%;">क्षेत्र/समूह</th>
+                        <th style="width:40%;">मुख्य जातहरू/थरहरू</th>
+                        <th style="width:15%;">समूह सङ्ख्या</th>
+                        <th style="width:25%;">जनसङ्ख्या प्रतिशत</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>पहाडी दलित</strong></td>
+                        <td>कामी, दमाई, सार्की, गाउँले, वादी, गन्धर्व आदि</td>
+                        <td>५ समूह</td>
+                        <td>८.१%</td>
+                    </tr>
+                    <tr>
+                        <td><strong>नेवारी दलित</strong></td>
+                        <td>कपाली (कुसुले), पोडे, च्यामे, कासाइ, कँडेल आदि</td>
+                        <td>—</td>
+                        <td>(नेवारी सांस्कृतिक दलित)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>मधेसी दलित</strong></td>
+                        <td>चमार, मुसहर, दुसाध (पासवान), तत्मा, डोम, खत्वे, बातर आदि</td>
+                        <td>१५ समूह</td>
+                        <td>४.५%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- २.३ Social Engineers -->
+        <div class="sub-head">
+            <i class="fas fa-hammer"></i>
+            २.३ दलित समुदायका मानिसहरू 'सामाजिक इन्जिनियर र आविष्कारक' का रूपमा
+        </div>
+
+        <div class="content-box green-light">
+            <ul>
+                <li><strong>श्रम र सीपका धनी:</strong> दलित समुदायका मानिसहरू धातुकला (सुन, चाँदी, फलाम, तामाका औजार तथा गहना), सौन्दर्य, वस्त्र (लुगा सिलाउने सीप), सङ्गीत (गन्धर्व र दमाईं समुदायको साङ्गीतिक योगदान), नृत्य, र भवन/मन्दिर निर्माण कलामा पोख्त छन्।</li>
+                <li><strong>आविष्कारक भूमिका:</strong> मानव समाजको आवश्यकता अनुसार नयाँ-नयाँ औजार र कृषि प्रविधिको निर्माण गरी समाजलाई समृद्ध बनाउन यिनीहरूले ऐतिहासिक 'सामाजिक इन्जिनियर' को भूमिका निर्वाह गरेका छन्।</li>
+                <li><strong>चुनौती:</strong> परम्परागत सीपलाई आधुनिक तालिम, बजार र पुँजीसँग जोड्न नसक्दा र जातीय हेपाहा दृष्टिकोणका कारण उनीहरूको सीप र क्षमता दबिन पुगेको छ।</li>
+            </ul>
+        </div>
+
+        <!-- २.४ Constitutional Provisions -->
+        <div class="sub-head">
+            <i class="fas fa-scroll"></i>
+            २.४ दलित अधिकार, संवैधानिक तथा कानुनी व्यवस्थाहरू
+        </div>
+
+        <div class="content-box blue-light">
+            <p><strong>नेपालको संविधान (२०७२) का मुख्य प्रावधानहरू:</strong></p>
+            <ul>
+                <li><strong>धारा २४ (छुवाछुत तथा भेदभाव विरुद्धको हक):</strong> कुनै पनि व्यक्तिलाई उत्पत्ति, जात, जाति, समुदाय, पेसा, व्यवसाय वा शारीरिक अवस्थाका आधारमा छुवाछुत वा भेदभाव गर्न नपाइने।</li>
+                <li><strong>धारा ४० (दलितको हक):</strong> राज्यका सबै निकायमा दलितलाई समानुपातिक सहभागिताको हक, नि:शुल्क शिक्षा, उच्च शिक्षामा छात्रवृत्ति, भूमिहीन दलितलाई जमिन र आवासविहीन दलितलाई आवासको व्यवस्था।</li>
+                <li><strong>धारा २५२ (राष्ट्रिय दलित आयोग):</strong> संवैधानिक आयोगको रूपमा दलित हकहितको संरक्षणका लागि क्रियाशील।</li>
+            </ul>
+        </div>
+
+        <div class="content-box teal-light">
+            <p><strong>आरक्षण व्यवस्था:</strong></p>
+            <ul>
+                <li>निजामती सेवा, सुरक्षा निकाय र अन्य सार्वजनिक सेवामा कुल ४५% समावेशी आरक्षण मध्ये <strong>९% सिट दलितका लागि</strong> छुट्याइएको छ।</li>
+                <li>राजनीतिक क्षेत्रमा: गाउँपालिका/नगरपालिकाको कार्यपालिकामा दलित वा अल्पसङ्ख्यकबाट प्रतिनिधि, र वडा समितिमा अनिवार्य १ जना दलित महिला सदस्यको संवैधानिक व्यवस्था।</li>
+            </ul>
+        </div>
+
+        <div class="content-box gold-light">
+            <p><strong>जातीय तथा अन्य सामाजिक छुवाछुत र भेदभाव (कसुर र सजाय) ऐन, २०६८:</strong></p>
+            <ul>
+                <li><strong>कसुरहरू:</strong> सार्वजनिक वा निजी स्थानमा प्रवेश रोक लगाउनु, सेवा बहिष्कार गर्नु, छुवाछुत गर्नु, पेसा व्यवसायमा रोक लगाउनु, वा जातीय आधारमा भड्काउनु।</li>
+                <li><strong>सजाय:</strong> कसुरको गम्भीरता अनुसार <strong>३ महिनादेखि ३ वर्षसम्म कैद र ५० हजारदेखि २ लाख रुपियाँसम्म जरिवाना</strong> वा दुवै सजाय हुन सक्ने।</li>
+            </ul>
+        </div>
+
+        <div class="mnemonic-card">
+            <div class="mn-title"><i class="fas fa-lightbulb"></i> घोक्ने सुत्र — दलितका संवैधानिक हकहरू</div>
+            <div class="mn-code">२४ – ४० – २५२</div>
+            <ul>
+                <li><strong>धारा २४:</strong> छुवाछुत तथा भेदभाव विरुद्धको हक</li>
+                <li><strong>धारा ४०:</strong> दलितको हक (शिक्षा, भूमि, आवास, समानुपातिक)</li>
+                <li><strong>धारा २५२:</strong> राष्ट्रिय दलित आयोग</li>
+                <li><strong>आरक्षण:</strong> ४५% मध्ये ९% दलित</li>
+                <li><strong>सजाय (ऐन २०६८):</strong> ३ महिना–३ वर्ष कैद + ५० हजार–२ लाख जरिवाना</li>
+            </ul>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ३. क्रियाकलाप समाधान ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section3">
+            <i class="fas fa-pen-to-square"></i>
+            ३. क्रियाकलापको पूर्ण समाधान
+            <span class="mark-badge green">Activities</span>
+        </div>
+
+        <!-- Activity 1 — Seminar -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-users-rectangle"></i> क्रियाकलाप १ (पृष्ठ १०९): दलितको सशक्तीकरण र अवस्था सुधारका लागि सेमिनार कार्यपत्रको नमुना</p>
+        </div>
+
+        <div class="seminar-box">
+            <div class="seminar-head">
+                <div class="seminar-label">📄 सेमिनार कार्यपत्र</div>
+                <div class="seminar-title">दलित समुदायको सशक्तीकरण र अवस्था सुधारका लागि एकीकृत रणनीति</div>
+                <div class="seminar-author">प्रस्तुतकर्ता: विद्यार्थी प्रतिनिधि</div>
+            </div>
+
+            <h4>१. पृष्ठभूमि</h4>
+            <p>नेपाली समाजमा शताब्दीऔँदेखि कायम जातीय छुवाछुत र भेदभावका कारण दलित समुदाय सामाजिक, आर्थिक र राजनीतिक रूपमा उत्पीडनमा पर्दै आएका छन्। कुल जनसङ्ख्याको १२.६% हिस्सा ओगटेको यस समुदायको सर्वाङ्गीण विकासबिना समृद्ध नेपालको परिकल्पना असम्भव छ।</p>
+
+            <h4>२. दायित्व र कार्य योजना</h4>
+
+            <h5>(क) व्यक्ति/नागरिकको तहबाट गर्नुपर्ने कार्यहरू:</h5>
+            <ul>
+                <li>आफ्नो मन र व्यवहारबाट छुवाछुत तथा जातीय श्रेष्ठताको भावना पूर्ण रूपमा त्याग्ने।</li>
+                <li>दलित समुदायका सीप, प्रविधि र उत्पादनको सम्मान गर्दै उपभोग र प्रवर्धन गर्ने।</li>
+                <li>समाजमा हुने छुवाछुतजन्य घटनाको खुलेर विरोध गर्ने र कानुनी उपचारमा सहयोग पुर्‍याउने।</li>
+            </ul>
+
+            <h5>(ख) स्थानीय समुदायको तहबाट गर्नुपर्ने कार्यहरू:</h5>
+            <ul>
+                <li>सामाजिक, धार्मिक तथा सांस्कृतिक मेला, पूजापाठ र उत्सवहरूमा दलित समुदायको समान र सहभोजयुक्त सहभागिता सुनिश्चित गर्ने।</li>
+                <li>सामुदायिक सचेतना अभिवृद्धि गर्न 'छुवाछुतमुक्त टोल/गाउँ' अभियान सञ्चालन गर्ने।</li>
+                <li>बालीघरे प्रथा जस्ता शोषणकारी परम्परा अन्त्य गरी श्रमको उचित ज्याला निर्धारण गर्ने।</li>
+            </ul>
+
+            <h5>(ग) स्थानीय सरकार (गाउँपालिका/नगरपालिका) ले गर्नुपर्ने कार्यहरू:</h5>
+            <ul>
+                <li>भूमिहीन दलितहरूलाई आवास र कृषि योग्य जमिनको प्रबन्ध गर्ने।</li>
+                <li>परम्परागत सीप (आरन सीप, सिलाई-कटाई, छाला जुत्ता निर्माण) लाई आधुनिक प्रविधि र अनुदानसँग जोडी 'दलित उद्यमशीलता विकास कार्यक्रम' सञ्चालन गर्ने।</li>
+                <li>दलित बालबालिकाहरूका लागि गुणस्तरीय र नि:शुल्क प्राविधिक तथा व्यावसायिक शिक्षाको ग्यारेन्टी गर्ने।</li>
+                <li>स्थानीय न्यायिक समिति मार्फत छुवाछुतका घटनामा द्रुत र निष्पक्ष कानुनी कारबाही गर्ने।</li>
+            </ul>
+        </div>
+
+        <!-- Activity 2 — Act 2068 Table -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-scale-balanced"></i> क्रियाकलाप २ (पृष्ठ १०९): जातीय तथा अन्य सामाजिक छुवाछुत र भेदभाव (कसुर र सजाय) ऐन, २०६८ का प्रमुख कानुनी व्यवस्थाहरू</p>
+        </div>
+
+        <div class="table-wrap">
+            <div class="table-caption"><i class="fas fa-gavel"></i> ऐन, २०६८ का मुख्य कसुर र सजाय</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width:8%;">क्र.सं.</th>
+                        <th style="width:52%;">ऐनमा उल्लिखित मुख्य कसुरहरू (Offences)</th>
+                        <th style="width:40%;">कानुनी सजाय (Punishments)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>१.</td>
+                        <td>प्रथा, परम्परा वा जातका आधारमा छुवाछुत र भेदभाव गरेमा</td>
+                        <td>३ महिनादेखि ३ वर्षसम्म कैद वा ५० हजारदेखि २ लाख रुपियाँसम्म जरिवाना वा दुवै।</td>
+                    </tr>
+                    <tr>
+                        <td>२.</td>
+                        <td>सार्वजनिक वा निजी स्थानमा प्रवेश, उपस्थिति वा भाग लिन रोक लगाएमा</td>
+                        <td>३ महिनादेखि ३ वर्षसम्म कैद र ५० हजारदेखि २ लाख रुपियाँसम्म जरिवाना।</td>
+                    </tr>
+                    <tr>
+                        <td>३.</td>
+                        <td>सार्वजनिक सेवा, समारोह वा धार्मिक कार्यबाट वञ्चित गरेमा</td>
+                        <td>कानुनी कारबाहीका साथै पीडितलाई क्षतिपूर्ति भराइने।</td>
+                    </tr>
+                    <tr>
+                        <td>४.</td>
+                        <td>कुनै पेसा वा व्यवसाय गर्न रोक लगाएमा वा बाध्य पारेमा</td>
+                        <td>३ महिनादेखि ३ वर्षसम्म कैद वा जरिवाना।</td>
+                    </tr>
+                    <tr>
+                        <td>५.</td>
+                        <td>जातीय छुवाछुत गर्न भड्काउने, उक्साउने वा सहभागी भएमा</td>
+                        <td>मुख्य कसुरदार सरह वा कसुरको मात्रा हेरी सजाय।</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Activity 3 — Public Appeal -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-bullhorn"></i> क्रियाकलाप ३ (पृष्ठ १०९): छुवाछुत अमानवीय र गैरकानुनी कार्य हो भन्दै सचेतना जगाउने सार्वजनिक पत्र</p>
+        </div>
+
+        <div class="appeal-box">
+            <div class="appeal-meta">
+                <span><i class="fas fa-calendar"></i> मिति: २०८३/०८/१२</span>
+                <span><i class="fas fa-tag"></i> विषय: जातीय छुवाछुत र भेदभाव अन्त्यका लागि हार्दिक अपिल</span>
+            </div>
+
+            <div class="appeal-salutation">आदरणीय आमाबुबा, दाजुभाइ तथा दिदीबहिनीहरू,</div>
+
+            <p>हाम्रो समाज २१ौँ शताब्दीको आधुनिक र लोकतान्त्रिक युगमा प्रवेश गरिसकेको छ। तर, दुःखको कुरा, आज पनि हाम्रो समाजमा जातका आधारमा मानिस-मानिसबिच छुवाछुत, भेदभाव र अमानवीय व्यवहार कायम रहेको सुन्न र देख्न पाइन्छ।</p>
+
+            <p>नेपालको संविधानको धारा २४ ले जातीय छुवाछुतलाई पूर्ण रूपमा निषेध गरेको छ भने 'जातीय तथा अन्य सामाजिक छुवाछुत र भेदभाव (कसुर र सजाय) ऐन, २०६८' ले यसलाई कडा दण्डनीय अपराध मानेको छ। मानिस जन्मले ठुलो वा सानो हुँदैन; मानिस उसको विचार, कर्म र मानवीय गुणले श्रेष्ठ हुन्छ। दलित समुदायले हाम्रो समाजको निर्माण, धातुकला, कपडा, सङ्गीत र प्रविधिमा दिएको योगदान अतुलनीय छ।</p>
+
+            <p>तसर्थ, आउनुहोस्, हामी सबै मिलेर आफ्नो घर, टोल र समुदायबाट जातीय छुवाछुतको पूर्ण अन्त्य गरौँ। छुवाछुत गर्ने वा प्रोत्साहन गर्ने जोकोहीलाई कानुनी दायरामा ल्याउन सहयोग गरौँ र एउटा समतामूलक, न्यायपूर्ण र सभ्य समाजको निर्माण गरौँ।</p>
+
+            <div class="appeal-sign">
+                <div class="sign-name">सचेत नागरिक समाज तथा युवा समूह</div>
+                <div class="sign-note">(सार्वजनिक स्थलमा प्रदर्शन तथा वितरणका लागि तयार पारिएको)</div>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ४. अभ्यास समाधान ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section4">
+            <i class="fas fa-list-check"></i>
+            ४. अभ्यासको पूर्ण समाधान
+            <span class="mark-badge purple">Exercises</span>
+        </div>
+
+        <!-- Exercise 1 -->
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">(१)</span><span>दलित भन्नाले कस्ता मानिसहरूको समूहलाई बुझाउँछ? स्पष्ट पार्नुहोस्।</span></div>
+            <div class="a">
+                <p>'दलित' भन्नाले पौराणिक वर्णश्रम व्यवस्था, वि.सं. १९१० को मुलुकी ऐन र सामाजिक कुप्रथाका कारण परापूर्वकालदेखि आर्थिक, सामाजिक, राजनीतिक, शैक्षिक र धार्मिक रूपमा राज्यको मूल प्रवाहबाट पछाडि पारिएका, उत्पीडित र 'अछुत' भनी विभेद गरिएका जातजातिको समग्र समुदायलाई बुझाउँछ।</p>
+                <p>दलित राष्ट्रिय आयोगका अनुसार परम्परागत रूपमा सामाजिक र आर्थिक रूपमा वञ्चितीकरणमा परेका पहाडी, नेवारी र मधेसी दलित समूहहरू यसअन्तर्गत पर्दछन्। दलित कुनै छुट्टै जाति नभई ऐतिहासिक रूपमा राज्य र समाजद्वारा विभेदमा पारिएका बहुविध श्रमजीवी कालीगड र कालीगड समुदायको साझा पहिचान हो।</p>
+            </div>
+        </div>
+
+        <!-- Exercise 2 -->
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">(२)</span><span>नेपालमा दलित समुदायले भोग्नुपरेका मुख्य समस्याहरू के-के हुन्? बुँदागत रूपमा वर्णन गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>नेपालमा दलित समुदायले प्राचीन कालदेखि भोग्दै आएका मुख्य समस्याहरूलाई देहायका बुँदाहरूमा स्पष्ट पार्न सकिन्छ:</p>
+                <ol>
+                    <li><strong>आर्थिक भूमिहीनता र बालीघरे प्रथा:</strong> अधिकांश दलितहरू भूमिहीन छन्। उनीहरू परम्परागत बालीघरे प्रथा र न्यून ज्यालामा काम गर्न बाध्य छन्, जसले गर्दा गरिबी र बेरोजगारी उच्च छ।</li>
+                    <li><strong>सामाजिक छुवाछुत र अपमान:</strong> कानुनले प्रतिबन्ध लगाए पनि ग्रामीण र कतिपय सहरी क्षेत्रमा धारा, मन्दिर, घर र सार्वजनिक समारोहहरूमा छुवाछुत र सामाजिक बहिष्कारको सामना गर्नुपरेको छ।</li>
+                    <li><strong>राजनीतिक र प्रशासनिक प्रतिनिधित्वको कमी:</strong> राज्यका नीति निर्माण तह, न्यायपालिका र निजामती प्रशासनमा दलित समुदायको समानुपातिक र सार्थक उपस्थिति अझै हुन सकेको छैन।</li>
+                    <li><strong>शिक्षा र स्वास्थ्यमा न्यून पहुँच:</strong> गरिबी र सामाजिक विभेदका कारण दलित बालबालिकाहरूको गुणस्तरीय शिक्षा, उच्च शिक्षा र स्वास्थ्य सेवासुविधामा पहुँच कमजोर छ।</li>
+                    <li><strong>क्षमता दबाउनु र आत्मसम्मानको कमी:</strong> परम्परागत सीप र प्रतिभा हुँदाहुँदै पनि बजार, पुँजी र आधुनिक प्रविधिको अभावमा उनीहरूको क्षमता दबिएर रहेकाले स्वाभिमानपूर्वक जीवन यापनमा बाधा पुगेको छ।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Exercise 3 -->
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">(३)</span><span>दलित समुदायका मानिसहरूलाई 'सामाजिक इन्जिनियर र आविष्कारक' भनिनुका कारणहरू पुष्टि गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>दलित समुदायका मानिसहरूलाई समाजका वास्तविक <strong>'सामाजिक इन्जिनियर र आविष्कारक'</strong> भनिनु मानवाधिकार र समाजशास्त्रीय दृष्टिकोणले पूर्ण रूपमा सत्य छ। यसका मुख्य कारणहरू निम्न बमोजिम छन्:</p>
+                <ul>
+                    <li><strong>धातुकला र औजार निर्माण:</strong> कामी समुदायले फलाम, तामा, काँस, सुन र चाँदी जस्ता धातुहरू पगालेर कृषि औजार (कुटो, कोदालो, हँसियाँ), घरायसी भाँडाकुँडा, गहना र हातहतियारको आविष्कार र निर्माण गरी समाजलाई कृषि र आधुनिक युगमा प्रवेश गराए।</li>
+                    <li><strong>वस्त्र र जुत्ता निर्माण:</strong> दमाईं र सार्की समुदायले कपडा सिलाउने सीप, धागो र छाला प्रशोधन गरी जुत्ता तथा पोसाक निर्माण गरेर मानव समाजलाई सभ्य र सुसंस्कृत बनाए।</li>
+                    <li><strong>साङ्गीतिक र सांस्कृतिक योगदान:</strong> गन्धर्व र दमाईं समुदायले मादल, सारङ्गी, नौमती बाजा, पञ्चै बाजा जस्ता परम्परागत साङ्गीतिक बाजाको आविष्कार र संरक्षण गरी समाजको सांस्कृतिक वैभव जोगाए।</li>
+                    <li><strong>स्थापत्य र निर्माण कला:</strong> भवन, मन्दिर, काठ र ढुङ्गाका कलात्मक संरचना निर्माणमा दलित कालीगडहरूको हस्तकला र इन्जिनियरिङ कौशल प्रयोग भएको छ।</li>
+                </ul>
+                <p>यसरी मानव समाजलाई आवश्यक पर्ने वस्तु, प्रविधि र कलाको सिर्जना गर्ने पहिलो प्राविधिक र आविष्कारक दलित समुदाय नै भएकाले उनीहरूलाई सामाजिक इन्जिनियर भनिएको हो।</p>
+            </div>
+        </div>
+
+        <!-- Exercise 4 -->
+        <div class="qa-block color4">
+            <div class="q"><span class="qnum">(४)</span><span>नेपालको संविधान र विद्यमान कानुनमा दलित अधिकार र आरक्षण सम्बन्धी गरिएका व्यवस्थाहरूको विश्लेषणात्मक समीक्षा गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>नेपालमा दलित समुदायको उत्थान र सशक्तीकरणका लागि संवैधानिक र कानुनी रूपमा महत्त्वपूर्ण व्यवस्थाहरू गरिएका छन्, जसको विश्लेषणात्मक समीक्षा निम्न बमोजिम छ:</p>
+
+                <p><span class="step-title">१. संवैधानिक व्यवस्थाहरू (सकारात्मक पक्ष):</span></p>
+                <ul>
+                    <li><strong>नेपालको संविधान (२०७२)</strong> को धारा २४ ले जातीय छुवाछुत र भेदभावलाई गम्भीर अपराध मानेको छ।</li>
+                    <li>धारा ४० मा दलितको हकअन्तर्गत प्राथमिकदेखि उच्च शिक्षासम्म छात्रवृत्तिसहित नि:शुल्क शिक्षा, भूमिहीन दलितलाई जमिन, आवासविहीनलाई आवास र समानुपातिक सहभागिताको ग्यारेन्टी गरिएको छ।</li>
+                    <li>धारा २५२ मा राष्ट्रिय दलित आयोगलाई संवैधानिक मान्यता दिइएको छ।</li>
+                </ul>
+
+                <p><span class="step-title">२. आरक्षण र समावेशीकरण:</span></p>
+                <ul>
+                    <li>निजामती र सार्वजनिक सेवाको ४५% समावेशी सिटमध्ये ९% सिट दलितका लागि सुरक्षित गरिएको छ।</li>
+                    <li>स्थानीय तहको वडा समितिमा १ जना दलित महिला अनिवार्य हुनुपर्ने व्यवस्थाले स्थानीय नेतृत्वमा दलित महिलाको पहुँच बढाएको छ।</li>
+                </ul>
+
+                <p><span class="step-title">३. कानुनी सजायको व्यवस्था:</span></p>
+                <ul>
+                    <li><strong>जातीय तथा अन्य सामाजिक छुवाछुत र भेदभाव (कसुर र सजाय) ऐन, २०६८</strong> ले छुवाछुत गर्नेलाई ३ महिनादेखि ३ वर्षसम्म कैद र ५० हजारदेखि २ लाख रुपियाँसम्म जरिवानाको कडा सजाय तोकेको छ।</li>
+                </ul>
+
+                <p><span class="step-title">४. समीक्षात्मक निष्कर्ष (चुनौती र भावी दिशा):</span></p>
+                <p>संवैधानिक र कानुनी व्यवस्थाहरू निकै प्रगतिशील र उत्कृष्ट भए तापनि <strong>कार्यान्वयनको पक्ष फितलो</strong> रहेको छ। प्रहरी प्रशासनमा छुवाछुतका मुद्दा दर्ता गर्न हिचकिचाउनु, भूमिहीन दलितले अझै जमिन नपाउनु, र ग्रामीण क्षेत्रमा अझै पनि छुवाछुत कायम रहनुले कानुनी संरक्षणको व्यावहारिक उपभोग पूर्ण रूपमा हुन सकेको छैन। तसर्थ, कानुनी सजायको कडा कार्यान्वयन र व्यापक सामाजिक-आर्थिक सशक्तीकरण आजको आवश्यकता हो।</p>
+            </div>
+        </div>
+
+        <!-- Project — Study Report -->
+        <div class="sub-head">
+            <i class="fas fa-clipboard-list"></i>
+            परियोजना कार्य: स्थानीय तहमा दलित समुदायको सामाजिक-आर्थिक अवस्था अध्ययन प्रतिवेदन
+        </div>
+
+        <div class="report-box">
+            <div class="report-meta">
+                <span><i class="fas fa-file-lines"></i> प्रतिवेदन शीर्षक: सूर्यविनायक नगरपालिका वडा नं. ४ मा दलित समुदायको सामाजिक-आर्थिक स्थिति अध्ययन</span>
+                <span><i class="fas fa-user-graduate"></i> अध्ययनकर्ता: कक्षा ११ का विद्यार्थीहरू</span>
+            </div>
+
+            <h4>१. परिचय</h4>
+            <p>यो प्रतिवेदन सूर्यविनायक नगरपालिका वडा नं. ४ मा बसोबास गर्ने दलित समुदायको सामाजिक, आर्थिक र शैक्षिक अवस्थाको अध्ययन गरी तयार पारिएको हो।</p>
+
+            <h4>२. अध्ययनका मुख्य खोजहरू (Findings)</h4>
+            <ul>
+                <li><strong>आर्थिक अवस्था:</strong> कुल ३० दलित परिवारमध्ये ६०% परिवार परम्परागत ज्यालादारी र आरन/सिलाई पेसामा आधारित छन्। ४०% युवाहरू वैदेशिक रोजगारी र गैर-सरकारी सेवामा संलग्न छन्।</li>
+                <li><strong>शैक्षिक स्थिति:</strong> साक्षरता दर ७५% पुगेको भए तापनि उच्च शिक्षा हासिल गर्ने दलित युवाहरूको सङ्ख्या १५% मात्र रहेको छ।</li>
+                <li><strong>सामाजिक अवस्था:</strong> सार्वजनिक स्थलमा प्रत्यक्ष छुवाछुत नभए तापनि अन्तरजातीय विवाह र सांस्कृतिक कार्यहरूमा अझै पनि अदृश्य सामाजिक सङ्कुचन कायम रहेको पाइयो।</li>
+            </ul>
+
+            <h4>३. सुझावहरू</h4>
+            <ol>
+                <li>स्थानीय सरकारले परम्परागत आरन र सिलाई सीपलाई आधुनिक मेसिनरी प्रविधिसँग जोड्न अनुदान उपलब्ध गराउनुपर्ने।</li>
+                <li>दलित बालबालिकाका लागि प्राविधिक शिक्षामा थप छात्रवृत्तिको व्यवस्था गरिनुपर्ने।</li>
+            </ol>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ५. परीक्षा उपयोगी Q&A ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section5">
+            <i class="fas fa-graduation-cap"></i>
+            ५. परीक्षा विशेष सम्भावित प्रश्नोत्तर
+            <span class="mark-badge pink">Practice Q&amp;A</span>
+        </div>
+
+        <!-- 1-mark -->
+        <div class="sub-head">
+            <i class="fas fa-circle-check"></i>
+            अति संक्षिप्त प्रश्नोत्तरहरू (१ अङ्क)
+        </div>
+
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">प्रश्न १:</span><span>नेपालमा 'दलित' शब्दको संस्थागत प्रयोग कहिले र कुन संस्थाको गठनसँगै सुरु भएको हो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> नेपालमा वि.सं. २०२४ मा गठित 'नेपाल राष्ट्रिय दलित जनविकास परिषद्' को गठनसँगै 'दलित' शब्दको संस्थागत प्रयोग सुरु भएको हो।</p></div>
+        </div>
+
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">प्रश्न २:</span><span>राष्ट्रिय जनगणना २०६८ अनुसार नेपालमा दलित समुदायको जनसङ्ख्या प्रतिशत कति रहेको छ?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> राष्ट्रिय जनगणना २०६८ अनुसार नेपालमा दलित समुदायको जनसङ्ख्या कुल जनसङ्ख्याको १२.६% (३३,८४,०४३) रहेको छ।</p></div>
+        </div>
+
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">प्रश्न ३:</span><span>नेपालको संविधानको कुन धारामा छुवाछुत तथा भेदभाव विरुद्धको मौलिक हकको व्यवस्था गरिएको छ?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> नेपालको संविधानको धारा २४ मा छुवाछुत तथा भेदभाव विरुद्धको मौलिक हकको व्यवस्था गरिएको छ।</p></div>
+        </div>
+
+        <div class="qa-block color4">
+            <div class="q"><span class="qnum">प्रश्न ४:</span><span>'जातीय तथा अन्य सामाजिक छुवाछुत र भेदभाव (कसुर र सजाय) ऐन, २०६८' अनुसार छुवाछुतको कसुर गर्नेलाई के-कस्तो सजाय हुन्छ?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> छुवाछुतको कसुर गर्ने व्यक्तिलाई ३ महिनादेखि ३ वर्षसम्म कैद वा ५० हजारदेखि २ लाख रुपियाँसम्म जरिवाना वा दुवै सजाय हुन सक्छ।</p></div>
+        </div>
+
+        <div class="qa-block color5">
+            <div class="q"><span class="qnum">प्रश्न ५:</span><span>नेपालमा सार्वजनिक सेवाको समावेशी आरक्षण (४५%) मध्ये दलित समुदायका लागि कति प्रतिशत सिट तोकिएको छ?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> सार्वजनिक सेवाको समावेशी आरक्षण (४५%) मध्ये दलित समुदायका लागि ९% सिट तोकिएको छ।</p></div>
+        </div>
+
+        <!-- 5-mark -->
+        <div class="sub-head">
+            <i class="fas fa-pen-nib"></i>
+            संक्षिप्त प्रश्नोत्तर (५ अङ्क)
+        </div>
+
+        <div class="qa-block color6">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>दलित समुदायमा विद्यमान 'बालीघरे प्रथा' भनेको के हो? यसले दलितको सामाजिक-आर्थिक विकासमा पारेका प्रभावहरू उल्लेख गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>दलित समुदायका कालीगडहरू (कामी, दमाईं, सार्की आदि) ले गैर-दलित घरपरिवारको फलामका औजार बनाउने, कपडा सिलाउने वा जुत्ता बनाउने काम वर्षभरि गरेबापत नगद ज्यालाको सट्टा वार्षिक रूपमा निश्चित बाली (अन्न) पाउने परम्परागत प्रथालाई <strong>बालीघरे प्रथा</strong> भनिन्छ।</p>
+                <p><strong>यस प्रथाले पारेका नकारात्मक प्रभावहरू:</strong></p>
+                <ol>
+                    <li><strong>श्रमको अवमूल्यन:</strong> दिनभर कडा परिश्रम गर्दा पनि ज्यालाको रूपमा अलिकति अन्न मात्र पाइने भएकाले श्रमको उचित मूल्य प्राप्त भएन।</li>
+                    <li><strong>आर्थिक निर्भरता र गरिबी:</strong> नगद आम्दानी नहुँदा दलित परिवारहरू सधैँ गैर-दलित साहुहरूमाथि आश्रित भई भूमिहीन र गरिब रहन पुगे।</li>
+                    <li><strong>सामाजिक दासता:</strong> यस प्रथाले दलितहरूलाई सधैँ 'सेवाग्राही' नभई 'सेवक' को रूपमा हेर्ने हेपाहा दृष्टिकोण कायम राख्यो।</li>
+                    <li><strong>आधुनिकीकरणमा बाधा:</strong> परम्परागत बालीघरे श्रममा अल्झिँदा नयाँ व्यावसायिक शिक्षा र उद्यमशीलता विकास गर्ने अवसर प्राप्त भएन।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- 8-mark -->
+        <div class="sub-head">
+            <i class="fas fa-trophy"></i>
+            लामो उत्तरात्मक प्रश्न (८ अङ्क — NEB ४-चरण ढाँचा)
+        </div>
+
+        <div class="qa-block color8">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>"जातीय छुवाछुत र भेदभाव अमानवीय, गैरकानुनी र सामाजिक विकासको बाधक हो।" — यस भनाइलाई नेपालको कानुनी व्यवस्था र व्यावहारिक धरातल जोडेर विश्लेषणात्मक विवेचना गर्नुहोस्।</span></div>
+            <div class="a">
+
+                <p><span class="step-title">१. परिचय (Introduction):</span></p>
+                <p>मानव अधिकारको विश्वव्यापी घोषणापत्र र आधुनिक लोकतान्त्रिक मूल्यमान्यता अनुसार संसारका सबै मानिसहरू जन्मजात स्वतन्त्र र समान हुन्छन्। तर, नेपालमा प्राचीन वर्णव्यवस्था र सामन्ती सोचका कारण दलित समुदायमाथि शताब्दीऔँदेखि लादिएको <strong>जातीय छुवाछुत र भेदभाव</strong> एक कलङ्कको रूपमा रहँदै आएको छ। छुवाछुत केवल सामाजिक कुप्रथा मात्र नभई अमानवीय व्यवहार, गम्भीर गैरकानुनी अपराध र सिङ्गो राष्ट्रको समावेशी विकासको मुख्य बाधक हो।</p>
+
+                <p><span class="step-title">२. मुख्य विश्लेषण तथा तर्क (Core Analysis & Arguments):</span></p>
+                <p>जातीय छुवाछुतका नकारात्मक आयामहरूलाई देहायका पक्षहरूबाट विश्लेषणात्मक रूपमा स्पष्ट पार्न सकिन्छ:</p>
+
+                <div class="content-box pink-light" style="margin:10px 0;">
+                    <p><strong>(क) अमानवीय पक्ष:</strong></p>
+                    <p>एउटै मानव जातिको रगत र शरीर हुँदाहुँदै जातका आधारमा पानी नचल्ने, छोइछिटो गर्ने र सार्वजनिक स्थानमा रोक लगाउनु मानव अधिकार र मानवीय संवेदनशीलतामाथिको घोर अपमान हो।</p>
+                </div>
+
+                <div class="content-box blue-light" style="margin:10px 0;">
+                    <p><strong>(ख) कानुनी र संवैधानिक पक्ष:</strong></p>
+                    <p>नेपालको संविधानको धारा २४ ले छुवाछुतलाई मौलिक हक विपरीतको गम्भीर अपराध मानेको छ। साथै, <strong>जातीय तथा अन्य सामाजिक छुवाछुत र भेदभाव (कसुर र सजाय) ऐन, २०६८</strong> ले कसुरदारलाई ३ वर्षसम्म कैद र २ लाख रुपियाँसम्म जरिवानाको व्यवस्था गरेको छ। वि.सं. २०२० को मुलुकी ऐनले नै यसलाई गैरकानुनी घोषणा गरिसकेको छ।</p>
+                </div>
+
+                <div class="content-box emerald-light" style="margin:10px 0;">
+                    <p><strong>(ग) सामाजिक तथा आर्थिक विकासको बाधक:</strong></p>
+                    <p>कुल जनसङ्ख्याको १२.६% दलित समुदायलाई विभेद गरी पछाडि पार्दा राष्ट्रको मानव संसाधनको ठुलो हिस्सा निष्क्रिय हुन पुग्छ। उनीहरूको सीप, प्रविधि र उत्पादन क्षमताको पूर्ण उपयोग हुन नपाउँदा देशको आर्थिक समृद्धिमा बाधा पुगेको छ।</p>
+                </div>
+
+                <p><span class="step-title">३. व्यावहारिक र सामाजिक उदाहरण (Practical Example):</span></p>
+                <p>व्यावहारिक धरातलमा हेर्दा कानुनी कडा सजायको व्यवस्था हुँदाहुँदै पनि रुकुम पश्चिमको नवराज विक काण्ड वा काभ्रेकी लक्ष्मी परियारमाथि भएका घटनाहरूले हाम्रो समाजमा छुवाछुतको अवशेष अझै कति निर्मम छ भन्ने देखाउँछ। गाउँघरमा अझै पनि धारा, मन्दिर र चियापसलहरूमा दलितमाथि हुने विभेदका खबरहरू सञ्चारमाध्यममा आइरहन्छन्, जसले नेपालको अन्तर्राष्ट्रिय छविमा समेत नकारात्मक असर पारेको छ।</p>
+
+                <p><span class="step-title">४. निष्कर्ष (Conclusion):</span></p>
+                <p>निष्कर्षमा, जातीय छुवाछुत र भेदभाव सभ्य र समतामूलक समाज निर्माणको सबैभन्दा ठुलो तगारो हो। केवल कानुन बनाएर मात्र छुवाछुत अन्त्य हुन सक्दैन; यसका लागि राज्यले <strong>कानुनको कठोर कार्यान्वयन</strong>, दलित समुदायको <strong>आर्थिक-शैक्षिक सशक्तीकरण</strong>, र गैर-दलित समुदायमा <strong>व्यापक चेतनामूलक अभियान</strong> सञ्चालन गर्नु पर्दछ। मानिस जातले होइन, गुण र कर्मले ठुलो हुन्छ भन्ने देवकोटाको वाणीलाई आत्मसात् गर्दै छुवाछुतमुक्त समाज निर्माण गर्नु हामी सबैको साझा राष्ट्रिय दायित्व हो।</p>
+
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <i class="fas fa-lightbulb"></i>
+            <strong>परीक्षा सुझाव:</strong> १ अङ्कमा सिधा १–२ वाक्य (धारा/ऐन/नाम सहित), ५ अङ्कमा परिचय + ४ बुँदा + निष्कर्ष, र ८ अङ्कमा ४-चरण ढाँचा (परिचय → अमानवीय/कानुनी/आर्थिक पक्ष → व्यावहारिक उदाहरण → निष्कर्ष) अनिवार्य पालना गर्नुहोस्। धारा २४, ४०, २५२; जनसङ्ख्या १२.६%; आरक्षण ९% दलित सिट; र ऐन २०६८ को सजाय (३ महिना–३ वर्ष कैद, ५० हजार–२ लाख जरिवाना) का सही तथ्याङ्कले अङ्क बढाउँछ।
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <div class="footer-copy">
+            <span><i class="fas fa-book"></i> कक्षा ११ · एकाइ ७ · पाठ २ — दलित सवाल</span>
+            <span class="highlight"><i class="fas fa-user-edit"></i> Prepared by: Narayan Sir</span>
+            <span><i class="fas fa-envelope"></i> nregmi511@gmail.com</span>
+        </div>
+
+    </div>
+
+    <button id="scrollUpBtn" aria-label="माथि जानुहोस्">↑</button>
+
+    <script>
+        const scrollUpBtn = document.getElementById('scrollUpBtn');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 420) scrollUpBtn.classList.add('visible');
+            else scrollUpBtn.classList.remove('visible');
+        });
+        scrollUpBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>
