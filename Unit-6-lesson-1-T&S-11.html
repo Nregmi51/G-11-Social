@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>एकाइ ६, पाठ १ – विश्व इतिहासको लेखन र मूल प्रवृत्ति (कक्षा ११)</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background: #f5ede8;
+            color: #1a1a2e;
+            padding: 16px 12px 30px;
+            line-height: 2;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            background: #fefcf7;
+            color: #1a1a2e;
+            border-radius: 32px;
+            box-shadow: 0 16px 56px rgba(0, 0, 0, 0.08);
+            padding: 28px 22px 40px;
+            position: relative;
+        }
+
+        /* ----- HEADER ----- */
+        .main-header {
+            border-bottom: 4px solid #d4c4b8;
+            padding-bottom: 16px;
+            margin-bottom: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .main-header h1 {
+            font-size: 2rem;
+            font-weight: 900;
+            color: #4E342E;
+            line-height: 1.2;
+        }
+        .main-header h1 i { color: #FF8F00; margin-right: 10px; }
+        .main-header .subtitle {
+            font-size: 1.16rem;
+            color: #4d5f72;
+            font-weight: 600;
+            margin-top: 4px;
+        }
+        .badge-class {
+            background: #4E342E;
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: 800;
+            padding: 4px 18px;
+            border-radius: 40px;
+            letter-spacing: 0.5px;
+            display: inline-block;
+            margin-left: 6px;
+        }
+
+        .credit-bar {
+            background: #efe4dc;
+            border-radius: 60px;
+            padding: 14px 28px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px 20px;
+            margin: 6px 0 24px;
+            border: 2px solid #d4c4b8;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #1a1a2e;
+        }
+        .credit-bar .name { color: #0b2b4a; font-weight: 800; font-size: 1.15rem; }
+        .credit-bar .email { color: #4E342E; font-weight: 700; }
+        .credit-bar i { color: #FF8F00; margin-right: 6px; }
+
+        /* ----- TABLE OF CONTENTS ----- */
+        .toc-section {
+            background: #4E342E;
+            border-radius: 20px;
+            padding: 18px 24px;
+            margin: 6px 0 28px;
+            border: 2px solid #6D4C41;
+        }
+        .toc-section h3 {
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.36rem;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .toc-section h3 i { color: #FFCA28; font-size: 1.3rem; }
+        .toc-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 4px 16px;
+        }
+        .toc-grid a {
+            color: #f0e5df;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16.5px;
+            padding: 4px 0 4px 6px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .toc-grid a:hover {
+            color: #FFCA28;
+            border-bottom-color: #FFCA28;
+            transform: translateX(4px);
+        }
+        .toc-grid a i { color: #FFCA28; font-size: 0.6rem; min-width: 14px; }
+
+        @media (max-width: 700px) {
+            .toc-grid { grid-template-columns: 1fr 1fr; }
+            .toc-grid a { font-size: 15px; }
+        }
+        @media (max-width: 480px) {
+            .toc-grid { grid-template-columns: 1fr; }
+            .toc-grid a { font-size: 14px; }
+        }
+
+        /* ----- SECTION HEADERS ----- */
+        .section-head {
+            font-size: 1.7rem;
+            font-weight: 900;
+            color: #ffffff;
+            background: #4E342E;
+            margin: 42px 0 16px;
+            padding: 12px 22px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            scroll-margin-top: 80px;
+            box-shadow: 0 3px 12px rgba(78, 52, 46, 0.35);
+        }
+        .section-head i { font-size: 1.5rem; color: #FFCA28; }
+        .section-head .mark-badge {
+            color: #4E342E;
+            font-size: 0.7rem;
+            font-weight: 800;
+            padding: 3px 14px;
+            border-radius: 40px;
+            margin-left: 4px;
+            background: #ffffff;
+        }
+        .section-head .mark-badge.gold { background: #FFCA28; color: #4E342E; }
+        .section-head .mark-badge.green { background: #7dcea0; color: #0b2b4a; }
+        .section-head .mark-badge.purple { background: #b39ddb; color: #0b2b4a; }
+        .section-head .mark-badge.blue { background: #81d4fa; color: #0b2b4a; }
+        .section-head .mark-badge.pink { background: #f48fb1; color: #0b2b4a; }
+
+        .sub-head {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #4E342E;
+            margin: 28px 0 12px;
+            padding-left: 14px;
+            border-left: 6px solid #FF8F00;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            scroll-margin-top: 80px;
+        }
+        .sub-head i { color: #FF8F00; font-size: 1.1rem; }
+
+        .sub-head-sm {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #4E342E;
+            margin: 18px 0 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sub-head-sm i { color: #FF8F00; }
+
+        /* ----- CONTENT BOXES ----- */
+        .content-box {
+            border-radius: 16px;
+            padding: 20px 26px;
+            margin: 14px 0 18px;
+            border-left: 6px solid #4E342E;
+            font-weight: 500;
+            line-height: 2;
+        }
+        .content-box p,
+        .content-box ul,
+        .content-box ol,
+        .content-box li {
+            font-size: 1.19rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .content-box ul,
+        .content-box ol { padding-left: 28px; margin: 8px 0 8px; }
+        .content-box li { margin-bottom: 6px; }
+        .content-box strong { color: #0b2b4a; font-weight: 900; }
+
+        .content-box.brown-light { border-left-color: #4E342E; background: #f5ede8; }
+        .content-box.amber-light { border-left-color: #FF8F00; background: #fff8ec; }
+        .content-box.blue-light { border-left-color: #1a3a5c; background: #e8f0f8; }
+        .content-box.green-light { border-left-color: #1f7a4a; background: #eef8f2; }
+        .content-box.purple-light { border-left-color: #6A1B9A; background: #f4eef8; }
+        .content-box.teal-light { border-left-color: #0f7a7a; background: #eef8f8; }
+        .content-box.pink-light { border-left-color: #a03a5a; background: #fcf0f4; }
+        .content-box.gold-light { border-left-color: #b45309; background: #fef8ee; }
+
+        /* ----- TABLES ----- */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 16px 0 14px;
+            border-radius: 14px;
+            border: 2px solid #d4c4b8;
+        }
+        table { width: 100%; border-collapse: collapse; font-size: 1.05rem; min-width: 320px; }
+        th, td {
+            padding: 12px 16px;
+            border: 1px solid #d4c4b8;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background: #4E342E;
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.08rem;
+        }
+        td { font-weight: 500; font-size: 1.05rem; }
+        .table-caption {
+            background: #efe4dc;
+            padding: 10px 18px;
+            font-weight: 700;
+            font-size: 1.08rem;
+            color: #0b2b4a;
+            border-bottom: 2px solid #d4c4b8;
+        }
+
+        /* ----- Q&A BLOCKS ----- */
+        .qa-block {
+            border-radius: 16px;
+            padding: 18px 24px;
+            margin: 14px 0 18px;
+            border-left: 6px solid #4E342E;
+        }
+        .qa-block.color1 { border-left-color: #4E342E; background: #f5ede8; }
+        .qa-block.color2 { border-left-color: #1a3a5c; background: #f0f5fa; }
+        .qa-block.color3 { border-left-color: #1f7a4a; background: #f2f8f5; }
+        .qa-block.color4 { border-left-color: #6b3fa0; background: #f6f2f8; }
+        .qa-block.color5 { border-left-color: #b45309; background: #fcf9f4; }
+        .qa-block.color6 { border-left-color: #0f7a7a; background: #eef8f8; }
+        .qa-block.color7 { border-left-color: #a03a5a; background: #fcf5f8; }
+        .qa-block.color8 { border-left-color: #d97706; background: #fef8ef; }
+
+        .qa-block .q {
+            font-weight: 900;
+            color: #4E342E;
+            display: flex;
+            gap: 10px;
+            align-items: baseline;
+            font-size: 1.22rem;
+        }
+        .qa-block .q .qnum {
+            color: #FF8F00;
+            font-weight: 900;
+            min-width: 30px;
+        }
+        .qa-block .a {
+            margin-top: 6px;
+            padding-left: 46px;
+            color: #1e2a3a;
+            font-weight: 500;
+            font-size: 1.19rem;
+        }
+        .qa-block .a ul,
+        .qa-block .a ol { padding-left: 24px; margin: 6px 0 6px; }
+        .qa-block .a li { margin-bottom: 5px; font-weight: 500; }
+        .qa-block .a strong { color: #0b2b4a; font-weight: 900; }
+        .qa-block .a .step-title {
+            font-weight: 700;
+            color: #4E342E;
+            font-size: 1.1rem;
+        }
+
+        /* ----- GLOSSARY GRID ----- */
+        .glossary-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin: 16px 0 8px;
+        }
+        .glossary-item {
+            background: #faf8f5;
+            border-radius: 12px;
+            padding: 14px 18px;
+            border-left: 5px solid #4E342E;
+        }
+        .glossary-item strong {
+            color: #4E342E;
+            font-size: 1.15rem;
+            font-weight: 900;
+        }
+        .glossary-item p {
+            margin-top: 3px;
+            font-size: 1.125rem;
+            color: #2d3a4a;
+            font-weight: 500;
+        }
+
+        /* ----- FLOW CHART (CSS) ----- */
+        .mermaid-flow {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            margin: 16px 0;
+            padding: 14px 10px;
+            background: #f5ede8;
+            border-radius: 20px;
+            border: 2px dashed #FF8F00;
+        }
+        .mermaid-step {
+            background: #ffffff;
+            padding: 8px 22px;
+            border-radius: 40px;
+            font-weight: 800;
+            font-size: 1rem;
+            color: #0b2b4a;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border: 2px solid #4E342E;
+            text-align: center;
+            min-width: 160px;
+        }
+        .mermaid-step.root {
+            background: #4E342E;
+            color: #ffffff;
+            border-color: #4E342E;
+        }
+        .mermaid-arrow {
+            font-size: 1.6rem;
+            color: #7f8fa6;
+            line-height: 1;
+        }
+        @media (max-width: 600px) {
+            .mermaid-step { font-size: 0.85rem; padding: 6px 14px; min-width: 120px; }
+        }
+        @media (min-width: 768px) {
+            .mermaid-flow {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 4px 14px;
+            }
+            .mermaid-arrow { transform: rotate(0deg); }
+        }
+
+        /* ----- MNEMONIC CARD ----- */
+        .mnemonic-card {
+            background: #faf8f5;
+            border-radius: 14px;
+            padding: 16px 22px;
+            border: 2px solid #d4c4b8;
+            border-left: 6px solid #FF8F00;
+            margin: 12px 0;
+        }
+        .mnemonic-card .mn-title {
+            font-weight: 900;
+            color: #4E342E;
+            font-size: 1.12rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+        .mnemonic-card .mn-title i { color: #FF8F00; }
+        .mnemonic-card .mn-code {
+            display: inline-block;
+            background: #4E342E;
+            color: #ffffff;
+            font-weight: 900;
+            padding: 2px 14px;
+            border-radius: 30px;
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+        .mnemonic-card p,
+        .mnemonic-card li {
+            font-weight: 500;
+            font-size: 1.08rem;
+            margin-bottom: 4px;
+        }
+        .mnemonic-card ul { padding-left: 24px; }
+        .mnemonic-card strong { color: #0b2b4a; font-weight: 900; }
+
+        /* ----- ACTIVITY BOX ----- */
+        .activity-box {
+            background: #f5f0e8;
+            border-radius: 16px;
+            padding: 18px 22px;
+            border: 2px solid #d4c4b8;
+            margin: 12px 0;
+        }
+        .activity-box .act-title {
+            font-weight: 900;
+            color: #4E342E;
+            font-size: 1.1rem;
+        }
+        .activity-box p,
+        .activity-box li {
+            font-weight: 500;
+            font-size: 1.12rem;
+        }
+        .activity-box ul,
+        .activity-box ol { padding-left: 24px; }
+
+        /* ----- SCROLL UP BUTTON ----- */
+        #scrollUpBtn {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            background: #4E342E;
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(78, 52, 46, 0.4);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+        }
+        #scrollUpBtn.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        #scrollUpBtn:hover {
+            background: #FF8F00;
+            transform: scale(1.08);
+            box-shadow: 0 6px 28px rgba(78, 52, 46, 0.5);
+        }
+
+        /* ----- FOOTER ----- */
+        .footer-copy {
+            margin-top: 40px;
+            padding-top: 18px;
+            border-top: 3px solid #d4c4b8;
+            text-align: center;
+            font-size: 0.95rem;
+            color: #5f6f80;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 28px;
+            font-weight: 600;
+        }
+        .footer-copy i { color: #FF8F00; margin-right: 6px; }
+        .footer-copy .highlight { font-weight: 800; color: #0b2b4a; }
+
+        hr {
+            border: none;
+            border-top: 3px dotted #d4c4b8;
+            margin: 28px 0 10px;
+        }
+
+        .tip-box {
+            background: #4E342E;
+            color: #ffffff;
+            border-radius: 14px;
+            padding: 16px 22px;
+            margin: 12px 0;
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+        .tip-box i { margin-right: 8px; }
+        .tip-box strong { color: #FFCA28; }
+
+        /* ----- RESPONSIVE ----- */
+        @media (max-width: 600px) {
+            .container { padding: 16px 12px 24px; border-radius: 20px; }
+            .main-header h1 { font-size: 1.5rem; }
+            .section-head { font-size: 1.35rem; padding: 10px 16px; }
+            .sub-head { font-size: 1.15rem; }
+            .qa-block .a { padding-left: 12px; }
+            .qa-block .q { font-size: 1.05rem; flex-wrap: wrap; }
+            .credit-bar {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+                font-size: 0.9rem;
+                padding: 10px 16px;
+            }
+            .glossary-grid { grid-template-columns: 1fr; }
+            #scrollUpBtn {
+                width: 50px; height: 50px; font-size: 1.3rem;
+                bottom: 18px; right: 18px;
+            }
+            .toc-section { padding: 14px 16px; }
+            .content-box { padding: 14px 16px; }
+            .content-box p,
+            .content-box ul,
+            .content-box ol,
+            .content-box li { font-size: 1.02rem; }
+            .qa-block .a { font-size: 1.02rem; }
+            table { font-size: 0.9rem; }
+            th, td { font-size: 0.9rem; padding: 6px 8px; }
+            .glossary-item strong { font-size: 1.05rem; }
+            .glossary-item p { font-size: 0.98rem; }
+            .activity-box p,
+            .activity-box li { font-size: 1.02rem; }
+            .mnemonic-card p,
+            .mnemonic-card li { font-size: 1.0rem; }
+            .mermaid-step { font-size: 0.8rem; padding: 4px 12px; min-width: 100px; }
+            .toc-grid a { font-size: 15px; }
+        }
+        @media (min-width: 768px) {
+            .container { padding: 36px 46px 50px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===== HEADER ===== -->
+        <div class="main-header">
+            <div>
+                <h1>
+                    <i class="fas fa-scroll"></i>
+                    एकाइ ६, पाठ १: विश्व इतिहासको लेखन र मूल प्रवृत्ति
+                </h1>
+                <div class="subtitle">
+                    कक्षा ११ · सामाजिक अध्ययन तथा जीवनोपयोगी शिक्षा
+                    <span class="badge-class"><i class="fas fa-check-circle"></i> परीक्षा विशेष क्याप्सुल</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== CREDIT BAR ===== -->
+        <div class="credit-bar">
+            <span>
+                <i class="fas fa-user-edit"></i>
+                <span class="name">Prepared by: Narayan Sir</span>
+            </span>
+            <span>
+                <i class="fas fa-envelope"></i>
+                <span class="email">nregmi511@gmail.com</span>
+            </span>
+            <span>
+                <i class="fas fa-copyright"></i>
+                कक्षा ११ – एकाइ ६, पाठ १
+            </span>
+        </div>
+
+        <!-- ===== TABLE OF CONTENTS ===== -->
+        <div class="toc-section" id="toc">
+            <h3><i class="fas fa-list-ul"></i> विषयसूची</h3>
+            <div class="toc-grid">
+                <a href="#section1"><i class="fas fa-chevron-right"></i> पारिभाषिक शब्दावली</a>
+                <a href="#section2"><i class="fas fa-chevron-right"></i> विस्तृत प्राज्ञिक नोट</a>
+                <a href="#section3"><i class="fas fa-chevron-right"></i> क्रियाकलाप समाधान</a>
+                <a href="#section4"><i class="fas fa-chevron-right"></i> अभ्यास तथा परियोजना</a>
+                <a href="#section5"><i class="fas fa-chevron-right"></i> परीक्षा उपयोगी Q&amp;A</a>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== १. पारिभाषिक शब्दावली ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section1">
+            <i class="fas fa-book-open"></i>
+            १. विषयगत पारिभाषिक शब्दावली
+            <span class="mark-badge blue">Glossary</span>
+        </div>
+
+        <div class="glossary-grid">
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> इतिहास (History)</strong>
+                <p>विगतमा घटेका सामाजिक, राजनीतिक, आर्थिक, धार्मिक र सांस्कृतिक घटनाहरूको कालक्रमानुसार गरिएको सत्य र वस्तुनिष्ठ विवरण वा अध्ययन।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> इतिहास लेखन (Historiography)</strong>
+                <p>ऐतिहासिक घटनाहरूलाई तथ्य, प्रमाण र वैज्ञानिक विधिमा आधारित भई क्रमबद्ध रूपमा लिपिबद्ध गर्ने कला तथा पद्धति।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> हिस्टोरिया (Historia)</strong>
+                <p>प्राचीन युनानी भाषाको शब्द जसको अर्थ 'सत्यको खोजी' वा 'अनुसन्धानका आधारमा तयार पारिएको विवरण' हुन्छ।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> पर्सियन वार (Persian War)</strong>
+                <p>प्राचीन पर्सियाका राजा डारियसले युनानका एथेन्स र ढोसिया राज्यमाथि आक्रमण गर्दा भएको प्रसिद्ध युद्ध, जसको विवरण हेरोडोटसले आफ्नो पुस्तकमा लेखेका छन्।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> पेलोपोनिसियन वार (Peloponnesian War)</strong>
+                <p>इसापूर्व ४३१ देखि ४०४ सम्म युनानका दुई शक्तिशाली नगरराज्यहरू एथेन्स र स्पार्टाबिच भएको ऐतिहासिक युद्ध, जसमा स्पार्टा विजयी भएको थियो।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> कारण र परिणाम सम्बन्ध (Cause and Effect)</strong>
+                <p>जुनसुकै घटना घट्नुका पछाडि निश्चित कारण हुने र त्यसको निश्चित परिणाम वा असर निस्कने वैज्ञानिक मान्यता।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> पूर्ववर्ती घटना लेखन प्रवृत्ति (Antecedents Trend)</strong>
+                <p>विगतका घटनाहरूको कालक्रम र विवरणलाई कुनै विश्लेषणबिना जस्ताको तस्तै सङ्कलन गरी प्रस्तुत गर्ने इतिहास लेखनको प्रारम्भिक ढाँचा।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> विश्लेषणात्मक इतिहास (Annalistic Trend)</strong>
+                <p>ऐतिहासिक घटनाहरू विकसित हुँदै जाँदा तिनको निरन्तर अध्ययन, विश्लेषण र व्याख्या गर्दै लेखिने इतिहास लेखन पद्धति।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> प्रबन्धात्मक इतिहास (Monographic Trend)</strong>
+                <p>ऐतिहासिक विषयवस्तुमा इतिहासकारले आफ्ना व्यक्तिगत दृष्टिकोण, विचार र धारणा समावेश गरी तयार पार्ने प्रबन्ध-शैलीको इतिहास।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> वैज्ञानिक इतिहास (Scientific Trend)</strong>
+                <p>ठोस तथ्य, पुरातात्त्विक तथा प्रामाणिक स्रोतहरूमा आधारित भई कारण र परिणामको वस्तुनिष्ठ विश्लेषणका आधारमा लेखिने आधुनिक इतिहास लेखन प्रवृत्ति।</p>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== २. विस्तृत प्राज्ञिक नोट ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section2">
+            <i class="fas fa-book"></i>
+            २. विस्तृत प्राज्ञिक नोट
+            <span class="mark-badge gold">Detailed Notes</span>
+        </div>
+
+        <!-- १. Background -->
+        <div class="sub-head">
+            <i class="fas fa-clock-rotate-left"></i>
+            २.१ विश्व इतिहास लेखनको पृष्ठभूमि र उद्विकास
+        </div>
+
+        <div class="content-box amber-light">
+            <ul>
+                <li><strong>प्रारम्भिक स्वरूप:</strong> विश्व इतिहास लेखनको सुरुवात प्राचीन युरोप (विशेष गरी युनान) बाट भएको मानिन्छ। सुरुमा इतिहास कथा, गीत र कविताका माध्यमबाट मौखिक रूपमा एक पुस्ताबाट अर्को पुस्तामा हस्तान्तरण हुने गर्दथ्यो।</li>
+                <li><strong>विषयवस्तुको विस्तार:</strong> आधुनिक समयमा इतिहास केवल राजा-महाराजाको युद्ध र राजनीतिक वृत्तमा मात्र सीमित नरही सामाजिक, आर्थिक, धार्मिक, सांस्कृतिक र जीवनोपयोगी पक्षहरूसम्म फैलिएको छ।</li>
+            </ul>
+        </div>
+
+        <!-- २. Two Pillars -->
+        <div class="sub-head">
+            <i class="fas fa-users"></i>
+            २.२ इतिहासका दुई महान् युनानी स्तम्भहरू
+        </div>
+
+        <div class="table-wrap">
+            <div class="table-caption"><i class="fas fa-table"></i> हेरोडोटस र थ्युसिडाइड्सबिचको तुलना</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width:22%;">तुलनाको आधार</th>
+                        <th style="width:39%;">हेरोडोटस (Herodotus)</th>
+                        <th style="width:39%;">थ्युसिडाइड्स (Thucydides)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>समय अवधि</strong></td>
+                        <td>इसापूर्व ४८४ – ४२५</td>
+                        <td>इसापूर्व ४५५ – ४००</td>
+                    </tr>
+                    <tr>
+                        <td><strong>उपाधि</strong></td>
+                        <td>विश्व इतिहासका पिता</td>
+                        <td>वैज्ञानिक इतिहासका पिता</td>
+                    </tr>
+                    <tr>
+                        <td><strong>प्रसिद्ध कृति</strong></td>
+                        <td>पर्सियन वार (४३० इ.पू., आयोनिक भाषा)</td>
+                        <td>हिस्ट्री अफ पेलोपोनिसियन वार (४२९ इ.पू.)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>मुख्य विषयवस्तु</strong></td>
+                        <td>युनानी र गैरयुनानीबिचको झगडा र पर्सिया-युनान युद्ध</td>
+                        <td>युनानी राज्यहरू एथेन्स र स्पार्टाबिचको युद्ध</td>
+                    </tr>
+                    <tr>
+                        <td><strong>अनुसन्धान पद्धति</strong></td>
+                        <td>भ्रमण, मौखिक सोधखोज र घटना सङ्कलन (Enquiry)</td>
+                        <td>निगमनात्मक पद्धति, तथ्य-प्रमाण र कारण-परिणाम विश्लेषण</td>
+                    </tr>
+                    <tr>
+                        <td><strong>सम्मान गर्ने व्यक्तित्व</strong></td>
+                        <td>रोमन राजनीतिज्ञ मार्कस टुलियस सिसेरो</td>
+                        <td>सुकरात तथा प्लेटोका समकालीन इतिहासकार</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- ३. Four Trends -->
+        <div class="sub-head">
+            <i class="fas fa-diagram-project"></i>
+            २.३ इतिहास लेखनका चार मूल प्रवृत्तिहरू
+        </div>
+
+        <div class="mermaid-flow">
+            <div class="mermaid-step root">इतिहास लेखनका मूल प्रवृत्तिहरू</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step">पूर्ववर्ती (Antecedents)</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step">विश्लेषणात्मक (Annalistic)</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step">प्रबन्धात्मक (Monographic)</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step">वैज्ञानिक (Scientific)</div>
+        </div>
+
+        <div class="content-box brown-light">
+            <p><strong>(अ) पूर्ववर्ती घटनाहरूको सङ्ग्रहका रूपमा इतिहास लेख्ने प्रवृत्ति (Antecedents Trend):</strong></p>
+            <ul>
+                <li>यस प्रवृत्तिमा विगतका घटनाहरूको कालक्रम र विवरणलाई टिपोट गरी जस्ताको तस्तै सङ्ग्रह गरिन्छ।</li>
+                <li>यसमा इतिहासकारले घटनाको गहिरो व्याख्या वा विश्लेषणात्मक तर्क प्रस्तुत गर्दैनन्।</li>
+            </ul>
+        </div>
+
+        <div class="content-box blue-light">
+            <p><strong>(आ) विश्लेषणात्मक इतिहास लेख्ने प्रवृत्ति (Annalistic Trend):</strong></p>
+            <ul>
+                <li>यसको सुरुवात रोमन इतिहासकार न्वायस जेलियसले गरेका हुन्।</li>
+                <li>कुनै घटना वा तथ्य जसरी समयक्रमसँगै विकसित हुँदै जान्छ, त्यसको निरन्तर अध्ययन र विश्लेषणात्मक व्याख्या गर्दै इतिहास लेखिन्छ।</li>
+            </ul>
+        </div>
+
+        <div class="content-box green-light">
+            <p><strong>(इ) प्रबन्धात्मक इतिहास लेखन प्रवृत्ति (Monographic Trend):</strong></p>
+            <ul>
+                <li>यो विश्वभर व्यापक रूपमा प्रचलित परम्परा हो।</li>
+                <li>यसमा ऐतिहासिक घटना वा विषयवस्तुमा इतिहासकारले आफ्ना विचार र दृष्टिकोण मिसाएर प्रस्तुत गर्छन्, जसका आधारमा पाठकले आफ्नो धारणा बनाउँछन्।</li>
+            </ul>
+        </div>
+
+        <div class="content-box purple-light">
+            <p><strong>(ई) वैज्ञानिक प्रवृत्ति (Scientific Trend):</strong></p>
+            <ul>
+                <li>यो आधुनिक र सर्वस्वीकार्य इतिहास लेखन पद्धति हो।</li>
+                <li>यसमा ठोस तथ्य, पुरातात्त्विक प्रमाण, लिखित दस्तावेज र कारण-परिणाम (Cause & Effect) को आधारमा निष्पक्ष व्याख्या गरिन्छ।</li>
+            </ul>
+        </div>
+
+        <div class="mnemonic-card">
+            <div class="mn-title"><i class="fas fa-lightbulb"></i> घोक्ने सुत्र — चार मूल प्रवृत्ति</div>
+            <div class="mn-code">पू – वि – प्र – वै</div>
+            <ul>
+                <li><strong>पू (पूर्ववर्ती):</strong> घटना जस्ताको तस्तै सङ्ग्रह</li>
+                <li><strong>वि (विश्लेषणात्मक):</strong> न्वायस जेलियसद्वारा प्रवर्तित, निरन्तर विश्लेषण</li>
+                <li><strong>प्र (प्रबन्धात्मक):</strong> इतिहासकारको व्यक्तिगत दृष्टिकोणसहित</li>
+                <li><strong>वै (वैज्ञानिक):</strong> तथ्य, प्रमाण र कारण-परिणाम आधारित</li>
+            </ul>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ३. क्रियाकलाप समाधान ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section3">
+            <i class="fas fa-pen-to-square"></i>
+            ३. क्रियाकलापको पूर्ण समाधान
+            <span class="mark-badge green">Activities</span>
+        </div>
+
+        <!-- Activity 1 -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-clipboard-question" style="color:#FF8F00;"></i> क्रियाकलाप १ (पृष्ठ ९३): मौखिक इतिहास र स्थानीय सोधखोज</p>
+            <p><strong>प्रश्न:</strong> इतिहास लेखनको एउटा प्रवृत्ति मौखिक लेखन प्रवृत्ति पनि हो। तपाईँले हेरोडोटसले जस्तै घुमेर मौखिक इतिहास लेख्नुपरेमा नेपालको कुन-कुन ठाउँमा जानुहुन्छ? कसलाई भेट्नुहुन्छ?</p>
+            <p><strong>उत्तर:</strong> यदि मैले हेरोडोटसले जस्तै भ्रमण गरी मौखिक इतिहास सङ्कलन गर्नुपरेमा देहायका क्षेत्रहरूमा गई सम्बन्धित अग्रजहरूसँग संवाद गर्ने छु:</p>
+            <ol>
+                <li><strong>सिन्जा उपत्यका (जुम्ला):</strong> खस भाषा र मल्लकालीन सभ्यताको इतिहास बुझ्न स्थानीय बूढापाका र धामी-झाँक्रीहरूसँग संवाद गर्ने।</li>
+                <li><strong>काठमाडौँ उपत्यका (पाटन र भक्तपुर):</strong> मल्लकालीन कला, संस्कृति र जात्रापर्वको मौखिक इतिहास जान्न स्थानीय गुठीयार र संस्कृतिविद्हरूसँग भेट्ने।</li>
+                <li><strong>जनकपुर तथा धनुषा:</strong> प्राचीन मिथिला सभ्यता र मैथिली लोकसाहित्यको इतिहास बुझ्न मैथिली पण्डित र पाका नागरिकहरूसँग छलफल गर्ने।</li>
+                <li><strong>गोर्खा दरबार क्षेत्र:</strong> नेपाल एकीकरणकालीन इतिहास, गढी र युद्धका गाथाहरू बुझ्न स्थानीय पुराना सैनिकका सन्तति र इतिहासका जानकारहरूसँग भेट्ने।</li>
+            </ol>
+            <p><strong>अपेक्षा:</strong> यस भ्रमणबाट लिखित दस्तावेजमा नअटाएका स्थानीय जनश्रुति, वीरगाथा, सांस्कृतिक परम्परा र जीवनशैलीका मौलिक तथ्यहरू सङ्कलन हुने अपेक्षा छ।</p>
+        </div>
+
+        <!-- Activity 2 -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-book-open-reader" style="color:#FF8F00;"></i> क्रियाकलाप २ (पृष्ठ ९३): कथाका रूपमा इतिहास प्रस्तुत गर्ने नमुना</p>
+            <p><strong>विषय:</strong> 'विगतको एउटा ऐतिहासिक घटना: नेपाल एकीकरण र नालापानीको युद्ध'</p>
+            <p><strong>कथा सार:</strong> आजभन्दा करिब सवा दुई सय वर्षअघि नेपालको एकीकरण अभियान चलिरहेको थियो। पश्चिम नालापानीको गढीमा नालापानी युद्ध (१८७१-१८७२ विक्रमाब्द) सुरु भयो। एकातिर आधुनिक हतियारले सुसज्जित विशाल ब्रिटिस-ईस्ट इन्डिया कम्पनीको सेना थियो भने अर्कातिर कप्तान बलभद्र कुँवरको नेतृत्वमा महिला र बालबालिकासहित जम्मा ६०० नेपाली सैनिक थिए। अङ्ग्रेजहरूले नालापानी गढीको खानेपानीको स्रोत काटिदिए तापनि नेपाली वीरहरूले प्यासै रहेर पराक्रमका साथ युद्ध लडे। यो घटनाले नेपालीको स्वाभिमान र वीरगाथाको इतिहास अमर बनाएको छ।</p>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ४. अभ्यास तथा परियोजना ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section4">
+            <i class="fas fa-list-check"></i>
+            ४. अभ्यास तथा परियोजना कार्यको समाधान
+            <span class="mark-badge purple">Exercises</span>
+        </div>
+
+        <!-- Exercise 1 -->
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">(१)</span><span>इतिहास कसरी लेखिन्छ? उल्लेख गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>इतिहास विगतका मानव समाज र घटनाहरूको क्रमबद्ध एवं वैज्ञानिक अध्ययन हो। आधुनिक समयमा इतिहास लेखन देहायका क्रमिक चरणहरू र विधि अपनाएर लेखिन्छ:</p>
+                <ol>
+                    <li><strong>तथ्य र प्रमाणको खोजी:</strong> प्राथमिक स्रोतहरू (शिलालेख, ताम्रपत्र, सिक्का, प्राचीन कागजात, भग्नावशेष) र द्वितीयक स्रोतहरू (पुराना पुस्तक, लेख) को खोजी र अध्ययन गरिन्छ।</li>
+                    <li><strong>प्रमाणहरूको आन्तरिक र बाह्य परीक्षण:</strong> प्राप्त पुरातात्त्विक तथा लिखित प्रमाणहरू सक्कली र भरपर्दा हुन् कि होइनन् भनी परीक्षण गरिन्छ।</li>
+                    <li><strong>कारण र परिणामको विश्लेषण:</strong> थ्युसिडाइड्सले प्रतिपादन गरेअनुसार कुनै पनि घटना घट्नुका पछाडिका कारणहरू र त्यसले समाजमा पारेको परिणामको वस्तुनिष्ठ विश्लेषण गरिन्छ।</li>
+                    <li><strong>कालक्रमानुसार निरूपण:</strong> घटनाहरूलाई तिनीहरू घटेको समय (मिति र वर्ष) अनुसार क्रमबद्ध रूपमा मिलाइन्छ।</li>
+                    <li><strong>निष्पक्ष र वस्तुनिष्ठ लेखन:</strong> इतिहासकारले आफ्नो व्यक्तिगत पूर्वाग्रह नराखी प्राप्त आधार र प्रमाणका आधारमा सत्य तथ्य लिपिबद्ध गर्दछन्।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Exercise 2 -->
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">(२)</span><span>इतिहास लेखनका मूल प्रवृत्तिहरूका बारेमा छोटकरीमा उल्लेख गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>विश्वमा इतिहास लेखनको परम्परा मौखिक कथनबाट सुरु भई आधुनिक वैज्ञानिक पद्धतिको रूपमा विकसित भएको छ। इतिहास लेखनका मुख्य चार प्रवृत्तिहरू देहाय बमोजिम छन्:</p>
+                <ol>
+                    <li><strong>पूर्ववर्ती घटना सङ्ग्रह प्रवृत्ति:</strong> विगतका घटनाहरूको विवरणलाई कुनै विश्लेषणात्मक तर्कबिना जस्ताको तस्तै सङ्कलन गरी प्रस्तुत गर्ने परम्परागत ढाँचा।</li>
+                    <li><strong>विश्लेषणात्मक इतिहास प्रवृत्ति:</strong> रोमन इतिहासकार न्वायस जेलियसद्वारा प्रारम्भ गरिएको, जसमा घटनाको ऐतिहासिक विकासक्रमसँगै त्यसको विश्लेषणात्मक अध्ययन र व्याख्या गरिन्छ।</li>
+                    <li><strong>प्रबन्धात्मक इतिहास प्रवृत्ति:</strong> ऐतिहासिक विषयवस्तुमा इतिहासकारले आफ्ना विचार र दृष्टिकोण समावेश गरी पाठकलाई दिशाबोध गराउने प्रबन्ध शैली।</li>
+                    <li><strong>वैज्ञानिक प्रवृत्ति:</strong> ठोस तथ्य, प्रमाण र कारण-परिणामको आधारमा विषयवस्तुको निष्पक्ष र वस्तुनिष्ठ व्याख्या गर्ने आधुनिक सर्वस्वीकार्य पद्धति।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Project 1 -->
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">(३)</span><span>परियोजना कार्य (पृष्ठ ९४): पुराना कागजात र ऐतिहासिक वस्तुहरूको अध्ययन प्रतिवेदन</span></div>
+            <div class="a">
+                <p><span class="step-title">शीर्षक:</span> 'मेरो समुदायमा उपलब्ध पुराना ऐतिहासिक सामग्रीहरूको अध्ययन प्रतिवेदन'</p>
+                <ul>
+                    <li><strong>(क) सामग्री सम्बद्ध व्यक्ति र स्थान:</strong> हाम्रा गाउँका जिम्वाल/मुखियाको पुरानो घरमा प्राप्त वि.सं. १९८५ को जग्गाको राजीनामा तमसुक र काँसाको पुरानो सिक्का।</li>
+                    <li><strong>(ख) भाषा र लिपि:</strong> उक्त तमसुकमा पुरानो नेपाली भाषा र देवनागरी/कैथी लिपिको प्रयोग भएको पाइन्छ।</li>
+                    <li><strong>(ग) मुख्य विषयवस्तु:</strong> राणाकालीन समयमा स्थानीय तहमा जग्गा किनबेच गर्दा अपनाइने कानुनी प्रक्रिया, तिरो/पोत बुझाउने दररेट र तत्कालीन आर्थिक लेनदेनको अवस्था।</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ५. परीक्षा उपयोगी Q&A ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section5">
+            <i class="fas fa-graduation-cap"></i>
+            ५. परीक्षा विशेष सम्भावित प्रश्नोत्तर
+            <span class="mark-badge pink">Practice Q&amp;A</span>
+        </div>
+
+        <!-- ============ 1-mark Q&A ============ -->
+        <div class="sub-head">
+            <i class="fas fa-circle-check"></i>
+            अति संक्षिप्त प्रश्नोत्तरहरू (१ अङ्क)
+        </div>
+
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">प्रश्न १:</span><span>'विश्व इतिहासका पिता' भनेर कसलाई चिनिन्छ र उनको प्रसिद्ध पुस्तक कुन हो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> 'विश्व इतिहासका पिता' भनेर हेरोडोटसलाई चिनिन्छ र उनको प्रसिद्ध पुस्तक 'पर्सियन वार' (Persian War) हो।</p></div>
+        </div>
+
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">प्रश्न २:</span><span>'वैज्ञानिक इतिहासका पिता' थ्युसिडाइड्सले इतिहास लेखनमा कुन सिद्धान्त प्रतिपादन गरे?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> थ्युसिडाइड्सले इतिहास लेखनमा 'कारण र परिणाम सम्बन्ध' (Cause and Effect Relationship) को सिद्धान्त प्रतिपादन गरे।</p></div>
+        </div>
+
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">प्रश्न ३:</span><span>इतिहास शब्दको उत्पत्ति कसरी भएको मानिन्छ?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> इतिहास शब्द संस्कृत भाषाको 'इति + ह + आस' (अर्थात् यस्तै भएको थियो) बाट बनेको मानिन्छ भने अङ्ग्रेजी शब्द 'History' प्राचीन युनानी शब्द 'Historia' (अर्थात् सत्यको खोजी) बाट बनेको हो।</p></div>
+        </div>
+
+        <div class="qa-block color4">
+            <div class="q"><span class="qnum">प्रश्न ४:</span><span>विश्लेषणात्मक इतिहास लेखन प्रवृत्तिका सुरुवातकर्ता को हुन्?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> विश्लेषणात्मक इतिहास लेखन प्रवृत्तिका सुरुवातकर्ता रोमन इतिहासकार न्वायस जेलियस हुन्।</p></div>
+        </div>
+
+        <!-- ============ 5-mark Q&A ============ -->
+        <div class="sub-head">
+            <i class="fas fa-pen-nib"></i>
+            संक्षिप्त प्रश्नोत्तर (५ अङ्क)
+        </div>
+
+        <div class="qa-block color5">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>हेरोडोटस र थ्युसिडाइड्सको इतिहास लेखन शैलीबिच तुलना गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>प्राचीन युनानी इतिहासकार हेरोडोटस र थ्युसिडाइड्सलाई इतिहास लेखनका दुई मुख्य जग मानिन्छ। उनीहरूबिचको तुलना देहायको तालिकामा प्रस्तुत गरिएको छ:</p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width:24%;">तुलनाको विषय</th>
+                                <th style="width:38%;">हेरोडोटस (Herodotus)</th>
+                                <th style="width:38%;">थ्युसिडाइड्स (Thucydides)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>पहचान</strong></td>
+                                <td>विश्व इतिहासका पिता।</td>
+                                <td>वैज्ञानिक इतिहासका पिता।</td>
+                            </tr>
+                            <tr>
+                                <td><strong>मुख्य कृति</strong></td>
+                                <td>पर्सियन वार (४३० इ.पू.)।</td>
+                                <td>हिस्ट्री अफ पेलोपोनिसियन वार (४२९ इ.पू.)।</td>
+                            </tr>
+                            <tr>
+                                <td><strong>अध्ययन विधि</strong></td>
+                                <td>विभिन्न ठाउँको भ्रमण, सोधखोज र मौखिक कथा सङ्कलन।</td>
+                                <td>निगमनात्मक पद्धति र प्रत्यक्ष साक्षी प्रमाणहरूको परीक्षण।</td>
+                            </tr>
+                            <tr>
+                                <td><strong>विश्लेषणको आधार</strong></td>
+                                <td>घटना र मानिसका उपलब्धिहरूको संरक्षणमा जोड।</td>
+                                <td>कारण र परिणाम (Cause and Effect) को वैज्ञानिक विश्लेषण।</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============ 8-mark Q&A ============ -->
+        <div class="sub-head">
+            <i class="fas fa-trophy"></i>
+            लामो उत्तरात्मक प्रश्न (८ अङ्क — NEB ४-चरण ढाँचा)
+        </div>
+
+        <div class="qa-block color6">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>"इतिहास केवल विगतको घटनाको सङ्ग्रह मात्र होइन, यो तथ्य र प्रमाणमा आधारित वैज्ञानिक विश्लेषण हो।" — यस भनाइलाई इतिहास लेखनका प्रवृत्तिहरू र हेरोडोटस तथा थ्युसिडाइड्सको योगदानका आधारमा पुष्टि गर्नुहोस्।</span></div>
+            <div class="a">
+
+                <p><span class="step-title">१. परिचय (Introduction):</span></p>
+                <p>विगतका मानव समाज, सभ्यता र घटनाहरूको क्रमबद्ध र सत्य विवरण नै इतिहास हो। प्राचीन कालमा इतिहासलाई केवल राजा-महाराजाका गाथा वा धार्मिक कथाहरूको मौखिक सङ्ग्रहका रूपमा हेरिन्थ्यो। तर समयक्रमसँगै युरोपमा भएको बौद्धिक विकासले इतिहासलाई तथ्य, प्रमाण र कारण-परिणाममा आधारित एक वैज्ञानिक विधाका रूपमा स्थापित गरेको छ।</p>
+
+                <p><span class="step-title">२. मुख्य विश्लेषण तथा तर्क (Core Analysis):</span></p>
+                <p>इतिहासलाई वैज्ञानिक विश्लेषण बनाउनमा इतिहास लेखनका मूल प्रवृत्ति र महान् इतिहासकारहरूको योगदान देहाय बमोजिम छ:</p>
+                <ul>
+                    <li><strong>हेरोडोटसको योगदान:</strong> इसापूर्व ५ौँ शताब्दीका हेरोडोटसले इतिहासलाई कथाबाट अलग गरी सत्यको खोजी (Enquiry) का रूपमा 'हिस्टोरिया' पुस्तक लेखे। उनले भ्रमण र अनुसन्धानका आधारमा पर्सियन युद्धको वर्णन गरी इतिहास लेखनको जग बसाले।</li>
+                    <li><strong>थ्युसिडाइड्सको वैज्ञानिक क्रान्ति:</strong> थ्युसिडाइड्सले इतिहासमा 'कारण र परिणाम' (Cause & Effect) को सिद्धान्त भित्र्याए। पेलोपोनिसियन युद्धको विश्लेषण गर्दा उनले हावाका भरमा नभई ठोस प्रमाण र साक्षीका आधारमा घटनाको व्याख्या गरे, जसले गर्दा उनलाई वैज्ञानिक इतिहासका पिता मानियो।</li>
+                    <li><strong>इतिहास लेखनका प्रवृत्तिहरूको विकास:</strong> इतिहास लेखन 'पूर्ववर्ती घटना सङ्ग्रह' को प्रारम्भिक चरणबाट गुज्रँदै 'विश्लेषणात्मक' र 'प्रबन्धात्मक' हुँदै आज 'वैज्ञानिक प्रवृत्ति' मा आइपुगेको छ। आधुनिक इतिहासमा पुरातात्त्विक अवशेष, अभिलेख, दस्तावेज र वैज्ञानिक परीक्षण (जस्तै: कार्बन डेटिङ) का आधारमा मात्र घटनालाई इतिहासका रूपमा स्वीकार गरिन्छ।</li>
+                </ul>
+
+                <p><span class="step-title">३. व्यावहारिक र ऐतिहासिक उदाहरण (Practical Example):</span></p>
+                <p>उदाहरणका लागि, नेपालको इतिहासमा यदि हामीले केवल जनश्रुतिको भरमा "वीर बलभद्र कुँवरले नालापानीमा युद्ध लडेका थिए" मात्र भन्यौँ भने त्यो परम्परागत सङ्ग्रह मात्र हुन्छ। तर जब हामी ब्रिटिस सेनाका दस्ताबेज, कप्तान बलभद्रका पत्रहरू, नालापानी गढीको पुरातात्त्विक स्थिति र युद्धका कारण तथा असरहरूको बहुपक्षीय विश्लेषण गर्दछौँ, तब मात्र त्यो वैज्ञानिक इतिहास बन्दछ।</p>
+
+                <p><span class="step-title">४. निष्कर्ष (Conclusion):</span></p>
+                <p>निष्कर्षमा, इतिहास विगतका घटनाको निरस सङ्ग्रह मात्र नभई वर्तमानलाई बुझ्न र भविष्यलाई मार्गदर्शन गर्न सघाउने तथ्यपरक ज्ञानको भण्डार हो। हेरोडोटस र थ्युसिडाइड्सले रोपेको अनुसन्धान र वैज्ञानिक विश्लेषणको बीउकै कारण आज इतिहास एक प्रामाणिक र आदरणीय सामाजिक विज्ञानका रूपमा स्थापित भएको छ।</p>
+
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <i class="fas fa-lightbulb"></i>
+            <strong>परीक्षा सुझाव:</strong> १ अङ्कमा सिधा १-२ वाक्य (इतिहासकार/पुस्तकको नाम सहित), ५ अङ्कमा तालिका वा परिचय + ४ बुँदा + निष्कर्ष, र ८ अङ्कमा ४-चरण ढाँचा (परिचय → मुख्य विश्लेषण → उदाहरण → निष्कर्ष) अनिवार्य पालना गर्नुहोस्। इतिहासकारको नाम, वर्ष, पुस्तक र प्रवृत्तिको सही उल्लेखले अङ्क बढाउँछ।
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <div class="footer-copy">
+            <span><i class="fas fa-book"></i> कक्षा ११ · एकाइ ६ · पाठ १ — विश्व इतिहासको लेखन र मूल प्रवृत्ति</span>
+            <span class="highlight"><i class="fas fa-user-edit"></i> Prepared by: Narayan Sir</span>
+            <span><i class="fas fa-envelope"></i> nregmi511@gmail.com</span>
+        </div>
+
+    </div>
+
+    <button id="scrollUpBtn" aria-label="माथि जानुहोस्">↑</button>
+
+    <script>
+        const scrollUpBtn = document.getElementById('scrollUpBtn');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 420) {
+                scrollUpBtn.classList.add('visible');
+            } else {
+                scrollUpBtn.classList.remove('visible');
+            }
+        });
+
+        scrollUpBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>
