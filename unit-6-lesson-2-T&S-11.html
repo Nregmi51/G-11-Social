@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>एकाइ ६, पाठ २ – मध्यकालीन एसियाको आर्थिक उदय र सङ्कुचन (कक्षा ११)</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background: #f5ede8;
+            color: #1a1a2e;
+            padding: 16px 12px 30px;
+            line-height: 2;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            background: #fefcf7;
+            color: #1a1a2e;
+            border-radius: 32px;
+            box-shadow: 0 16px 56px rgba(0, 0, 0, 0.08);
+            padding: 28px 22px 40px;
+            position: relative;
+        }
+
+        /* ----- HEADER ----- */
+        .main-header {
+            border-bottom: 4px solid #d4c4b8;
+            padding-bottom: 16px;
+            margin-bottom: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .main-header h1 {
+            font-size: 2rem;
+            font-weight: 900;
+            color: #4E342E;
+            line-height: 1.2;
+        }
+        .main-header h1 i { color: #FF8F00; margin-right: 10px; }
+        .main-header .subtitle {
+            font-size: 1.16rem;
+            color: #4d5f72;
+            font-weight: 600;
+            margin-top: 4px;
+        }
+        .badge-class {
+            background: #4E342E;
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: 800;
+            padding: 4px 18px;
+            border-radius: 40px;
+            letter-spacing: 0.5px;
+            display: inline-block;
+            margin-left: 6px;
+        }
+
+        .credit-bar {
+            background: #efe4dc;
+            border-radius: 60px;
+            padding: 14px 28px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px 20px;
+            margin: 6px 0 24px;
+            border: 2px solid #d4c4b8;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #1a1a2e;
+        }
+        .credit-bar .name { color: #0b2b4a; font-weight: 800; font-size: 1.15rem; }
+        .credit-bar .email { color: #4E342E; font-weight: 700; }
+        .credit-bar i { color: #FF8F00; margin-right: 6px; }
+
+        /* ----- TABLE OF CONTENTS ----- */
+        .toc-section {
+            background: #4E342E;
+            border-radius: 20px;
+            padding: 18px 24px;
+            margin: 6px 0 28px;
+            border: 2px solid #6D4C41;
+        }
+        .toc-section h3 {
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.36rem;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .toc-section h3 i { color: #FFCA28; font-size: 1.3rem; }
+        .toc-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 4px 16px;
+        }
+        .toc-grid a {
+            color: #f0e5df;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16.5px;
+            padding: 4px 0 4px 6px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .toc-grid a:hover {
+            color: #FFCA28;
+            border-bottom-color: #FFCA28;
+            transform: translateX(4px);
+        }
+        .toc-grid a i { color: #FFCA28; font-size: 0.6rem; min-width: 14px; }
+
+        @media (max-width: 700px) {
+            .toc-grid { grid-template-columns: 1fr 1fr; }
+            .toc-grid a { font-size: 15px; }
+        }
+        @media (max-width: 480px) {
+            .toc-grid { grid-template-columns: 1fr; }
+            .toc-grid a { font-size: 14px; }
+        }
+
+        /* ----- SECTION HEADERS ----- */
+        .section-head {
+            font-size: 1.7rem;
+            font-weight: 900;
+            color: #ffffff;
+            background: #4E342E;
+            margin: 42px 0 16px;
+            padding: 12px 22px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            scroll-margin-top: 80px;
+            box-shadow: 0 3px 12px rgba(78, 52, 46, 0.35);
+        }
+        .section-head i { font-size: 1.5rem; color: #FFCA28; }
+        .section-head .mark-badge {
+            color: #4E342E;
+            font-size: 0.7rem;
+            font-weight: 800;
+            padding: 3px 14px;
+            border-radius: 40px;
+            margin-left: 4px;
+            background: #ffffff;
+        }
+        .section-head .mark-badge.gold { background: #FFCA28; color: #4E342E; }
+        .section-head .mark-badge.green { background: #7dcea0; color: #0b2b4a; }
+        .section-head .mark-badge.purple { background: #b39ddb; color: #0b2b4a; }
+        .section-head .mark-badge.blue { background: #81d4fa; color: #0b2b4a; }
+        .section-head .mark-badge.pink { background: #f48fb1; color: #0b2b4a; }
+
+        .sub-head {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #4E342E;
+            margin: 28px 0 12px;
+            padding-left: 14px;
+            border-left: 6px solid #FF8F00;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            scroll-margin-top: 80px;
+        }
+        .sub-head i { color: #FF8F00; font-size: 1.1rem; }
+
+        .sub-head-sm {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #4E342E;
+            margin: 18px 0 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sub-head-sm i { color: #FF8F00; }
+
+        /* ----- CONTENT BOXES ----- */
+        .content-box {
+            border-radius: 16px;
+            padding: 20px 26px;
+            margin: 14px 0 18px;
+            border-left: 6px solid #4E342E;
+            font-weight: 500;
+            line-height: 2;
+        }
+        .content-box p,
+        .content-box ul,
+        .content-box ol,
+        .content-box li {
+            font-size: 1.19rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .content-box ul,
+        .content-box ol { padding-left: 28px; margin: 8px 0 8px; }
+        .content-box li { margin-bottom: 6px; }
+        .content-box strong { color: #0b2b4a; font-weight: 900; }
+
+        .content-box.brown-light { border-left-color: #4E342E; background: #f5ede8; }
+        .content-box.amber-light { border-left-color: #FF8F00; background: #fff8ec; }
+        .content-box.blue-light { border-left-color: #1a3a5c; background: #e8f0f8; }
+        .content-box.green-light { border-left-color: #1f7a4a; background: #eef8f2; }
+        .content-box.purple-light { border-left-color: #6A1B9A; background: #f4eef8; }
+        .content-box.teal-light { border-left-color: #0f7a7a; background: #eef8f8; }
+        .content-box.pink-light { border-left-color: #a03a5a; background: #fcf0f4; }
+        .content-box.gold-light { border-left-color: #b45309; background: #fef8ee; }
+
+        /* ----- TABLES ----- */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 16px 0 14px;
+            border-radius: 14px;
+            border: 2px solid #d4c4b8;
+        }
+        table { width: 100%; border-collapse: collapse; font-size: 1.05rem; min-width: 320px; }
+        th, td {
+            padding: 12px 16px;
+            border: 1px solid #d4c4b8;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background: #4E342E;
+            font-weight: 800;
+            color: #ffffff;
+            font-size: 1.08rem;
+        }
+        td { font-weight: 500; font-size: 1.05rem; }
+        .table-caption {
+            background: #efe4dc;
+            padding: 10px 18px;
+            font-weight: 700;
+            font-size: 1.08rem;
+            color: #0b2b4a;
+            border-bottom: 2px solid #d4c4b8;
+        }
+
+        /* ----- Q&A BLOCKS ----- */
+        .qa-block {
+            border-radius: 16px;
+            padding: 18px 24px;
+            margin: 14px 0 18px;
+            border-left: 6px solid #4E342E;
+        }
+        .qa-block.color1 { border-left-color: #4E342E; background: #f5ede8; }
+        .qa-block.color2 { border-left-color: #1a3a5c; background: #f0f5fa; }
+        .qa-block.color3 { border-left-color: #1f7a4a; background: #f2f8f5; }
+        .qa-block.color4 { border-left-color: #6b3fa0; background: #f6f2f8; }
+        .qa-block.color5 { border-left-color: #b45309; background: #fcf9f4; }
+        .qa-block.color6 { border-left-color: #0f7a7a; background: #eef8f8; }
+        .qa-block.color7 { border-left-color: #a03a5a; background: #fcf5f8; }
+        .qa-block.color8 { border-left-color: #d97706; background: #fef8ef; }
+
+        .qa-block .q {
+            font-weight: 900;
+            color: #4E342E;
+            display: flex;
+            gap: 10px;
+            align-items: baseline;
+            font-size: 1.22rem;
+        }
+        .qa-block .q .qnum {
+            color: #FF8F00;
+            font-weight: 900;
+            min-width: 30px;
+        }
+        .qa-block .a {
+            margin-top: 6px;
+            padding-left: 46px;
+            color: #1e2a3a;
+            font-weight: 500;
+            font-size: 1.19rem;
+        }
+        .qa-block .a ul,
+        .qa-block .a ol { padding-left: 24px; margin: 6px 0 6px; }
+        .qa-block .a li { margin-bottom: 5px; font-weight: 500; }
+        .qa-block .a strong { color: #0b2b4a; font-weight: 900; }
+        .qa-block .a .step-title {
+            font-weight: 700;
+            color: #4E342E;
+            font-size: 1.1rem;
+        }
+
+        /* ----- GLOSSARY GRID ----- */
+        .glossary-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin: 16px 0 8px;
+        }
+        .glossary-item {
+            background: #faf8f5;
+            border-radius: 12px;
+            padding: 14px 18px;
+            border-left: 5px solid #4E342E;
+        }
+        .glossary-item strong {
+            color: #4E342E;
+            font-size: 1.15rem;
+            font-weight: 900;
+        }
+        .glossary-item p {
+            margin-top: 3px;
+            font-size: 1.125rem;
+            color: #2d3a4a;
+            font-weight: 500;
+        }
+
+        /* ----- FLOW CHART (CSS) ----- */
+        .mermaid-flow {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            margin: 16px 0;
+            padding: 14px 10px;
+            background: #f5ede8;
+            border-radius: 20px;
+            border: 2px dashed #FF8F00;
+        }
+        .mermaid-step {
+            background: #ffffff;
+            padding: 8px 22px;
+            border-radius: 40px;
+            font-weight: 800;
+            font-size: 1rem;
+            color: #0b2b4a;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border: 2px solid #4E342E;
+            text-align: center;
+            min-width: 160px;
+        }
+        .mermaid-step.root {
+            background: #4E342E;
+            color: #ffffff;
+            border-color: #4E342E;
+        }
+        .mermaid-step.rise { border-color: #1f7a4a; color: #1f7a4a; }
+        .mermaid-step.decline { border-color: #a03a5a; color: #a03a5a; }
+        .mermaid-arrow {
+            font-size: 1.6rem;
+            color: #7f8fa6;
+            line-height: 1;
+        }
+        @media (max-width: 600px) {
+            .mermaid-step { font-size: 0.85rem; padding: 6px 14px; min-width: 120px; }
+        }
+        @media (min-width: 768px) {
+            .mermaid-flow {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 4px 14px;
+            }
+            .mermaid-arrow { transform: rotate(0deg); }
+        }
+
+        /* ----- MNEMONIC CARD ----- */
+        .mnemonic-card {
+            background: #faf8f5;
+            border-radius: 14px;
+            padding: 16px 22px;
+            border: 2px solid #d4c4b8;
+            border-left: 6px solid #FF8F00;
+            margin: 12px 0;
+        }
+        .mnemonic-card .mn-title {
+            font-weight: 900;
+            color: #4E342E;
+            font-size: 1.12rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+        .mnemonic-card .mn-title i { color: #FF8F00; }
+        .mnemonic-card .mn-code {
+            display: inline-block;
+            background: #4E342E;
+            color: #ffffff;
+            font-weight: 900;
+            padding: 2px 14px;
+            border-radius: 30px;
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+        .mnemonic-card p,
+        .mnemonic-card li {
+            font-weight: 500;
+            font-size: 1.08rem;
+            margin-bottom: 4px;
+        }
+        .mnemonic-card ul { padding-left: 24px; }
+        .mnemonic-card strong { color: #0b2b4a; font-weight: 900; }
+
+        /* ----- ACTIVITY BOX ----- */
+        .activity-box {
+            background: #f5f0e8;
+            border-radius: 16px;
+            padding: 18px 22px;
+            border: 2px solid #d4c4b8;
+            margin: 12px 0;
+        }
+        .activity-box .act-title {
+            font-weight: 900;
+            color: #4E342E;
+            font-size: 1.1rem;
+        }
+        .activity-box p,
+        .activity-box li {
+            font-weight: 500;
+            font-size: 1.12rem;
+        }
+        .activity-box ul,
+        .activity-box ol { padding-left: 24px; }
+
+        /* ----- CAUSES GRID (18 causes) ----- */
+        .causes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 10px;
+            margin: 16px 0;
+        }
+        .cause-item {
+            background: #fcf5f8;
+            border: 1px solid #e8c4d4;
+            border-left: 5px solid #a03a5a;
+            border-radius: 12px;
+            padding: 10px 14px 10px 48px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #2d3a4a;
+            position: relative;
+            line-height: 1.7;
+        }
+        .cause-item::before {
+            content: counter(cause-no);
+            counter-increment: cause-no;
+            position: absolute;
+            left: 12px;
+            top: 12px;
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #a03a5a;
+            color: #fff;
+            border-radius: 8px;
+            font-weight: 900;
+            font-size: 0.9rem;
+        }
+        .causes-grid { counter-reset: cause-no; }
+
+        /* ----- SCROLL UP BUTTON ----- */
+        #scrollUpBtn {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            background: #4E342E;
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(78, 52, 46, 0.4);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+        }
+        #scrollUpBtn.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        #scrollUpBtn:hover {
+            background: #FF8F00;
+            transform: scale(1.08);
+            box-shadow: 0 6px 28px rgba(78, 52, 46, 0.5);
+        }
+
+        /* ----- FOOTER ----- */
+        .footer-copy {
+            margin-top: 40px;
+            padding-top: 18px;
+            border-top: 3px solid #d4c4b8;
+            text-align: center;
+            font-size: 0.95rem;
+            color: #5f6f80;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 28px;
+            font-weight: 600;
+        }
+        .footer-copy i { color: #FF8F00; margin-right: 6px; }
+        .footer-copy .highlight { font-weight: 800; color: #0b2b4a; }
+
+        hr {
+            border: none;
+            border-top: 3px dotted #d4c4b8;
+            margin: 28px 0 10px;
+        }
+
+        .tip-box {
+            background: #4E342E;
+            color: #ffffff;
+            border-radius: 14px;
+            padding: 16px 22px;
+            margin: 12px 0;
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+        .tip-box i { margin-right: 8px; }
+        .tip-box strong { color: #FFCA28; }
+
+        /* ----- RESPONSIVE ----- */
+        @media (max-width: 600px) {
+            .container { padding: 16px 12px 24px; border-radius: 20px; }
+            .main-header h1 { font-size: 1.5rem; }
+            .section-head { font-size: 1.35rem; padding: 10px 16px; }
+            .sub-head { font-size: 1.15rem; }
+            .qa-block .a { padding-left: 12px; }
+            .qa-block .q { font-size: 1.05rem; flex-wrap: wrap; }
+            .credit-bar {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+                font-size: 0.9rem;
+                padding: 10px 16px;
+            }
+            .glossary-grid { grid-template-columns: 1fr; }
+            #scrollUpBtn {
+                width: 50px; height: 50px; font-size: 1.3rem;
+                bottom: 18px; right: 18px;
+            }
+            .toc-section { padding: 14px 16px; }
+            .content-box { padding: 14px 16px; }
+            .content-box p,
+            .content-box ul,
+            .content-box ol,
+            .content-box li { font-size: 1.02rem; }
+            .qa-block .a { font-size: 1.02rem; }
+            table { font-size: 0.9rem; }
+            th, td { font-size: 0.9rem; padding: 6px 8px; }
+            .glossary-item strong { font-size: 1.05rem; }
+            .glossary-item p { font-size: 0.98rem; }
+            .activity-box p,
+            .activity-box li { font-size: 1.02rem; }
+            .mnemonic-card p,
+            .mnemonic-card li { font-size: 1.0rem; }
+            .mermaid-step { font-size: 0.8rem; padding: 4px 12px; min-width: 100px; }
+            .toc-grid a { font-size: 15px; }
+            .cause-item { font-size: 0.95rem; padding-left: 44px; }
+        }
+        @media (min-width: 768px) {
+            .container { padding: 36px 46px 50px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===== HEADER ===== -->
+        <div class="main-header">
+            <div>
+                <h1>
+                    <i class="fas fa-coins"></i>
+                    एकाइ ६, पाठ २: मध्यकालीन एसियाको आर्थिक उदय र सङ्कुचन
+                </h1>
+                <div class="subtitle">
+                    कक्षा ११ · सामाजिक अध्ययन तथा जीवनोपयोगी शिक्षा
+                    <span class="badge-class"><i class="fas fa-check-circle"></i> परीक्षा विशेष क्याप्सुल</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== CREDIT BAR ===== -->
+        <div class="credit-bar">
+            <span>
+                <i class="fas fa-user-edit"></i>
+                <span class="name">Prepared by: Narayan Sir</span>
+            </span>
+            <span>
+                <i class="fas fa-envelope"></i>
+                <span class="email">nregmi511@gmail.com</span>
+            </span>
+            <span>
+                <i class="fas fa-copyright"></i>
+                कक्षा ११ – एकाइ ६, पाठ २
+            </span>
+        </div>
+
+        <!-- ===== TABLE OF CONTENTS ===== -->
+        <div class="toc-section" id="toc">
+            <h3><i class="fas fa-list-ul"></i> विषयसूची</h3>
+            <div class="toc-grid">
+                <a href="#section1"><i class="fas fa-chevron-right"></i> पारिभाषिक शब्दावली</a>
+                <a href="#section2"><i class="fas fa-chevron-right"></i> विस्तृत प्राज्ञिक नोट</a>
+                <a href="#section3"><i class="fas fa-chevron-right"></i> क्रियाकलाप समाधान</a>
+                <a href="#section4"><i class="fas fa-chevron-right"></i> अभ्यास समाधान</a>
+                <a href="#section5"><i class="fas fa-chevron-right"></i> परीक्षा उपयोगी Q&amp;A</a>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== १. पारिभाषिक शब्दावली ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section1">
+            <i class="fas fa-book-open"></i>
+            १. विषयगत पारिभाषिक शब्दावली
+            <span class="mark-badge blue">Glossary</span>
+        </div>
+
+        <div class="glossary-grid">
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> मध्यकालीन एसिया (Medieval Asia)</strong>
+                <p>सामान्यतया ईसाको ५औँ शताब्दीदेखि १५औँ शताब्दीसम्मको अवधि, जसअन्तर्गत पूर्वी एसिया (चीन, जापान), दक्षिण एसिया (भारत) र मध्य एसियाली क्षेत्रहरूमा व्यापार, प्रविधि र समृद्धिको अभूतपूर्व विकास भएको थियो।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> रेसम मार्ग (Silk Road)</strong>
+                <p>प्राचीन तथा मध्यकालमा चीनलाई मध्य एसिया, भारत र युरोपसँग जोड्ने प्रसिद्ध स्थल व्यापारिक मार्ग, जसबाट मुख्यतया रेसम, मसला, कागज र प्रविधिको आदानप्रदान हुन्थ्यो।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> मलमल (Muslin)</strong>
+                <p>मध्यकालीन भारतको बङ्गाल (विशेष गरी ढाका) मा उत्पादन गरिने अत्यन्तै महीन, हल्का र उच्च गुणस्तरको सुती कपडा।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> सामन्तवादी अर्थतन्त्र (Feudal Economy)</strong>
+                <p>जमिन र उत्पादनका साधनहरूमा सीमित सामन्त वा भूमिपतिहरूको आधिपत्य रहने र किसान वा भूदासहरू श्रममा शोषित हुने परम्परागत आर्थिक प्रणाली।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> शोगुन (Shogun)</strong>
+                <p>मध्यकालीन जापानमा सम्राट नाममात्रको संरक्षक रहने तर वास्तविक राज्यसत्ता र सैन्य नियन्त्रण सञ्चालन गर्ने प्रमुख सैनिक शासक।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> आर्थिक सङ्कुचन (Economic Contraction)</strong>
+                <p>युद्ध, अनिकाल, प्राकृतिक विपत्ति, व्यापारिक मार्गको अवरोध वा आन्तरिक अशान्तिका कारण उत्पादन, व्यापार र राजस्वमा आउने व्यापक गिरावट वा मन्दीको अवस्था।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> भास्को डि गामा (Vasco da Gama)</strong>
+                <p>सन् १४९७ मा युरोप (पोर्चुगल) बाट अफ्रिका महादेश परिक्रमा गरी भारत (कालिकट) पुग्ने प्रत्यक्ष समुद्री बाटो पत्ता लगाउने पोर्चुगाली नाभिक।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> टाङ वंश (Tang Dynasty)</strong>
+                <p>चीनको इतिहासमा स्वर्ण युग मानिने वंश (६१८–९०७ ई.), जसको समयमा बारुद र छापाखानाको आविष्कार हुनुका साथै चीनको सिमाना साइबेरियादेखि भियतनामसम्म भएको थियो।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> हान वंश (Han Dynasty)</strong>
+                <p>चीनमा (२०६ ई.पू. – २२० ई.) म्याग्नेटिक कम्पास, कागज, पाङ्ग्रा भएको गाडा, तातो बेलुन, फलाम र भूकम्प मापन यन्त्रको आविष्कार गर्ने ऐतिहासिक राजवंश।</p>
+            </div>
+            <div class="glossary-item">
+                <strong><i class="fas fa-arrow-right" style="color:#FF8F00; margin-right:4px;"></i> चीनको दुख (Sorrow of China)</strong>
+                <p>चीनका ह्वाङहो (यलो) र याङ्त्सी नदीमा आउने विनाशकारी बाढीले गर्दा बारम्बार जनधनको ठुलो क्षति हुने भएकाले ती नदीहरूलाई दिइएको नाम।</p>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== २. विस्तृत प्राज्ञिक नोट ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section2">
+            <i class="fas fa-book"></i>
+            २. विस्तृत प्राज्ञिक नोट
+            <span class="mark-badge gold">Detailed Notes</span>
+        </div>
+
+        <!-- २.१ Economic Rise -->
+        <div class="sub-head">
+            <i class="fas fa-arrow-trend-up"></i>
+            २.१ मध्यकालीन एसियाको आर्थिक उदय र समृद्धिको अवस्था
+        </div>
+
+        <div class="mermaid-flow">
+            <div class="mermaid-step root">मध्यकालीन एसियाको आर्थिक उदय</div>
+            <div class="mermaid-arrow">→</div>
+            <div class="mermaid-step rise">🇮🇳 भारत</div>
+            <div class="mermaid-arrow">+</div>
+            <div class="mermaid-step rise">🇨🇳 चीन</div>
+            <div class="mermaid-arrow">+</div>
+            <div class="mermaid-step rise">🇯🇵 जापान</div>
+        </div>
+
+        <!-- India -->
+        <div class="content-box amber-light">
+            <p><strong><i class="fas fa-location-dot"></i> भारतीय उद्योग र व्यापार:</strong></p>
+            <ul>
+                <li>पहिलो शताब्दीदेखि १६औँ शताब्दीसम्म भारत आर्थिक रूपमा सम्पन्न थियो। बङ्गालको ढाकामा निर्मित महीन सुती कपडा 'मलमल' विश्वप्रसिद्ध थियो।</li>
+                <li>बङ्गालमा रङ उद्योग (एडवर्ड टेरीका अनुसार) र रेसम उद्योग (सम्राट अकबरद्वारा स्थापित) फस्टाएको थियो। लाहोर, आगरा, बनारस, भागलपुर, गुजरात र कास्मिर रेसम उत्पादनका प्रमुख केन्द्र थिए।</li>
+                <li>भारतमा उत्पादित सुती कपडा डचहरूले (नेदरल्यान्ड्स) युरोप पुर्‍याउँथे। भारतीय व्यापारीहरूले तुर्क र अरेबियनहरूमार्फत युरोपसँग व्यापार गर्थे।</li>
+                <li>सन् १४९७ मा पोर्चुगाली नाभिक भास्को डि गामाले भारत जाने समुद्री बाटो पत्ता लगाएपछि युरोपसँगको व्यापारमा तीव्र वृद्धि भयो।</li>
+            </ul>
+        </div>
+
+        <!-- China -->
+        <div class="content-box blue-light">
+            <p><strong><i class="fas fa-location-dot"></i> चीनको आर्थिक र प्राविधिक विकास:</strong></p>
+            <ul>
+                <li>हान वंश (२०६ ई.पू. – २२० ई.) को पतनपछि युआन र टाङ वंशको उदय भयो। हान वंशको समयमा म्याग्नेटिक कम्पास, सुती धागो, कागज, पाङ्ग्रा भएको गाडा, तातो बेलुन, फलाम, भूकम्प मापन यन्त्र, पानी घडी र सूर्य घडीको आविष्कार भयो।</li>
+                <li>रेसम मार्ग (Silk Road) हान वंशकै समयदेखि सुरु भएको हो, जहाँ रेसमलाई मुद्राका रूपमा समेत प्रयोग गरिन्थ्यो।</li>
+                <li>टाङ वंश (६१८–९०७ ई.) को समयमा बारुद र छापाखानाको आविष्कार भयो। चीनको सिमाना उत्तरमा साइबेरिया, पूर्वमा कोरिया र दक्षिणमा भियतनामसम्म फैलियो।</li>
+                <li>चीनमा मध्यकालमै छाता, चङ्गा, कम्पास, बारुद, ग्रेट वाल अफ चाइना र रेसम मार्गको विकास भएको थियो।</li>
+            </ul>
+        </div>
+
+        <!-- Japan -->
+        <div class="content-box green-light">
+            <p><strong><i class="fas fa-location-dot"></i> जापानको आर्थिक स्वरूप:</strong></p>
+            <ul>
+                <li>जापानको अर्थव्यवस्था युरोप जस्तै सामन्तवादी थियो। सम्राट नाममात्रका थिए भने वास्तविक राज्यकोष र सत्ता 'शोगुन' ले सञ्चालन गर्थे।</li>
+            </ul>
+        </div>
+
+        <!-- २.२ Nepal -->
+        <div class="sub-head">
+            <i class="fas fa-mountain"></i>
+            २.२ मध्यकालीन एसियाली व्यापारमा नेपालको स्थान र भूमिका
+        </div>
+
+        <div class="content-box purple-light">
+            <ul>
+                <li><strong>नेपालको व्यापारिक निर्यात:</strong> मध्यकालमा नेपालबाट तामाका भाँडाकुँडा, कस्तुरीको बिना, बाज, सुहाग र सोडा जस्ता वस्तुहरू भारत हुँदै युरोपको बजारसम्म पुग्थे। नेपालको सोडा बारुद बनाउन प्रयोग हुन्थ्यो।</li>
+                <li><strong>अन्तर्राष्ट्रिय व्यापार सम्बन्ध:</strong> टाङ वंशावली अनुसार लिच्छवीकालीन नेपाल उन्नत अवस्थामा थियो। नेपालले भारतका राजा हर्षवर्धनसँग सीधा व्यापारिक सम्बन्ध राखेको थियो।</li>
+                <li><strong>आश्रयस्थलका रूपमा नेपाल:</strong> सन् १५९५, १६५० र १६७३ मा भारतको बङ्गालमा भीषण अनिकाल पर्दा मानिसहरू ज्यान जोगाउन नेपाल पसेका थिए। यसअघि ३१६ ई.पू. मा जैन धर्मका गुरु भद्रबाहु पनि अनिकालबाट बच्न नेपाल पसेका थिए।</li>
+            </ul>
+        </div>
+
+        <!-- २.३ Decline -->
+        <div class="sub-head">
+            <i class="fas fa-arrow-trend-down"></i>
+            २.३ मध्यकालीन एसियाको आर्थिक सङ्कुचन र मन्दीका १८ कारणहरू
+        </div>
+
+        <div class="content-box pink-light">
+            <p>मुगल साम्राज्यको पतन (जाफ्रे जी विलियम्सका अनुसार) र मराठाहरूको निरन्तर आक्रमणका कारण बङ्गाल र भारतको उद्योग-व्यापार ध्वस्त भयो। बङ्गालले मराठाहरूलाई वार्षिक १.२ मिलियन नजराना बुझाउनुपर्थ्यो। चीनमा पनि सन् १६३०–१६३९ सम्म भीषण अनिकाल र बाढीका कारण मिङ वंशको पतन भयो।</p>
+            <p><strong>पाठ्यपुस्तक अनुसार मध्यकालीन आर्थिक मन्दीका १८ मुख्य कारणहरू:</strong></p>
+        </div>
+
+        <div class="causes-grid">
+            <div class="cause-item">किसानहरूको विद्रोह</div>
+            <div class="cause-item">अनिकाल</div>
+            <div class="cause-item">उद्योगको ह्रास</div>
+            <div class="cause-item">कृषिमाथिको अत्यधिक निर्भरता</div>
+            <div class="cause-item">व्यापारिक मार्गको अभाव</div>
+            <div class="cause-item">सामुद्रिक मार्गको अभाव</div>
+            <div class="cause-item">सामुद्रिक खतरा र समुद्री डाकाको त्रास</div>
+            <div class="cause-item">परम्परागत प्राविधिक सीपको निरन्तरता</div>
+            <div class="cause-item">शान्ति सुरक्षाको अभाव र निरन्तर युद्ध</div>
+            <div class="cause-item">यातायातको आधुनिक साधनको अभाव</div>
+            <div class="cause-item">बाढी, पहिरो जस्ता प्राकृतिक विपत्ति</div>
+            <div class="cause-item">कमजोर औद्योगिक सङ्गठन</div>
+            <div class="cause-item">स्थलमार्ग माथिको अत्यधिक निर्भरता</div>
+            <div class="cause-item">आधुनिक पानीजहाजको अभाव</div>
+            <div class="cause-item">सामुद्रिक मार्गको खतरा</div>
+            <div class="cause-item">घरेलु उद्योगको प्रवर्द्धनमा कमी</div>
+            <div class="cause-item">सामन्तवादी शोषणकारी अर्थव्यवस्था</div>
+            <div class="cause-item">सीमित आन्तरिक तथा बाह्य व्यापार</div>
+        </div>
+
+        <div class="mnemonic-card">
+            <div class="mn-title"><i class="fas fa-lightbulb"></i> घोक्ने सुत्र — आर्थिक सङ्कुचनका कारण</div>
+            <div class="mn-code">वि – अनि – उ – कृ – मा – प्र – यु</div>
+            <ul>
+                <li><strong>वि (विद्रोह):</strong> किसान विद्रोह</li>
+                <li><strong>अनि (अनिकाल):</strong> भोकमरी र प्राकृतिक विपत्ति</li>
+                <li><strong>उ (उद्योग ह्रास):</strong> परम्परागत उद्योगको पतन</li>
+                <li><strong>कृ (कृषि निर्भरता):</strong> कृषिमा मात्र अति निर्भर</li>
+                <li><strong>मा (मार्ग अभाव):</strong> व्यापारिक र समुद्री मार्गको कमी</li>
+                <li><strong>प्र (प्रविधि कमी):</strong> आधुनिकीकरण नहुनु</li>
+                <li><strong>यु (युद्ध):</strong> निरन्तर युद्ध र अस्थिरता</li>
+            </ul>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ३. क्रियाकलाप समाधान ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section3">
+            <i class="fas fa-pen-to-square"></i>
+            ३. क्रियाकलापको पूर्ण समाधान
+            <span class="mark-badge green">Activities</span>
+        </div>
+
+        <!-- Activity 1 -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-clipboard-question" style="color:#FF8F00;"></i> क्रियाकलाप १ (पृष्ठ ५८): मध्यकालीन भारत र चीनका उत्पादित सामान, अर्थतन्त्र र आविष्कार सम्बन्धी कथा/विवरण</p>
+            <ul>
+                <li><strong>समूह १ (मध्यकालीन भारतको उत्पादन र अर्थतन्त्र):</strong> मध्यकालीन भारत सुती कपडा र रेसम उद्योगका लागि विश्वप्रसिद्ध थियो। ढाकाको महीन मलमल कपडा, बङ्गालको रङ उद्योग तथा गुजरात, बनारस, आगरा र कास्मिरका रेसम कपडाहरू युरोपभरि निर्यात हुन्थे। डच व्यापारी र पोर्चुगाली भास्को डि गामाले समुद्री बाटो पत्ता लगाएपछि भारतको अन्तर्राष्ट्रिय व्यापारले शिखर चुमेको थियो।</li>
+                <li><strong>समूह २ (मध्यकालीन चीनको विकास र आविष्कार):</strong> मध्यकालीन चीन प्रविधि र निर्माणको केन्द्र थियो। हान र टाङ वंशको समयमा चीनले म्याग्नेटिक कम्पास, कागज, छापाखाना, बारुद, छाता, चङ्गा, पाङ्ग्रा भएको गाडा, र भूकम्प मापन यन्त्र आविष्कार गर्‍यो। रेसम मार्ग (Silk Road) मार्फत चीनले विश्व व्यापारमा आफ्नो एकाधिकार कायम गरेको थियो।</li>
+            </ul>
+        </div>
+
+        <!-- Activity 2 -->
+        <div class="activity-box">
+            <p class="act-title"><i class="fas fa-route" style="color:#FF8F00;"></i> क्रियाकलाप २ (पृष्ठ ५८): नेपालमा चीनको रेसम मार्ग (Silk Road) को चर्चा, फाइदा र नक्साङ्कन</p>
+            <p><strong>रेसम मार्गबाट नेपाललाई हुने फाइदाहरू:</strong></p>
+            <ol>
+                <li><strong>व्यापारिक प्रवर्द्धन:</strong> नेपाल चीन र भारतबिचको प्रमुख व्यापारिक ट्रान्जिट (Transit) बनेर तामाका भाँडा, कस्तुरी र सोडा निर्यात गरी लाभ लिन सक्ने।</li>
+                <li><strong>पर्यटन र पूर्वाधार विकास:</strong> आधुनिक 'वान बेल्ट वान रोड' (OBOR/BRI) अवधारणाले नेपालमा रेल र सडक सञ्जाल विस्तार भई पर्यटन विकास हुने।</li>
+                <li><strong>सांस्कृतिक र प्रविधि हस्तान्तरण:</strong> चीन र युरोपका आधुनिक प्रविधि, ज्ञान र सीपहरू नेपालमा सहजै भित्रिने।</li>
+            </ol>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ४. अभ्यास समाधान ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section4">
+            <i class="fas fa-list-check"></i>
+            ४. अभ्यासको पूर्ण समाधान
+            <span class="mark-badge purple">Exercises</span>
+        </div>
+
+        <!-- Exercise 1 -->
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">(१)</span><span>मध्यकालीन एसियाको उदय कसरी भएको थियो, बुँदागत रूपमा लेख्नुहोस्।</span></div>
+            <div class="a">
+                <p>मध्यकालीन एसियाको आर्थिक उदय देहायका कारणहरूले गर्दा भएको थियो:</p>
+                <ol>
+                    <li><strong>औद्योगिक तथा हस्तकलाको विकास:</strong> भारतमा सुती कपडा (ढाकाको मलमल), रेसम उद्योग र रङ उद्योगको व्यापक विकास हुनु।</li>
+                    <li><strong>चीनका ऐतिहासिक आविष्कारहरू:</strong> चीनमा कागज, छापाखाना, बारुद, कम्पास, फलाम र पाङ्ग्राको आविष्कार भई उत्पादनमा क्रान्ति आउनु।</li>
+                    <li><strong>रेसम मार्ग (Silk Road) को सञ्चालन:</strong> चीनले युरोप र मध्य एसिया जोड्ने स्थलमार्ग सञ्चालन गरी विश्व व्यापारमा आधिपत्य जमाउनु।</li>
+                    <li><strong>समुद्री बाटोको खोजी:</strong> सन् १४९७ मा भास्को डि गामाले समुद्री बाटो पत्ता लगाएपछि एसियाली वस्तुहरू (कपडा, मसला, तामा) युरोपसम्म सहजै पुग्नु।</li>
+                    <li><strong>नेपालको व्यापारिक योगदान:</strong> नेपालले भारत र चीनसँग तामा, कस्तुरी र सोडा जस्ता वस्तुहरूको व्यापार गरी मध्यकालीन अर्थतन्त्रमा सहयोग पुर्‍याउनु।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Exercise 2 -->
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">(२)</span><span>प्रस्तुत तालिकाले चीनको मध्यकालीन आयात-निर्यातको अवस्थालाई जनाउँछ। त्यस समयमा नेपालले कस्ता वस्तुहरू आयात-निर्यात गर्थ्यो, तालिकामा देखाउनुहोस्।</span></div>
+            <div class="a">
+                <div class="table-wrap">
+                    <div class="table-caption"><i class="fas fa-table"></i> मध्यकालीन चीन र नेपालको आयात-निर्यात स्थिति</div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>चीनको आयात</th>
+                                <th>चीनको निर्यात</th>
+                                <th>नेपालको आयात</th>
+                                <th>नेपालको निर्यात</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>घोडा, उँट, घोडाको गड्डा</td>
+                                <td>रेसम, कागज, औषधि</td>
+                                <td>सुती कपडा, नुन, मलमल (भारतबाट)</td>
+                                <td>तामाका भाँडाकुँडा</td>
+                            </tr>
+                            <tr>
+                                <td>माटाका भाँडाहरू, मह, चिया</td>
+                                <td>अत्तर, हात्तीको हाड</td>
+                                <td>रेसम, चिया, सिसाका सामान (चीनबाट)</td>
+                                <td>कस्तुरीको बिना</td>
+                            </tr>
+                            <tr>
+                                <td>अङ्गुर, रङ, कपडा</td>
+                                <td>कवच र हातहतियार</td>
+                                <td>बहुमूल्य मणिरत्न, मसला</td>
+                                <td>वाज (चरा), सुहाग</td>
+                            </tr>
+                            <tr>
+                                <td>दासहरू, चामल, फलफूल</td>
+                                <td>बारुद, चुम्बकीय कम्पास</td>
+                                <td>हातहतियार र प्रविधि</td>
+                                <td>सोडा (बारुद बनाउन प्रयोग हुने)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exercise 3 -->
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">(३)</span><span>मध्यकालीन एसियाको आर्थिक अवस्थामा गिरावट/सङ्कुचन आउनुका कारणहरूको समीक्षा गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>मध्यकालीन एसिया (विशेष गरी भारत र चीन) आर्थिक रूपमा समुन्नत भए तापनि देहायका कारणहरूले गर्दा यसको आर्थिक अवस्थामा गम्भीर गिरावट र सङ्कुचन आयो:</p>
+                <ol>
+                    <li><strong>राजनीतिक अस्थिरता र साम्राज्यको पतन:</strong> भारतमा मुगल साम्राज्यको पतन र बङ्गालमा मराठाहरूको निरन्तर आक्रमणले गर्दा कृषि र उद्योग ध्वस्त हुनु।</li>
+                    <li><strong>कृषिमाथिको अत्यधिक निर्भरता र अनिकाल:</strong> उत्पादनको मुख्य आधार कृषि मात्र हुनु र सन् १६३०–१६३९ मा चीन तथा भारतमा भीषण अनिकाल र ह्वाङहो नदीको बाढीले अपार जनधनको क्षति हुनु।</li>
+                    <li><strong>परम्परागत प्रविधि र स्थलमार्गमा निर्भरता:</strong> युरोपमा आधुनिक पानीजहाज र औद्योगिक मेसिनको विकास भइसकेदा पनि एसियामा परम्परागत सीप र जोखिमपूर्ण स्थलमार्गमा मात्र निर्भर रहनु।</li>
+                    <li><strong>सामन्तवादी शोषण र किसान विद्रोह:</strong> सामन्तहरूले किसानमाथि अत्यधिक कर लाद्नाले किसान विद्रोह हुनु र उत्पादन ठप्प हुनु।</li>
+                    <li><strong>शान्ति सुरक्षा र आधुनिक सङ्गठनको अभाव:</strong> व्यापारिक मार्गमा डाकाहरूको त्रास, कमजोर औद्योगिक सङ्गठन, र युरोपियन उपनिवेशवादको सुरुवातले एसियाली व्यापार सङ्कुचित हुनु।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- ===== ५. परीक्षा उपयोगी Q&A ===== -->
+        <!-- ========================================================== -->
+        <div class="section-head" id="section5">
+            <i class="fas fa-graduation-cap"></i>
+            ५. परीक्षा विशेष सम्भावित प्रश्नोत्तर
+            <span class="mark-badge pink">Practice Q&amp;A</span>
+        </div>
+
+        <!-- ============ 1-mark Q&A ============ -->
+        <div class="sub-head">
+            <i class="fas fa-circle-check"></i>
+            अति संक्षिप्त प्रश्नोत्तरहरू (१ अङ्क)
+        </div>
+
+        <div class="qa-block color1">
+            <div class="q"><span class="qnum">प्रश्न १:</span><span>ढाकाको मलमल भनेको के हो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> मध्यकालीन भारतको बङ्गाल (ढाका) मा तयार पारिने अत्यन्तै महीन र उच्च गुणस्तरको प्रसिद्ध सुती कपडालाई मलमल भनिन्छ।</p></div>
+        </div>
+
+        <div class="qa-block color2">
+            <div class="q"><span class="qnum">प्रश्न २:</span><span>पोर्चुगाली नाभिक भास्को डि गामाले कहिले र कुन बाटो पत्ता लगाएका थिए?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> भास्को डि गामाले सन् १४९७ मा युरोपबाट भारत आउने समुद्री बाटो पत्ता लगाएका थिए।</p></div>
+        </div>
+
+        <div class="qa-block color3">
+            <div class="q"><span class="qnum">प्रश्न ३:</span><span>चीनको ह्वाङहो नदीलाई किन 'चीनको दुख' (Sorrow of China) भनिन्छ?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> मध्यकालमा ह्वाङहो नदीमा आउने विनाशकारी बाढीले चीनमा पटकपटक अपार धनजनको क्षति पुर्‍याएकाले यसलाई 'चीनको दुख' भनिएको हो।</p></div>
+        </div>
+
+        <div class="qa-block color4">
+            <div class="q"><span class="qnum">प्रश्न ४:</span><span>मध्यकालमा नेपालको सोडा के कामका लागि भारत र युरोप निर्यात हुन्थ्यो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> मध्यकालमा नेपालबाट निर्यात हुने सोडा बारुद बनाउने कामका लागि प्रयोग हुन्थ्यो।</p></div>
+        </div>
+
+        <div class="qa-block color5">
+            <div class="q"><span class="qnum">प्रश्न ५:</span><span>मध्यकालीन जापानमा वास्तविक सत्ता कसको हातमा थियो?</span></div>
+            <div class="a"><p><strong>उत्तर:</strong> मध्यकालीन जापानमा सम्राट नाममात्रका थिए भने वास्तविक सत्ता 'शोगुन' (प्रमुख सैनिक शासक) को हातमा थियो।</p></div>
+        </div>
+
+        <!-- ============ 5-mark Q&A ============ -->
+        <div class="sub-head">
+            <i class="fas fa-pen-nib"></i>
+            संक्षिप्त प्रश्नोत्तर (५ अङ्क)
+        </div>
+
+        <div class="qa-block color6">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>मध्यकालीन चीनमा भएका मुख्य प्राविधिक आविष्कार र निर्माणहरूको चर्चा गर्नुहोस्।</span></div>
+            <div class="a">
+                <p>मध्यकालीन चीन विश्वको प्रविधि र आविष्कारको मुख्य केन्द्र थियो। हान र टाङ राजवंशको शासनकालमा चीनमा देहायका महत्त्वपूर्ण आविष्कार र निर्माणहरू भएका थिए:</p>
+                <ol>
+                    <li><strong>कागज र छापाखाना:</strong> हान वंशमा कागजको आविष्कार भयो भने टाङ वंशमा छापाखानाको विकास भई सूचना र ज्ञानको विस्तार भयो।</li>
+                    <li><strong>म्याग्नेटिक कम्पास र घडी:</strong> जलयात्रा र दिशा पहिचानका लागि म्याग्नेटिक कम्पासका साथै पानी घडी र सूर्य घडीको निर्माण गरियो।</li>
+                    <li><strong>बारुद र हातहतियार:</strong> सैन्य सुरक्षाका लागि बारुद र विस्फोटक पदार्थको आविष्कार चीनमै भएको थियो।</li>
+                    <li><strong>रेसम मार्ग (Silk Road):</strong> चीनलाई युरोप र एसियासँग जोड्ने प्रसिद्ध रेसम मार्गको निर्माण गरी व्यापार विस्तार गरियो।</li>
+                    <li><strong>अन्य उपयोगी आविष्कार:</strong> छाता, चङ्गा, पाङ्ग्रा भएको गाडा, तातो बेलुन, र भूकम्प मापन यन्त्रको विकास हुनुका साथै 'ग्रेट वाल अफ चाइना' को निर्माण भयो।</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- ============ 8-mark Q&A ============ -->
+        <div class="sub-head">
+            <i class="fas fa-trophy"></i>
+            लामो उत्तरात्मक प्रश्न (८ अङ्क — NEB ४-चरण ढाँचा)
+        </div>
+
+        <div class="qa-block color8">
+            <div class="q"><span class="qnum">प्रश्न:</span><span>"प्राचीन र मध्यकालमा समृद्धिको शिखरमा पुगेको एसियाली अर्थतन्त्र मध्यकालको उत्तरार्धमा अचानक सङ्कुचित हुन पुग्यो।" — यस भनाइलाई पाठ्यपुस्तकका आधारमा विश्लेषणात्मक विवेचना गर्नुहोस्।</span></div>
+            <div class="a">
+
+                <p><span class="step-title">१. परिचय (Introduction):</span></p>
+                <p>मानव इतिहासमा ५औँ देखि १५औँ शताब्दीसम्मको मध्यकालीन अवधिमा एसिया महादेश विश्वकै आर्थिक र सांस्कृतिक केन्द्र थियो। भारतको सुती र रेसम उद्योग, चीनका वैज्ञानिक आविष्कार तथा रेसम मार्ग (Silk Road), र नेपालको धातु तथा जडीबुटी व्यापारले एसियालाई अत्यन्तै समृद्ध बनाएका थिए। तर, मध्यकालको उत्तरार्धमा आइपुग्दा आन्तरिक युद्ध, सामन्ती शोषण, र प्रविधिको आधुनिकीकरण नहुँदा यो विशाल अर्थतन्त्र एकाएक सङ्कुचन र मन्दीको शिकार बन्न पुग्यो।</p>
+
+                <p><span class="step-title">२. मुख्य विश्लेषण तथा तर्क (Core Analysis & Arguments):</span></p>
+                <p>एसियाली अर्थतन्त्रको आर्थिक उदय र तत्पश्चात् भएको सङ्कुचनका कारणहरूलाई निम्न अनुसार विश्लेषण गर्न सकिन्छ:</p>
+
+                <div class="content-box green-light" style="margin:10px 0;">
+                    <p><strong>आर्थिक उदयका प्रमुख आधारहरू:</strong></p>
+                    <ul>
+                        <li><strong>उत्पादन र व्यापार:</strong> भारतको ढाकाको मलमल कपडा, बङ्गालको रङ उद्योग, र चीनको रेसम कपडाले विश्व बजार ओगटेका थिए।</li>
+                        <li><strong>वैज्ञानिक आविष्कार:</strong> चीनमा कागज, बारुद, छापाखाना, र कम्पासको आविष्कारले उत्पादन र व्यापारलाई तीव्र बनाएको थियो।</li>
+                        <li><strong>अन्तर्राष्ट्रिय सञ्जाल:</strong> रेसम मार्ग र सन् १४९७ मा भास्को डि गामाले समुद्री बाटो पत्ता लगाएपछि एसियाली वस्तुहरू युरोपभरि पुगेका थिए।</li>
+                    </ul>
+                </div>
+
+                <div class="content-box pink-light" style="margin:10px 0;">
+                    <p><strong>आर्थिक सङ्कुचन र मन्दीका कारणहरू:</strong></p>
+                    <ul>
+                        <li><strong>साम्राज्यको पतन र युद्ध:</strong> भारतमा मुगल साम्राज्यको पतन, मराठाहरूको बङ्गालमा पटकपटकको आक्रमण, र भारी कर (नजराना) ले उद्योग-व्यापार ध्वस्त बनायो।</li>
+                        <li><strong>कृषिमा निर्भरता र प्राकृतिक विपत्ति:</strong> औद्योगिक रूपान्तरण हुन नसकी कृषिमा मात्र निर्भर रहनु र चीनमा सन् १६३०–१६३९ को अनिकाल तथा ह्वाङहो नदीको बाढीले लाखौँ मानिसको मृत्यु हुनु।</li>
+                        <li><strong>प्रविधिको निरन्तरता र युरोपेली होड:</strong> एसियामा परम्परागत सीपमै सीमित रहनु र युरोपमा औद्योगिक क्रान्ति भई आधुनिक पानीजहाज र मेसिनको प्रयोग हुनाले एसियाली बजार युरोपियनहरूको कब्जामा जानु।</li>
+                    </ul>
+                </div>
+
+                <p><span class="step-title">३. व्यावहारिक र ऐतिहासिक उदाहरण (Practical Example):</span></p>
+                <p>ऐतिहासिक रूपमा, बङ्गालका समृद्ध बुनकरहरू (मजदुरहरू) मराठाहरूको आक्रमण र पछि बेलायती इस्ट इन्डिया कम्पनीको औपनिवेशिक नीतिका कारण विस्थापित भए। त्यस्तै, नेपालबाट जाने तामा र सोडाको व्यापार पनि युरोपियन प्रविधि र आधुनिक रासायनिक पदार्थको आगमनपछि सुस्ताउन पुग्यो। चीनमा ह्वाङहो नदीको विनाशकारी बाढी र अनिकालका कारण किसान विद्रोह भई शक्तिशाली मिङ वंश नै ध्वस्त हुनु एसियाली सङ्कुचनको प्रत्यक्ष ऐतिहासिक प्रमाण हो।</p>
+
+                <p><span class="step-title">४. निष्कर्ष (Conclusion):</span></p>
+                <p>निष्कर्षमा, मध्यकालीन एसिया ज्ञान, प्रविधि र व्यापारको महाशक्ति थियो। तर समय अनुसार प्रविधिको आधुनिकीकरण गर्न नसक्नु, स्थलमार्गमा मात्रै निर्भर रहनु, आन्तरिक युद्ध र सामन्ती शोषण कायम रहनुले एसियाली समृद्धिको अन्त्य भई युरोपेली औपनिवेशिक युगको उदय भयो। यसबाट वर्तमान युगमा जुनसुकै देशले पनि आर्थिक स्थायित्वका लागि राजनीतिक स्थिरता, प्रविधिको निरन्तर आधुनिकीकरण र दिगो उत्पादन प्रणाली अपनाउनुपर्छ भन्ने महत्त्वपूर्ण पाठ मिल्दछ।</p>
+
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <i class="fas fa-lightbulb"></i>
+            <strong>परीक्षा सुझाव:</strong> १ अङ्कमा सिधा १–२ वाक्य (नाम/वर्ष/पुस्तक सहित), ५ अङ्कमा परिचय + ४ बुँदा + निष्कर्ष, र ८ अङ्कमा ४-चरण ढाँचा (परिचय → उदय/सङ्कुचनको विश्लेषण → ऐतिहासिक उदाहरण → निष्कर्ष) अनिवार्य पालना गर्नुहोस्। भास्को डि गामा (१४९७), हान वंश, टाङ वंश, मलमल, रेसम मार्ग र १८ कारणहरूको सही उल्लेखले अङ्क बढाउँछ।
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <div class="footer-copy">
+            <span><i class="fas fa-book"></i> कक्षा ११ · एकाइ ६ · पाठ २ — मध्यकालीन एसियाको आर्थिक उदय र सङ्कुचन</span>
+            <span class="highlight"><i class="fas fa-user-edit"></i> Prepared by: Narayan Sir</span>
+            <span><i class="fas fa-envelope"></i> nregmi511@gmail.com</span>
+        </div>
+
+    </div>
+
+    <button id="scrollUpBtn" aria-label="माथि जानुहोस्">↑</button>
+
+    <script>
+        const scrollUpBtn = document.getElementById('scrollUpBtn');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 420) {
+                scrollUpBtn.classList.add('visible');
+            } else {
+                scrollUpBtn.classList.remove('visible');
+            }
+        });
+
+        scrollUpBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>
