@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>कक्षा ११ — एकाई ७: सामाजिक पहिचान, विविधता र वर्ग विभाजन | मास्टर रिभिजन गाइड</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   ROOT / THEME
+   ============================================================ */
+:root{
+  --violet:#7c3aed;
+  --violet-d:#5b21b6;
+  --pink:#ec4899;
+  --orange:#f97316;
+  --amber:#f59e0b;
+  --cyan:#06b6d4;
+  --teal:#14b8a6;
+  --green:#10b981;
+  --red:#ef4444;
+  --ink:#1e1b4b;
+  --ink-soft:#37305e;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(91,33,182,.10);
+  --shadow-lg:0 18px 45px rgba(91,33,182,.20);
+}
+
+/* ============================================================
+   BASE
+   ============================================================ */
+*{box-sizing:border-box;}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  padding:0;
+  font-family:'Mukta','Kalimati','Noto Sans Devanagari',system-ui,-apple-system,sans-serif;
+  font-size:20px;                /* CONTENT 20px */
+  line-height:1.85;
+  color:var(--ink);
+  background:
+     radial-gradient(circle at 0% 0%, #fce7f3 0%, transparent 45%),
+     radial-gradient(circle at 100% 10%, #dbeafe 0%, transparent 45%),
+     radial-gradient(circle at 50% 100%, #ccfbf1 0%, transparent 50%),
+     linear-gradient(135deg,#faf5ff 0%,#eef2ff 50%,#ecfeff 100%);
+  background-attachment:fixed;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ============================================================
+   HEADINGS  — all 21px
+   ============================================================ */
+h1,h2,h3,h4,h5,h6{
+  font-size:21px;                /* HEADINGS 21px */
+  line-height:1.5;
+  margin:0 0 .6em 0;
+  font-weight:700;
+  letter-spacing:.2px;
+}
+
+/* ============================================================
+   HAMBURGER BUTTON (top-left, three lines)
+   ============================================================ */
+.menu-btn{
+  position:fixed;
+  top:18px;
+  left:18px;
+  z-index:1200;
+  width:56px;
+  height:56px;
+  border:none;
+  border-radius:16px;
+  cursor:pointer;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:6px;
+  background:linear-gradient(135deg,var(--violet),var(--pink));
+  box-shadow:0 10px 24px rgba(124,58,237,.45);
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.menu-btn:hover{
+  transform:translateY(-3px) scale(1.04);
+  box-shadow:0 16px 32px rgba(236,72,153,.5);
+}
+.menu-btn span{
+  display:block;
+  width:26px;
+  height:3.5px;
+  border-radius:4px;
+  background:#fff;
+  transition:transform .32s ease, opacity .25s ease;
+}
+.menu-btn.active span:nth-child(1){transform:translateY(9.5px) rotate(45deg);}
+.menu-btn.active span:nth-child(2){opacity:0;transform:scaleX(.2);}
+.menu-btn.active span:nth-child(3){transform:translateY(-9.5px) rotate(-45deg);}
+
+/* ============================================================
+   DRAWER / CONTENT PAGE (Table of Contents)
+   ============================================================ */
+.overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(30,27,75,.45);
+  backdrop-filter:blur(3px);
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .3s ease, visibility .3s ease;
+  z-index:1050;
+}
+.overlay.show{opacity:1;visibility:visible;}
+
+.drawer{
+  position:fixed;
+  top:0;
+  left:0;
+  height:100%;
+  width:340px;
+  max-width:88vw;
+  z-index:1100;
+  transform:translateX(-105%);
+  transition:transform .38s cubic-bezier(.22,1,.36,1);
+  background:linear-gradient(170deg,#ffffff 0%,#fdf4ff 45%,#eff6ff 100%);
+  box-shadow:14px 0 45px rgba(30,27,75,.28);
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+  border-right:4px solid transparent;
+  border-image:linear-gradient(180deg,var(--violet),var(--pink),var(--amber),var(--cyan)) 1;
+}
+.drawer.open{transform:translateX(0);}
+
+.drawer-head{
+  padding:78px 24px 18px;
+  background:linear-gradient(135deg,var(--violet),var(--pink) 60%,var(--orange));
+  color:#fff;
+  flex-shrink:0;
+}
+.drawer-head h2{
+  font-size:21px;
+  margin:0;
+  color:#fff;
+  letter-spacing:.5px;
+}
+.drawer-head p{
+  font-size:15px;
+  margin:6px 0 0;
+  opacity:.9;
+  line-height:1.5;
+}
+
+.drawer-nav{
+  flex:1;
+  overflow-y:auto;
+  padding:16px 14px 40px;
+  scrollbar-width:thin;
+  scrollbar-color:var(--pink) transparent;
+}
+.drawer-nav::-webkit-scrollbar{width:8px;}
+.drawer-nav::-webkit-scrollbar-thumb{
+  background:linear-gradient(var(--violet),var(--pink));
+  border-radius:8px;
+}
+
+.drawer-nav a{
+  display:block;
+  text-decoration:none;
+  color:var(--ink-soft);
+  font-size:17px;
+  font-weight:600;
+  padding:9px 14px;
+  border-radius:12px;
+  margin-bottom:4px;
+  border-left:4px solid transparent;
+  transition:all .2s ease;
+  line-height:1.5;
+}
+.drawer-nav a:hover{
+  background:linear-gradient(90deg,rgba(124,58,237,.12),rgba(236,72,153,.08));
+  color:var(--violet-d);
+  border-left-color:var(--pink);
+  transform:translateX(4px);
+}
+.drawer-nav a.sub{
+  font-size:16px;
+  font-weight:500;
+  padding-left:30px;
+  color:#5b5578;
+}
+.drawer-nav .group-title{
+  font-size:14px;
+  font-weight:800;
+  letter-spacing:1.2px;
+  text-transform:uppercase;
+  color:var(--pink);
+  padding:16px 14px 6px;
+  margin-top:6px;
+  border-top:1px dashed rgba(124,58,237,.25);
+}
+.drawer-nav .group-title:first-child{border-top:none;margin-top:0;padding-top:4px;}
+
+/* ============================================================
+   PAGE WRAPPER
+   ============================================================ */
+.page{
+  max-width:1020px;
+  margin:0 auto;
+  padding:100px 22px 90px;
+}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{
+  position:relative;
+  border-radius:26px;
+  padding:40px 34px;
+  margin-bottom:34px;
+  color:#fff;
+  background:linear-gradient(135deg,#7c3aed 0%,#a21caf 35%,#ec4899 70%,#f97316 100%);
+  box-shadow:var(--shadow-lg);
+  overflow:hidden;
+}
+.hero::before,
+.hero::after{
+  content:"";
+  position:absolute;
+  border-radius:50%;
+  background:rgba(255,255,255,.14);
+}
+.hero::before{width:240px;height:240px;top:-90px;right:-60px;}
+.hero::after{width:170px;height:170px;bottom:-80px;left:-40px;background:rgba(255,255,255,.10);}
+
+.hero h1{
+  font-size:21px;
+  line-height:1.6;
+  margin:0 0 10px;
+  position:relative;
+  z-index:2;
+  text-shadow:0 2px 12px rgba(0,0,0,.22);
+}
+.hero .hero-sub{
+  font-size:19px;
+  position:relative;
+  z-index:2;
+  margin:0;
+  font-weight:600;
+  letter-spacing:.4px;
+  color:#fff7ed;
+}
+.hero .chips{
+  position:relative;
+  z-index:2;
+  margin-top:20px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
+}
+.hero .chip{
+  font-size:15px;
+  font-weight:700;
+  padding:6px 15px;
+  border-radius:999px;
+  background:rgba(255,255,255,.22);
+  border:1.5px solid rgba(255,255,255,.55);
+  backdrop-filter:blur(6px);
+}
+
+/* ============================================================
+   SECTION CARD
+   ============================================================ */
+.section{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:30px 30px 26px;
+  margin-bottom:32px;
+  box-shadow:var(--shadow);
+  border-top:6px solid var(--violet);
+  scroll-margin-top:88px;
+}
+.section.s2{border-top-color:var(--pink);}
+.section.s3{border-top-color:var(--amber);}
+.section.s4{border-top-color:var(--cyan);}
+.section.s5{border-top-color:var(--green);}
+
+.section > h2{
+  display:inline-block;
+  margin:0 0 22px 0;
+  padding:10px 22px;
+  border-radius:14px;
+  color:#fff;
+  background:linear-gradient(120deg,var(--violet),var(--pink));
+  box-shadow:0 8px 20px rgba(124,58,237,.30);
+}
+.section.s2 > h2{background:linear-gradient(120deg,#db2777,#f97316);box-shadow:0 8px 20px rgba(219,39,119,.30);}
+.section.s3 > h2{background:linear-gradient(120deg,#d97706,#f59e0b);box-shadow:0 8px 20px rgba(217,119,6,.30);}
+.section.s4 > h2{background:linear-gradient(120deg,#0891b2,#14b8a6);box-shadow:0 8px 20px rgba(8,145,178,.30);}
+.section.s5 > h2{background:linear-gradient(120deg,#059669,#22c55e);box-shadow:0 8px 20px rgba(5,150,105,.30);}
+
+/* Sub-heading (lesson) */
+.lesson{
+  background:linear-gradient(135deg,#faf5ff 0%,#fdf2f8 100%);
+  border-left:7px solid var(--violet);
+  border-radius:14px;
+  padding:18px 22px;
+  margin:26px 0;
+  scroll-margin-top:88px;
+}
+.lesson:nth-of-type(even){
+  background:linear-gradient(135deg,#eff6ff 0%,#ecfeff 100%);
+  border-left-color:var(--cyan);
+}
+.lesson h3{
+  color:var(--violet-d);
+  margin:0 0 14px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.lesson:nth-of-type(even) h3{color:#0e7490;}
+.lesson h3::before{
+  content:"";
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:linear-gradient(135deg,var(--pink),var(--orange));
+  flex-shrink:0;
+  box-shadow:0 0 0 4px rgba(236,72,153,.18);
+}
+
+h4{
+  color:#7e22ce;
+  margin:18px 0 8px;
+  padding-left:12px;
+  border-left:4px solid var(--amber);
+}
+
+/* ============================================================
+   TEXT ELEMENTS
+   ============================================================ */
+p{
+  font-size:20px;
+  line-height:1.85;
+  margin:0 0 14px;
+  color:var(--ink-soft);
+}
+
+ul, ol{
+  font-size:20px;
+  line-height:1.85;
+  margin:0 0 16px;
+  padding-left:26px;
+  color:var(--ink-soft);
+}
+li{
+  font-size:20px;
+  margin-bottom:9px;
+}
+li::marker{
+  color:var(--pink);
+  font-weight:800;
+}
+strong{
+  color:var(--violet-d);
+  font-weight:700;
+}
+.hl{
+  background:linear-gradient(180deg,transparent 58%, #fde68a 58%);
+  padding:0 3px;
+  font-weight:700;
+  color:#7c2d12;
+}
+
+/* Pill / badge */
+.badge{
+  display:inline-block;
+  font-size:16px;
+  font-weight:800;
+  padding:3px 12px;
+  border-radius:999px;
+  background:linear-gradient(120deg,#ede9fe,#fce7f3);
+  color:var(--violet-d);
+  border:1.5px solid rgba(124,58,237,.28);
+  margin:0 4px 4px 0;
+}
+
+/* Note box */
+.note{
+  background:linear-gradient(135deg,#fff7ed,#fffbeb);
+  border:2px dashed var(--amber);
+  border-radius:14px;
+  padding:18px 22px;
+  margin:18px 0;
+}
+.note p:last-child{margin-bottom:0;}
+
+/* Q&A blocks */
+.qa{
+  background:linear-gradient(135deg,#f0fdf4,#ecfdf5);
+  border-left:7px solid var(--green);
+  border-radius:14px;
+  padding:18px 22px;
+  margin:20px 0;
+  scroll-margin-top:88px;
+}
+.qa .q{
+  font-size:20px;
+  font-weight:800;
+  color:#065f46;
+  margin:0 0 12px;
+}
+.qa .a-label{
+  display:inline-block;
+  font-size:16px;
+  font-weight:800;
+  color:#fff;
+  background:linear-gradient(120deg,#059669,#22c55e);
+  padding:3px 14px;
+  border-radius:999px;
+  margin-bottom:10px;
+}
+.qa.short{background:linear-gradient(135deg,#eff6ff,#e0f2fe);border-left-color:#0284c7;}
+.qa.short .q{color:#075985;}
+.qa.short .a-label{background:linear-gradient(120deg,#0284c7,#38bdf8);}
+
+/* ============================================================
+   TABLES
+   ============================================================ */
+.table-wrap{
+  overflow-x:auto;
+  border-radius:16px;
+  box-shadow:0 8px 24px rgba(91,33,182,.14);
+  margin:18px 0 26px;
+  border:2px solid rgba(124,58,237,.16);
+}
+table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:620px;
+  background:#fff;
+  font-size:18px;
+}
+thead th{
+  background:linear-gradient(120deg,var(--violet),var(--pink));
+  color:#fff;
+  font-size:17px;
+  font-weight:800;
+  text-align:left;
+  padding:14px 16px;
+  letter-spacing:.3px;
+  border-right:1px solid rgba(255,255,255,.22);
+}
+thead th:last-child{border-right:none;}
+tbody td{
+  padding:13px 16px;
+  font-size:18px;
+  line-height:1.7;
+  color:var(--ink-soft);
+  border-bottom:1px solid #f1e9ff;
+  border-right:1px solid #f5efff;
+  vertical-align:top;
+}
+tbody td:first-child{
+  font-weight:700;
+  color:var(--violet-d);
+  background:#faf5ff;
+  white-space:nowrap;
+}
+tbody tr:nth-child(even) td{background:#fdfbff;}
+tbody tr:nth-child(even) td:first-child{background:#f6edff;}
+tbody tr:hover td{background:#fdf2f8;}
+tbody td:last-child{border-right:none;}
+
+/* ============================================================
+   GLOSSARY
+   ============================================================ */
+.gloss{
+  display:grid;
+  gap:12px;
+  margin-top:14px;
+}
+.gloss-item{
+  background:linear-gradient(135deg,#ffffff,#fdf4ff);
+  border:1.5px solid rgba(124,58,237,.16);
+  border-left:6px solid var(--pink);
+  border-radius:12px;
+  padding:14px 18px;
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.gloss-item:hover{
+  transform:translateX(6px);
+  box-shadow:0 10px 24px rgba(236,72,153,.18);
+}
+.gloss-item .term{
+  font-weight:800;
+  color:var(--violet-d);
+}
+.gloss-item .num{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:26px;height:26px;
+  border-radius:50%;
+  background:linear-gradient(135deg,var(--violet),var(--pink));
+  color:#fff;
+  font-size:14px;
+  font-weight:800;
+  margin-right:8px;
+  vertical-align:middle;
+}
+
+/* ============================================================
+   SCROLL-TOP BUTTON
+   ============================================================ */
+#scrollTop{
+  position:fixed;
+  right:22px;
+  bottom:26px;
+  z-index:1150;
+  width:58px;
+  height:58px;
+  border:none;
+  border-radius:50%;
+  cursor:pointer;
+  background:linear-gradient(135deg,var(--pink),var(--orange));
+  color:#fff;
+  font-size:24px;
+  font-weight:800;
+  line-height:1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 12px 28px rgba(236,72,153,.45);
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(24px) scale(.85);
+  transition:all .35s cubic-bezier(.22,1,.36,1);
+}
+#scrollTop.show{
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0) scale(1);
+}
+#scrollTop:hover{
+  background:linear-gradient(135deg,var(--violet),var(--pink));
+  transform:translateY(-5px) scale(1.08);
+  box-shadow:0 18px 36px rgba(124,58,237,.5);
+}
+#scrollTop:active{transform:scale(.94);}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.footer{
+  text-align:center;
+  padding:26px 18px;
+  font-size:17px;
+  font-weight:600;
+  color:#6d28d9;
+  border-top:3px dashed rgba(124,58,237,.25);
+  margin-top:12px;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width:640px){
+  body{font-size:19px;}
+  p, ul, ol, li{font-size:19px;}
+  .page{padding:92px 14px 90px;}
+  .hero{padding:30px 22px;border-radius:20px;}
+  .section{padding:22px 18px;}
+  .lesson{padding:16px 16px;}
+  .qa{padding:16px 16px;}
+  .menu-btn{width:52px;height:52px;top:14px;left:14px;}
+  table{font-size:17px;min-width:560px;}
+  thead th,tbody td{font-size:17px;padding:11px 12px;}
+  #scrollTop{right:16px;bottom:18px;width:52px;height:52px;font-size:21px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= HAMBURGER ================= -->
+<button class="menu-btn" id="menuBtn" aria-label="विषयसूची खोल्नुहोस्" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+
+<!-- ================= OVERLAY ================= -->
+<div class="overlay" id="overlay"></div>
+
+<!-- ================= DRAWER / TOC ================= -->
+<aside class="drawer" id="drawer" aria-label="विषयसूची">
+  <div class="drawer-head">
+    <h2>📚 विषयसूची (Contents)</h2>
+    <p>कक्षा ११ · एकाई ७ · मास्टर रिभिजन गाइड</p>
+  </div>
+
+  <nav class="drawer-nav">
+    <a href="#top" class="toc-link">🏠 गृहपृष्ठ / परिचय</a>
+
+    <div class="group-title">खण्ड १ — पाठगत सार-संक्षेप</div>
+    <a href="#khand1" class="toc-link">📖 खण्ड १: एकीकृत सार-संक्षेप</a>
+    <a href="#path1" class="sub toc-link">१. नेपालमा जातप्रथा</a>
+    <a href="#path2" class="sub toc-link">२. दलित सवाल</a>
+    <a href="#path3" class="sub toc-link">३. जाति, जनजाति र पहिचान</a>
+    <a href="#path4" class="sub toc-link">४. वर्ग र नेपालमा वर्ग विभाजन</a>
+
+    <div class="group-title">खण्ड २ — तुलनात्मक तालिकाहरू</div>
+    <a href="#khand2" class="toc-link">📊 खण्ड २: प्राज्ञिक तालिकाहरू</a>
+    <a href="#table1" class="sub toc-link">तालिका १: जातप्रथाका तीन सिद्धान्त</a>
+    <a href="#table2" class="sub toc-link">तालिका २: मार्क्स र वेबर</a>
+    <a href="#table3" class="sub toc-link">तालिका ३: नेपालका तीन वर्ग</a>
+
+    <div class="group-title">खण्ड ३ — शब्दावली</div>
+    <a href="#khand3" class="toc-link">📝 खण्ड ३: पारिभाषिक शब्दावली</a>
+
+    <div class="group-title">खण्ड ४ — अभ्यास प्रश्नोत्तर</div>
+    <a href="#khand4" class="toc-link">✍️ खण्ड ४: नमुना प्रश्नोत्तर</a>
+    <a href="#short-q" class="sub toc-link">अति संक्षिप्त प्रश्नोत्तर (१ अङ्क)</a>
+    <a href="#medium-q" class="sub toc-link">संक्षिप्त प्रश्नोत्तर (५ अङ्क)</a>
+    <a href="#long-q" class="sub toc-link">लामो उत्तरात्मक प्रश्न (८ अङ्क)</a>
+  </nav>
+</aside>
+
+<!-- ================= PAGE ================= -->
+<main class="page" id="top">
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1>कक्षा ११: सामाजिक अध्ययन तथा जीवनोपयोगी शिक्षा<br>एकाई ७: सामाजिक पहिचान, विविधता र वर्ग विभाजन</h1>
+    <p class="hero-sub">Social Identity, Diversity and Class Stratification — मास्टर रिभिजन गाइड (एकीकृत परीक्षा तयारी नोट)</p>
+    <div class="chips">
+      <span class="chip">NEB नयाँ पाठ्यक्रम</span>
+      <span class="chip">४ पाठ · एकीकृत</span>
+      <span class="chip">तालिका + शब्दावली</span>
+      <span class="chip">नमुना प्रश्नोत्तर</span>
+    </div>
+  </header>
+
+  <!-- SPECIAL NOTE -->
+  <section class="section s3" id="intro">
+    <h2>📌 आदरणीय प्राध्यापक तथा विद्यार्थी वर्गमा विशेष अनुरोध</h2>
+    <p>यो <strong>'मास्टर रिभिजन गाइड'</strong> राष्ट्रिय परीक्षा बोर्ड (NEB) को नयाँ पाठ्यक्रम, विशिष्टीकरण तालिका (Specification Grid) र मूल्याङ्कन ढाँचालाई ध्यानमा राखी एकाई ७ का सम्पूर्ण ४ वटै पाठहरूको एकीकृत सार-संक्षेप, तुलनात्मक तालिकाहरू, प्राज्ञिक शब्दावली र नमुना प्रश्नोत्तरहरू समेटेर तयार पारिएको हो।</p>
+    <p>यस नोटभरि नेपाली व्याकरणको पूर्ण शुद्धता कायम गर्दै <span class="hl">'सीप'</span> र <span class="hl">'सीपहरू' (दीर्घ)</span> शब्दको मात्र सही प्रयोग गरिएको छ।</p>
+  </section>
+
+  <!-- ================= खण्ड १ ================= -->
+  <section class="section" id="khand1">
+    <h2>खण्ड १: पाठगत एकीकृत सार-संक्षेप (Lessons 1–4)</h2>
+
+    <!-- पाठ १ -->
+    <article class="lesson" id="path1">
+      <h3>१. पाठ १: नेपालमा जातप्रथा (Caste System in Nepal)</h3>
+
+      <h4>जातप्रथाको अवधारणा</h4>
+      <p>जातप्रथा जन्मका आधारमा समाजलाई विभिन्न तह वा दर्जामा विभाजन गर्ने एक कठोर, वंशानुगत र सोपानकीकृत (Hierarchical) सामाजिक व्यवस्था हो। यसमा व्यक्तिले जन्मसिद्ध रूपमा प्राप्त गरेको सामाजिक हैसियत जीवनभर परिवर्तन गर्न कठिन हुन्छ।</p>
+
+      <h4>उत्पत्तिका तीन मुख्य सिद्धान्तहरू</h4>
+      <ol>
+        <li><strong>दैवी सिद्धान्त (Divine Theory):</strong> ऋग्वेदको पुरुषसूक्त अनुसार ब्रह्माका मुखबाट ब्राह्मण, बाहुबाट क्षत्री, ऊरु (घाँटी/छाती/घाँघ) बाट वैश्य र पाउ (खुट्टा) बाट शूद्रको उत्पत्ति भएको मानिने धार्मिक-पौराणिक मान्यता।</li>
+        <li><strong>शास्त्रीय/श्रम विभाजन सिद्धान्त (Classical/Functional Theory):</strong> मनुस्मृति र प्राचीन धर्मशास्त्र अनुसार समाजका कार्यहरू सहज रूपमा सञ्चालन गर्न अध्ययन/अध्यापनका लागि ब्राह्मण, रक्षाका लागि क्षत्री, व्यापारका लागि वैश्य र सेवाका लागि शूद्र गरी गुण र कर्मका आधारमा सुरु गरिएको श्रम विभाजन।</li>
+        <li><strong>व्यवहारजन्य/ऐतिहासिक सिद्धान्त (Behavioral/Historical Theory):</strong> राजा जयस्थिति मल्ल (वि.सं. १४३६) ले काठमाडौँ उपत्यकामा र श्री ५ सुरेन्द्र तथा जङ्गबहादुर राणाले वि.सं. १९१० को मुलुकी ऐनमार्फत श्रम र पेसाका आधारमा जातप्रथालाई कानुनी रूपमै कठोर सोपानकीकरण (तागाधारी, मतवाली, पानी नचल्ने छुने र छिटो हाल्नुपर्ने) मा ढालेको ऐतिहासिक प्रक्रिया।</li>
+      </ol>
+
+      <h4>संवैधानिक तथा कानुनी उन्मूलन</h4>
+      <ul>
+        <li>वि.सं. २०२० को मुलुकी ऐनले छुवाछुतलाई गैरकानुनी घोषणा गर्‍यो।</li>
+        <li>नेपालको संविधान (२०७२) को <strong>धारा २४</strong> (छुवाछुत तथा भेदभाव विरुद्धको हक) र <strong>धारा १८</strong> (समानताको हक) ले जातीय आधारमा हुने सबै प्रकारका विभेद र छुवाछुतलाई गम्भीर सामाजिक अपराध मान्दै दण्डनीय बनाएको छ।</li>
+        <li>मुलुकी अपराध संहिता २०७४ ले जातीय छुवाछुत गर्नेलाई कैद र जरिवानाको कडा व्यवस्था गरेको छ।</li>
+      </ul>
+    </article>
+
+    <!-- पाठ २ -->
+    <article class="lesson" id="path2">
+      <h3>२. पाठ २: दलित सवाल (Dalit Issues and Rights)</h3>
+
+      <h4>दलितको अवधारणा</h4>
+      <p>राज्यको परम्परागत चातुर्वर्ण्य जातप्रणालीका कारण राजनीतिक, आर्थिक, सामाजिक, शैक्षिक र सांस्कृतिक रूपमा उत्पीडनमा पारिएका, छुवाछुतको विभेद भोग्न बाध्य बनाइएका र परम्परागत शिल्पकला तथा सीपका धनी समुदायलाई <strong>'दलित'</strong> भनिन्छ।</p>
+
+      <h4>जनसाङ्ख्यिक स्थिति</h4>
+      <p>राष्ट्रिय जनगणना २०६८ अनुसार नेपालमा दलित समुदायको जनसङ्ख्या कुल जनसङ्ख्याको <span class="hl">१३.१२%</span> रहेको छ (पहाडी दलित ८.१२% र तराई दलित ५.००%)।</p>
+
+      <h4>दलित समुदायका प्रमुख समस्याहरू</h4>
+      <ol>
+        <li><strong>सामाजिक छुवाछुत र विभेद:</strong> सार्वजनिक स्थल, मन्दिर, धारा तथा व्यक्तिगत अन्तरक्रियामा कायमै रहेको छुवाछुत र अपमान।</li>
+        <li><strong>भूमिहीनता र गरिबी:</strong> दलित समुदायको ठुलो हिस्सा (खासगरी तराईका हलिया, हरवा-चरवा, डोम, मुसहर) भूमिहीन र गरिबीको रेखाकीमुनि हुनु।</li>
+        <li><strong>शैक्षिक र राजनीतिक पहुँचको कमी:</strong> साक्षरता दर औसतभन्दा कम हुनु र नीति निर्माण तहमा समानुपातिक प्रतिनिधित्वको अभाव।</li>
+      </ol>
+
+      <h4>सामाजिक इन्जिनियर र आविष्कारकका रूपमा योगदान</h4>
+      <p>दलित समुदाय नेपालका परम्परागत शिल्पी, कालिगड र आविष्कारक हुन्। फलामका औजार बनाउने (कामी/विश्वकर्मा), कपडा सिलाउने र बाजा बजाउने (दमाई/परियार), छालाका वस्तु बनाउने (सार्की/मिझार), माटोका भाँडा बनाउने (कुम्हाल) र सांस्कृतिक सङ्गीत संरक्षण गर्ने ऐतिहासिक योगदान रहेको छ।</p>
+
+      <h4>संवैधानिक तथा कानुनी व्यवस्थाहरू</h4>
+      <ul>
+        <li><strong>जातीय तथा अन्य सामाजिक छुवाछुत र भेदभाव (कसुर र सजाय) ऐन, २०६८:</strong> छुवाछुत गर्नेलाई ३ महिनादेखि ३ वर्षसम्म कैद र रु. ५० हजारसम्म जरिवानाको व्यवस्था।</li>
+        <li><strong>संवैधानिक हक:</strong> धारा ४० (दलितको हक) अनुसार प्राथमिकदेखि उच्च शिक्षासम्म छात्रवृत्तिसहित नि:शुल्क शिक्षा, भूमहीन दलितलाई एकपटक जमिन र आवासहीनलाई आवासको व्यवस्था।</li>
+        <li><strong>समानुपातिक समावेशीकरण:</strong> निजामती सेवा र सार्वजनिक निकायमा ४५% आरक्षणमध्ये <span class="hl">९% कोटा</span> दलितका लागि आरक्षित।</li>
+        <li><strong>राष्ट्रिय दलित आयोग:</strong> संवैधानिक अङ्गका रूपमा दलित अधिकार संरक्षण र प्रवर्द्धन गर्ने निकाय।</li>
+      </ul>
+    </article>
+
+    <!-- पाठ ३ -->
+    <article class="lesson" id="path3">
+      <h3>३. पाठ ३: जाति, जनजाति र पहिचान (Ethnicity, Janajati and Identity)</h3>
+
+      <h4>जाति र जनजाति बिचको अवधारणा</h4>
+      <ul>
+        <li><strong>जाति (Race/Caste):</strong> जैविक वा शारीरिक विशेषता (मङ्गोल, आर्य-द्रविड) र वंशानुगत नातामा आधारित सामाजिक समूह।</li>
+        <li><strong>जनजाति (Indigenous Nationalities):</strong> आफ्नो मौलिक भाषा, धर्म, संस्कृति, परम्परागत भौगोलिक क्षेत्र (Thalo), लिखित/मौखिक इतिहास र सामाजिक संरचना भएको र आफूलाई 'जनजाति' वा 'आदिवासी' का रूपमा पहिचान गराउने स्वशासित समुदाय।</li>
+      </ul>
+
+      <h4>राष्ट्रिय आदिवासी जनजाति आयोगका अनुसार वर्गीकरण</h4>
+      <p>नेपालमा सूचीकृत <span class="hl">६० वटा</span> आदिवासी जनजातिहरूलाई विकास र पहुँचका आधारमा ५ समूहमा वर्गीकरण गरिएको छ: (क) लोपोन्मुख, (ख) अति सीमान्तकृत, (ग) सीमान्तकृत, (घ) सुविधावञ्चित, र (ङ) उन्नत समूह।</p>
+
+      <h4>सामाजिक पहिचानका आयामहरू</h4>
+      <ol>
+        <li><strong>एकल पहिचान (Single Identity):</strong> कुनै एउटा मात्र जात, भाषा वा धर्मका आधारमा व्यक्ति वा समूहलाई चिन्ने परम्परागत दृष्टिकोण।</li>
+        <li><strong>बहुपहिचान (Multiple Identities):</strong> आधुनिक युगमा व्यक्तिले एकैसाथ राष्ट्रिय (नेपाली), जातीय (गुम्रुङ/नेवार), भाषिक, पेसागत (शिक्षक/डाक्टर), र लैङ्गिक पहिचान वहन गर्ने अवस्था।</li>
+        <li><strong>पहिचानको लचकता (Fluidity of Identity):</strong> समय, परिवेश, भूगोल र अन्तरक्रिया अनुसार सामाजिक पहिचान रूपान्तरण वा पुनर्जाग्रत हुने प्रक्रिया।</li>
+      </ol>
+
+      <h4>संवैधानिक समावेशीकरण</h4>
+      <p>धारा ४२ (सामाजिक न्यायको हक), धारा ५६ (राज्यको संरचना र समावेशी शासन), तथा राष्ट्रिय आदिवासी जनजाति आयोगको गठन।</p>
+    </article>
+
+    <!-- पाठ ४ -->
+    <article class="lesson" id="path4">
+      <h3>४. पाठ ४: वर्ग र नेपालमा वर्ग विभाजन (Social Class and Class Stratification in Nepal)</h3>
+
+      <h4>सामाजिक वर्गको अवधारणा</h4>
+      <p>समाजमा आर्थिक स्थिति, सम्पत्ति, आय, पेसा, शिक्षा र सामाजिक हैसियतका आधारमा निर्माण हुने मानिसहरूको सामाजिक समूहलाई <strong>'वर्ग'</strong> भनिन्छ।</p>
+
+      <h4>समाजशास्त्रीय वर्गीय सिद्धान्तहरू</h4>
+      <ul>
+        <li><strong>कार्ल मार्क्सको आर्थिक/द्वन्द्वात्मक दृष्टिकोण:</strong> उत्पादनका साधनहरूमा रहेको स्वामित्वका आधारमा समाज दुई मुख्य विरोधी वर्गमा विभाजित हुन्छ: <span class="hl">पुँजीपति वर्ग (Bourgeoisie)</span> र <span class="hl">श्रमिक/सर्वहारा वर्ग (Proletariat)</span>। यिनै दुई वर्गबिचको सङ्घर्ष नै इतिहासको चालक शक्ति हो।</li>
+        <li><strong>म्याक्स वेबरको त्रि-आयामी दृष्टिकोण:</strong> वर्ग विभाजन आर्थिक उत्पादनमा मात्र सीमित नभई ३ मुख्य आधारमा हुन्छ: <strong>वर्ग (Class — आर्थिक आय/सम्पत्ति)</strong>, <strong>प्रतिष्ठा (Status — सामाजिक मान-सम्मान)</strong>, र <strong>शक्ति (Party — राजनीतिक प्रभाव)</strong>।</li>
+      </ul>
+
+      <h4>नेपालमा वर्ग विभाजनका आधारहरू र ३ मुख्य वर्गहरू</h4>
+      <ol>
+        <li><strong>उच्च वर्ग (Upper Class):</strong> ठुला उद्योगपति, व्यापारिक घराना, ठुला भूस्वामी, र उच्च प्रशासनिक/राजनीतिक पहुँच भएका मानिसहरू।</li>
+        <li><strong>मध्यम वर्ग (Middle Class):</strong> पेसागत जनशक्ति (शिक्षक, डाक्टर, इन्जिनियर, कर्मचारी), साना तथा मझौला व्यापारी, वैदेशिक रोजगारीमा रहेका कुशल श्रमिक, र प्राविधिकहरू।</li>
+        <li><strong>निम्न वर्ग (Lower Class):</strong> भूमिहीन किसान, दैनिक ज्यालादारी श्रमिक, साना सीमान्तकृत कृषक, र परम्परागत सेवामूलक काम गर्ने विपन्न वर्ग।</li>
+      </ol>
+
+      <h4>मध्यम वर्गको विस्तार र महत्त्व</h4>
+      <p>पछिल्लो समय प्रविधिको विकास, वैदेशिक रोजगारीबाट प्राप्त विप्रेषण (Remittance), शिक्षामा पहुँच र सहरीकरणका कारण नेपालमा मध्यम वर्गको द्रुत विस्तार भएको छ। यसले समाजमा लोकतान्त्रिक स्थायित्व, उपभोग्य बजार र सामाजिक गतिशीलता (Social Mobility) बढाएको छ।</p>
+    </article>
+  </section>
+
+  <!-- ================= खण्ड २ ================= -->
+  <section class="section s2" id="khand2">
+    <h2>खण्ड २: प्राज्ञिक तुलनात्मक तालिकाहरू</h2>
+
+    <!-- तालिका १ -->
+    <div id="table1">
+      <h3>तालिका १: जातप्रथा उत्पत्तिका तीन मुख्य सिद्धान्तहरूको तुलनात्मक विश्लेषण</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>तुलनाको आधार</th>
+              <th>दैवी सिद्धान्त (Divine Theory)</th>
+              <th>शास्त्रीय/श्रम विभाजन सिद्धान्त</th>
+              <th>व्यवहारजन्य/ऐतिहासिक सिद्धान्त</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>मूल अवधारणा</td>
+              <td>धार्मिक ग्रन्थ र पौराणिक मान्यतामा आधारित।</td>
+              <td>गुण, स्वभाव र कार्य/कर्मका आधारमा आधारित।</td>
+              <td>ऐतिहासिक शासकहरूका कानुनी ऐन-नियममा आधारित।</td>
+            </tr>
+            <tr>
+              <td>उत्पत्तिको स्रोत</td>
+              <td>ऋग्वेदको पुरुषसूक्त (ब्रह्माका अङ्गहरू)।</td>
+              <td>मनुस्मृति र प्राचीन श्रम विभाजन व्यवस्था।</td>
+              <td>जयस्थिति मल्लको स्थिति र १९१० को मुलुकी ऐन।</td>
+            </tr>
+            <tr>
+              <td>संसोधनको गुन्जास</td>
+              <td>अपरिवर्तनीय र ईश्वरीय वरदान मानिने।</td>
+              <td>कर्म फेरिए जात फेरिन सक्ने लचकता।</td>
+              <td>राज्यको कानुन र राजनीतिक शक्तिले परिवर्तन गर्न सक्ने।</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- तालिका २ -->
+    <div id="table2">
+      <h3>तालिका २: कार्ल मार्क्स र म्याक्स वेबरका वर्गीय सिद्धान्तहरूको प्राज्ञिक तुलना</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>तुलनाको आधार</th>
+              <th>कार्ल मार्क्स (Karl Marx)</th>
+              <th>म्याक्स वेबर (Max Weber)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>मुख्य आधार</td>
+              <td>उत्पादनका साधनहरूमा निजी स्वामित्व (Economic Determinism)।</td>
+              <td>आर्थिक, सामाजिक र राजनीतिक त्रि-आयामी आधार।</td>
+            </tr>
+            <tr>
+              <td>वर्गको वर्गीकरण</td>
+              <td>मुख्य दुई वर्ग: पुँजीपति (Bourgeoisie) र श्रमिक (Proletariat)।</td>
+              <td>बहुविध वर्गहरू (Class, Status, and Party)।</td>
+            </tr>
+            <tr>
+              <td>परिवर्तनको माध्यम</td>
+              <td>वर्ग सङ्घर्ष (Class Struggle) र सर्वहारा क्रान्ति।</td>
+              <td>सामाजिक गतिशीलता, शिक्षा, पेसा र प्रतिस्पर्धा।</td>
+            </tr>
+            <tr>
+              <td>सामाजिक प्रतिष्ठा</td>
+              <td>आर्थिक हैसियतको उपपेदावल (Secondary Outcome)।</td>
+              <td>'Status Group' का रूपमा स्वतन्त्र र महत्त्वशाली।</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- तालिका ३ -->
+    <div id="table3">
+      <h3>तालिका ३: नेपालका तीन मुख्य सामाजिक वर्गहरूको तुलनात्मक तालिका</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>तुलनाको आधार</th>
+              <th>उच्च वर्ग (Upper Class)</th>
+              <th>मध्यम वर्ग (Middle Class)</th>
+              <th>निम्न वर्ग (Lower Class)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>आर्थिक स्रोत</td>
+              <td>ठुलो पुँजी, उद्योग, व्यापार र बहुराष्ट्रिय लगानी।</td>
+              <td>निश्चित तलब, पेसागत आय, साना व्यवसाय र विप्रेषण।</td>
+              <td>दैनिक ज्याला-मजदुरी, साना कृषि र परम्परागत श्रम।</td>
+            </tr>
+            <tr>
+              <td>सामाजिक हैसियत</td>
+              <td>उच्च राजनीतिक र प्रशासनिक पहुँच र निर्णय क्षमता।</td>
+              <td>उच्च शैक्षिक योग्यता, पेसागत प्रतिष्ठा र सामाजिक प्रभाव।</td>
+              <td>सामाजिक-राजनीतिक निर्णय प्रक्रियामा न्यून पहुँच।</td>
+            </tr>
+            <tr>
+              <td>जीवनशैली</td>
+              <td>विलासी, अत्याधुनिक सेवासुविधा र वैदेशिक पहुँच।</td>
+              <td>सुविधायुक्त, शिक्षा-स्वास्थ्यमा लगानी र बचत गर्ने प्रवृत्ति।</td>
+              <td>आधारभूत आवश्यकता (गाँस, वास, कपास) पूर्तिमै सङ्घर्ष।</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= खण्ड ३ ================= -->
+  <section class="section s3" id="khand3">
+    <h2>खण्ड ३: विषयगत पारिभाषिक शब्दावली (Glossary)</h2>
+
+    <div class="gloss">
+      <div class="gloss-item">
+        <span class="num">१</span><span class="term">सोपानकीकरण (Hierarchy):</span>
+        समाज वा सङ्गठनमा मानिसहरूलाई माथिल्लो र तल्लो दर्जा वा तहमा विभाजन गर्ने क्रमिक सामाजिक संरचना।
+      </div>
+      <div class="gloss-item">
+        <span class="num">२</span><span class="term">छुवाछुत (Untouchability):</span>
+        जन्म वा जातका आधारमा कुनै व्यक्ति वा समूहलाई अछुत मानी छुने, खानपान गर्ने वा सार्वजनिक स्थलमा प्रवेश गर्न रोक लगाउने अमानवीय प्रथा।
+      </div>
+      <div class="gloss-item">
+        <span class="num">३</span><span class="term">शिल्पी समुदाय (Artisan Community):</span>
+        फलाम, माटो, छाला, कपडा, धातु वा काठका औजार र वस्तु निर्माण गर्ने परम्परागत प्राविधिक सीप भएका समुदाय (दलित/कालिगड)।
+      </div>
+      <div class="gloss-item">
+        <span class="num">४</span><span class="term">समानुपातिक समावेशीकरण (Proportional Inclusion):</span>
+        राज्यका पछाडि पारिएका वर्ग, लिङ्ग, जातजाति र समुदायलाई जनसङ्ख्याका आधारमा राज्यका सम्पूर्ण अङ्ग र निकायमा प्रतिनिधित्व गराउने नीति।
+      </div>
+      <div class="gloss-item">
+        <span class="num">५</span><span class="term">सकारात्मक विभेद (Affirmative Action / Reservation):</span>
+        ऐतिहासिक रूपमा उत्पीडनमा परेका सीमान्तकृत वर्गलाई अरू सरह बराबरीमा ल्याउन राज्यले दिने विशेष छुट, कोटा वा प्राथमिकता।
+      </div>
+      <div class="gloss-item">
+        <span class="num">६</span><span class="term">जनजाति (Indigenous Nationalities):</span>
+        आफ्नो मौलिक भाषा, धर्म, संस्कृति, परम्परागत क्षेत्र र लिखित/मौखिक इतिहास भएको स्वशासित सामाजिक समूह।
+      </div>
+      <div class="gloss-item">
+        <span class="num">७</span><span class="term">बहुपहिचान (Multiple Identities):</span>
+        एउटै व्यक्तिले एकैसाथ आफ्नो जात, भाषा, धर्म, पेसा, राष्ट्रियता र लिङ्गका आधारमा ग्रहण गर्ने बहुविध सामाजिक पहिचान।
+      </div>
+      <div class="gloss-item">
+        <span class="num">८</span><span class="term">सामाजिक वर्ग (Social Class):</span>
+        आर्थिक स्थिति, सम्पत्ति, आय, शिक्षा र पेसाका आधारमा निर्माण हुने मानिसहरूको सामाजिक दर्जा।
+      </div>
+      <div class="gloss-item">
+        <span class="num">९</span><span class="term">पुँजीपति वर्ग (Bourgeoisie):</span>
+        उत्पादनका साधनहरू (कलकारखाना, प्रविधि, पुँजी) मा निजी स्वामित्व राख्ने र मजदुरको श्रमबाट नाफा आर्जन गर्ने वर्ग।
+      </div>
+      <div class="gloss-item">
+        <span class="num">१०</span><span class="term">श्रमिक/सर्वहारा वर्ग (Proletariat):</span>
+        उत्पादनका साधनमा स्वामित्व नभएको र जीवनयापनका लागि आफ्नो श्रम बेच्न बाध्य हुने ज्यालादारी वर्ग।
+      </div>
+      <div class="gloss-item">
+        <span class="num">११</span><span class="term">त्रि-आयामी दृष्टिकोण (Three-Component Theory):</span>
+        म्याक्स वेबरद्वारा प्रतिपादित वर्ग (Class), प्रतिष्ठा (Status) र शक्ति (Party) का आधारमा समाजको विश्लेषण गर्ने सिद्धान्त।
+      </div>
+      <div class="gloss-item">
+        <span class="num">१२</span><span class="term">सामाजिक गतिशीलता (Social Mobility):</span>
+        शिक्षा, पेसा, आय वा अवसरका कारण व्यक्ति वा समूहको सामाजिक दर्जा वा वर्गमा हुने सकारात्मक वा नकारात्मक परिवर्तन।
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= खण्ड ४ ================= -->
+  <section class="section s4" id="khand4">
+    <h2>खण्ड ४: NEB परीक्षा विशेष नमुना प्रश्नोत्तर</h2>
+
+    <!-- अति संक्षिप्त -->
+    <div id="short-q">
+      <h3>अति संक्षिप्त प्रश्नोत्तरहरू (१ अङ्क)</h3>
+
+      <div class="qa short">
+        <p class="q">प्रश्न १: जातप्रथा र वर्गबिचको मुख्य १ भिन्नता के हो?</p>
+        <span class="a-label">उत्तर</span>
+        <p>जातप्रथा जन्ममा आधारित कठोर र बन्द (Closed) सामाजिक व्यवस्था हो भने वर्ग आर्थिक हैसियत र शिक्षामा आधारित खुल्ला (Open) सामाजिक व्यवस्था हो।</p>
+      </div>
+
+      <div class="qa short">
+        <p class="q">प्रश्न २: नेपालको संविधानको कुन धारामा 'दलितको हक' सम्बन्धी व्यवस्था गरिएको छ?</p>
+        <span class="a-label">उत्तर</span>
+        <p>नेपालको संविधानको <strong>धारा ४०</strong> मा 'दलितको हक' सम्बन्धी मौलिक हकको व्यवस्था गरिएको छ।</p>
+      </div>
+
+      <div class="qa short">
+        <p class="q">प्रश्न ३: कार्ल मार्क्सका अनुसार समाजका दुई मुख्य वर्गहरू कुन-कुन हुन्?</p>
+        <span class="a-label">उत्तर</span>
+        <p>कार्ल मार्क्सका अनुसार समाजका दुई मुख्य वर्गहरू <strong>पुँजीपति वर्ग (Bourgeoisie)</strong> र <strong>श्रमिक/सर्वहारा वर्ग (Proletariat)</strong> हुन्।</p>
+      </div>
+
+      <div class="qa short">
+        <p class="q">प्रश्न ४: म्याक्स वेबरका अनुसार वर्ग विभाजनका तीन आधारहरू के-के हुन्?</p>
+        <span class="a-label">उत्तर</span>
+        <p>म्याक्स वेबरका अनुसार वर्ग विभाजनका तीन आधारहरू <strong>वर्ग (Class/Economic)</strong>, <strong>प्रतिष्ठा (Status/Social)</strong>, र <strong>शक्ति (Party/Political)</strong> हुन्।</p>
+      </div>
+
+      <div class="qa short">
+        <p class="q">प्रश्न ५: नेपालमा सार्वजनिक सेवामा समावेशीकरणका लागि छुट्याइएको ४५% आरक्षणमध्ये दलितका लागि कति प्रतिशत कोटा तोकिएको छ?</p>
+        <span class="a-label">उत्तर</span>
+        <p>सार्वजनिक सेवामा समावेशीकरणका लागि तोकिएको ४५% आरक्षणमध्ये दलितका लागि <span class="hl">९% कोटा</span> आरक्षित गरिएको छ।</p>
+      </div>
+    </div>
+
+    <!-- संक्षिप्त -->
+    <div id="medium-q">
+      <h3>संक्षिप्त प्रश्नोत्तरहरू (५ अङ्क)</h3>
+
+      <div class="qa">
+        <p class="q">प्रश्न १: नेपालमा जातीय छुवाछुत उन्मूलनका लागि भएका संवैधानिक र कानुनी व्यवस्थाहरूको समीक्षा गर्नुहोस्।</p>
+        <span class="a-label">उत्तर</span>
+        <p>नेपालमा शताब्दीयौँदेखि कायम रहेको जातीय छुवाछुत र विभेदलाई उन्मूलन गरी समतामूलक समाज निर्माण गर्न देहायका संवैधानिक तथा कानुनी व्यवस्थाहरू गरिएका छन्:</p>
+        <ol>
+          <li><strong>संवैधानिक प्रावधानहरू:</strong> नेपालको संविधानको धारा २४ मा छुवाछुत तथा भेदभाव विरुद्धको हक र धारा ४० मा दलितको हकलाई मौलिक हकका रूपमा ग्यारेन्टी गरिएको छ। यसले छुवाछुतलाई गम्भीर सामाजिक अपराध मान्दै पीडितलाई क्षतिपूर्ति र पीडकलाई कडा सजायको व्यवस्था गरेको छ।</li>
+          <li><strong>जातीय तथा अन्य सामाजिक छुवाछुत र भेदभाव (कसुर र सजाय) ऐन, २०६८:</strong> यस ऐनले सार्वजनिक वा निजी स्थानमा छुवाछुत वा विभेद गरेमा ३ महिनादेखि ३ वर्षसम्म कैद र रु. ५० हजारसम्म जरिवानाको व्यवस्था गरेको छ।</li>
+          <li><strong>समानुपातिक प्रतिनिधित्व र आरक्षण:</strong> निजामती सेवा ऐन बमोजिम ४५% आरक्षित सिटमध्ये ९% सिट दलित समुदायका लागि सुनिश्चित गरिएको छ।</li>
+          <li><strong>संवैधानिक निकायको गठन:</strong> दलित अधिकारको अनुगमन, संरक्षण र प्रवर्द्धनका लागि 'राष्ट्रिय दलित आयोग' को गठन गरिएको छ।</li>
+        </ol>
+        <div class="note">
+          <p><strong>निष्कर्ष:</strong> कानुनी व्यवस्थाहरू उत्कृष्ट भए तापनि व्यवहारमा कायमै रहेको छुवाछुत अन्त्य गर्न प्रभावकारी कानुन कार्यान्वयन र सामाजिक चेतना अभिवृद्धि अपरिहार्य छ।</p>
+        </div>
+      </div>
+
+      <div class="qa">
+        <p class="q">प्रश्न २: नेपालमा मध्यम वर्गको विस्तार हुनुका कारणहरू र यसको सामाजिक-आर्थिक महत्त्वबारे चर्चा गर्नुहोस्।</p>
+        <span class="a-label">उत्तर</span>
+        <p>पछिल्ला केही दशकमा नेपालमा मध्यम वर्ग (Middle Class) को जनसङ्ख्या र प्रभाव तीव्र रूपमा बढिरहेको छ।</p>
+        <h4>मध्यम वर्ग विस्तारका मुख्य कारणहरू</h4>
+        <ol>
+          <li><strong>शिक्षा र प्रविधिमा पहुँच:</strong> प्राविधिक तथा उच्च शिक्षाको विस्तारले गर्दा शिक्षक, डाक्टर, इन्जिनियर, बैंकर्स र कर्मचारी वर्गको वृद्धि हुनु।</li>
+          <li><strong>वैदेशिक रोजगारी र विप्रेषण:</strong> वैदेशिक रोजगारीमा गएका युवाहरूले पठाएको विप्रेषण (Remittance) का कारण तल्लो वर्गका धेरै परिवारहरू मध्यम वर्गमा पदोन्नति हुनु।</li>
+          <li><strong>तीव्र सहरीकरण र सेवा क्षेत्रको विस्तार:</strong> उद्योग, व्यापार, वित्तीय संस्था र गैरसरकारी संस्थामा रोजगारीका अवसरहरू थपिनु।</li>
+        </ol>
+        <h4>सामाजिक-आर्थिक महत्त्व</h4>
+        <ul>
+          <li>मध्यम वर्गले समाजमा लोकतन्त्रको सुदृढीकरण, सामाजिक उत्तरदायित्व र कानुनी शासनको वकालत गर्दछ।</li>
+          <li>यस वर्गले आर्थिक गतिविधि, आन्तरिक उपभोग्य बजार र बचतलाई प्रवर्द्धन गरी राष्ट्रिय अर्थतन्त्रलाई चलायमान बनाउँछ।</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- लामो -->
+    <div id="long-q">
+      <h3>लामो उत्तरात्मक प्रश्न (८ अङ्क — NEB ४-चरण ढाँचा)</h3>
+
+      <div class="qa">
+        <p class="q">प्रश्न: "नेपाल एक बहुजातीय, बहुभाषिक, बहुसांस्कृतिक र बहुधार्मिक मुलुक हो। यस सामाजिक विविधताबिच अन्तरसम्बन्ध र सामाजिक एकता कायम राख्न राज्य र नागरिकको भूमिका कस्तो हुनुपर्छ?" पाठ्यपुस्तकका आधारमा विश्लेषणात्मक विवेचना गर्नुहोस्।</p>
+        <span class="a-label">उत्तर</span>
+
+        <h4>१. परिचय (Introduction)</h4>
+        <p>नेपाल भौगोलिक रूपमा मात्र नभई सामाजिक र सांस्कृतिक रूपमा पनि निकै समृद्ध र विविध मुलुक हो। नेपालको संविधानको धारा ३ ले नेपाललाई <span class="hl">'बहुजातीय, बहुभाषिक, बहुसांस्कृतिक, बहुधार्मिक र भौगोलिक विविधतायुक्त'</span> राष्ट्रका रूपमा परिभाषित गरेको छ। यहाँ राष्ट्रिय जनगणना २०६८ अनुसार १२५ भन्दा बढी जातजाति, १२३ भन्दा बढी भाषाहरू, र विविध धार्मिक समुदायहरू बसोबास गर्दछन्। यो सामाजिक विविधता नेपालको पहिचान, शक्ति र मौलिक सम्पदा हो।</p>
+
+        <h4>२. मुख्य विश्लेषण तथा तर्क (Core Analysis & Arguments)</h4>
+        <p>सामाजिक विविधतालाई आन्तरिक कलहको कारण नबनाई राष्ट्रिय एकता र समृद्धिको आधार बनाउन देहायका पक्षहरूमा जोड दिनुपर्छ:</p>
+        <ul>
+          <li><strong>सामाजिक विविधताका सकारात्मक पक्षहरू:</strong>
+            <ul>
+              <li><strong>सांस्कृतिक धनीपन:</strong> विभिन्न जातजातिका चाडपर्व (तीज, ल्होसार, छठ, ईद, साकेला, गौरा), भेषभूषा र लोकसंस्कृतिले नेपाललाई विश्वमा अद्वितीय बनाएको छ।</li>
+              <li><strong>परम्परगत सीप र ज्ञान:</strong> दलित तथा जनजाति समुदायसँग रहेको परम्परागत कालिगढ सीप, जडीबुटी ज्ञान, र प्राकृतिक स्रोतको दिगो उपयोगको सीप राष्ट्रिय विकासका सम्पदा हुन्।</li>
+            </ul>
+          </li>
+          <li><strong>विविधता व्यवस्थापनका चुनौतीहरू:</strong>
+            <ul>
+              <li>ऐतिहासिक रूपमा रहेको जातीय छुवाछुत, सामाजिक विभेद, र वर्गीय असमानता।</li>
+              <li>पहिचानको राजनीति र साम्प्रदायिक भावना भड्कने जोखिम।</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h4>३. राज्य र नागरिकको भूमिका (Role of State & Citizens)</h4>
+        <p><strong>राज्यको भूमिका (Role of the State):</strong></p>
+        <ol>
+          <li><strong>समानुपातिक समावेशीकरण:</strong> राज्यका सम्पूर्ण अङ्गहरूमा सीमान्तकृत, दलित, जनजाति, र महिलाहरूको समानुपातिक प्रतिनिधित्व सुनिश्चित गर्ने।</li>
+          <li><strong>कानुनको कडा कार्यान्वयन:</strong> छुवाछुत, जातीय भेदभाव र साम्प्रदायिक हिंसा फैलाउने विरुद्ध कडा कानुनी कारबाही गर्ने।</li>
+          <li><strong>सन्तुलित र न्यायपूर्ण विकास:</strong> दुर्गम र पछाडि पारिएका क्षेत्रहरूमा शिक्षा, स्वास्थ्य र पूर्वाधारको प्राथमिकताका साथ विकास गर्ने।</li>
+        </ol>
+        <p><strong>नागरिकको भूमिका (Role of Citizens):</strong></p>
+        <ol>
+          <li><strong>परस्पर सम्मान र सहिष्णुता:</strong> अरूको भाषा, धर्म, संस्कृति र पहिचानको आदर गर्दै 'विविधतामा एकता' को मर्मलाई आत्मसात् गर्ने।</li>
+          <li><strong>सामाजिक कुरीतिको बहिष्कार:</strong> छुवाछुत, दाइजो र जातीय विभेद जस्ता कुरीतिहरूलाई आफ्नो घर-परिवार र समुदायबाट पूर्ण रूपमा बहिष्कार गर्ने।</li>
+        </ol>
+
+        <h4>४. निष्कर्ष (Conclusion)</h4>
+        <p>निष्कर्षमा, सामाजिक विविधता नेपालको रूपौली धागो हो, जसले सिङ्गो राष्ट्रलाई एउटै मालामा बुनेको छ। 'हामी फरक छौँ, त्यसैले सुन्दर छौँ' भन्ने भावनाका साथ राज्यले समावेशी लोकतन्त्र र सामाजिक न्यायको प्रत्याभूति गराउनुपर्छ भने नागरिकले सामाजिक सद्भाव र राष्ट्रिय एकता कायम राख्नुपर्छ। यसैबाट समृद्ध र आधुनिक नेपालको निर्माण सम्भव छ।</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer">
+    ✦ कक्षा ११ · एकाई ७ · मास्टर रिभिजन गाइड — NEB परीक्षा तयारीका लागि ✦
+  </div>
+
+</main>
+
+<!-- ================= SCROLL TOP ================= -->
+<button id="scrollTop" aria-label="माथि जानुहोस्" title="माथि जानुहोस्">▲</button>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+(function () {
+  "use strict";
+
+  const menuBtn  = document.getElementById('menuBtn');
+  const drawer   = document.getElementById('drawer');
+  const overlay  = document.getElementById('overlay');
+  const scrollTop= document.getElementById('scrollTop');
+  const tocLinks = document.querySelectorAll('.toc-link');
+
+  /* ---------- Drawer open / close ---------- */
+  function openDrawer(){
+    drawer.classList.add('open');
+    overlay.classList.add('show');
+    menuBtn.classList.add('active');
+    menuBtn.setAttribute('aria-expanded','true');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeDrawer(){
+    drawer.classList.remove('open');
+    overlay.classList.remove('show');
+    menuBtn.classList.remove('active');
+    menuBtn.setAttribute('aria-expanded','false');
+    document.body.style.overflow = '';
+  }
+  function toggleDrawer(){
+    drawer.classList.contains('open') ? closeDrawer() : openDrawer();
+  }
+
+  menuBtn.addEventListener('click', toggleDrawer);
+  overlay.addEventListener('click', closeDrawer);
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && drawer.classList.contains('open')) closeDrawer();
+  });
+
+  /* ---------- TOC smooth jump ---------- */
+  tocLinks.forEach(function(link){
+    link.addEventListener('click', function(e){
+      e.preventDefault();
+      const id = this.getAttribute('href');
+      const target = document.querySelector(id);
+      if (!target) return;
+
+      closeDrawer();
+
+      // small delay so the drawer closes first on mobile
+      setTimeout(function(){
+        const y = target.getBoundingClientRect().top + window.pageYOffset - 84;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }, 220);
+    });
+  });
+
+  /* ---------- Scroll-top button visibility ---------- */
+  function handleScroll(){
+    if (window.pageYOffset > 320) {
+      scrollTop.classList.add('show');
+    } else {
+      scrollTop.classList.remove('show');
+    }
+  }
+  window.addEventListener('scroll', handleScroll, { passive:true });
+  handleScroll();
+
+  scrollTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+
+</body>
+</html>
